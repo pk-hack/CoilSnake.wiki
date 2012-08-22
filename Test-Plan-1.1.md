@@ -21,6 +21,7 @@ Test Plan for version 1.1 release
 1. Verify that the preferences file is created correctly
 
 **ROM Expanding**
+
 1. Open CoilSnakeGUI
 1. Expand a 24 mbit rom to 32 mbit
 1. Expand a 24 mbit rom to 48 mbit
