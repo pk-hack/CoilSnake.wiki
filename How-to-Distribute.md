@@ -9,8 +9,10 @@ Instructions for creating standalone binary versions of CoilSnake which are suit
   1. [Pillow](http://pypi.python.org/pypi/Pillow)
   1. [PyYAML](http://pyyaml.org/wiki/PyYAML)
   1. [py2exe](http://www.py2exe.org/)
-1. Copy CCScript's `ccc.exe` and `lib` directory into `coilsnake/assets/ccc`
 1. Copy `EbProjEdit.jar` into `coilsnake/assets/bin`
+1. Copy CCScript's `ccc.exe` into `coilsnake/assets/ccc`
+   * [Download](http://starmen.net/pkhack/ccscript/download/ccscript1337.zip)
+1. Copy mobile-sprout's `lib` directory into `coilsnake/assets/ccc`
 1. `python.exe setup.py install`
-1. Copy [CCScriptWriter](https://github.com/Lyrositor/CCScriptWriter)'s CCScriptWriter directory into the root CoilSnake directory
+1. Copy [CCScriptWriter](https://github.com/Lyrositor/CCScriptWriter)'s `CCScriptWriter` directory into the root CoilSnake directory
 1. `python setup_exe.py py2exe`
