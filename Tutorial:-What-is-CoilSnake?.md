@@ -8,3 +8,5 @@ The main advantage of CoilSnake over PK Hack is that it does not directly modify
 means that the chance that the ROM will get corrupted is a lot less. It also gives you more
 freedom over your hacking, letting you choose your own image editors, text editors, and so on, while
 preserving its text data in human-readable YAML files.
+
+The latest version of CoilSnake is available for download at the CoilSnake website: http://kiij.github.io/CoilSnake
