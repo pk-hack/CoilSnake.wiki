@@ -1,1 +1,60 @@
-test
+# Introduction
+Greetings, and congratulations on your acquisition of this document! By doing so, you have not only
+ensured the renewal of hope for all of humanity, you have also saved an average of nine puppies from a
+horrible demise! On a related note, you have also taken the first step towards learning how to hack
+EarthBound using CoilSnake.
+
+This guide will hopefully instruct you in all the basic techniques required to get you up and hacking
+one of the greatest games in modern history. Beyond reasonable computer skills and a willingness to
+learn, there are no real prerequisites, so let’s jump right in!
+
+## How can EarthBound be hacked? It’s on a console!
+
+EarthBound, like any other console game, can have its data extracted and manipulated on a computer
+with special tools that are able to grab its ROM (Read-Only Memory) from its cartridge, where all the
+game’s programming and art is located. The ROM can then be passed through something called an
+emulator, which attempts to recreate an SNES environment so that you can play EarthBound on a
+personal computer.
+
+Once you have your ROM, you’ll need to get an emulator. [ZSNES](http://www.zsnes.com/) is highly recommended, as it is cross-platform, possesses a plethora of features, and is easy to use. Just open your ROM with ZSNES and voilà – you can now play EarthBound on your computer.
+
+Now that you have the game data on your computer, you can
+start modifying the game. To do so, you can either manually
+tweak the hexadecimal values (an explanation is beyond the scope
+of this manual, but there are many useful resources on the
+Internet) contained within the ROM (which is useful if your objective is to discover new features), or you
+can use some of the many tools that have been written over the years to automate the process
+considerably (particularly useful if you’re less of a technical person and more of an artist-type). This
+manual will focus on some of these tools (keep reading...).
+
+## Well, okay, so what about Mother? And Mother 3?
+For varying reasons, less efforts have been invested into hacking the games that preceded and
+followed EarthBound, namely Mother/EarthBound 0 and Mother 3. In the case of the former, this is
+mostly because it is much less interesting to work with the original Mother engine than with the
+EarthBound engine, since the latter offers a greater degree of customization. In the case of Mother 3,
+the architecture of its ROM makes it difficult to hack, so few efforts have been expanded toward doing
+so.
+
+There are a few tools, however; check them out at [STARMEN.NET’s PK Hack section](http://starmen.net/pkhack/downloads/utilities/), under “Editing
+Tools for Mother 1 and Mother 3”. These tools will not be covered in this manual.
+
+## What do I need to start hacking?
+
+**Operating system**: CoilSnake and CCScript are cross-platform programs, and will work on Windows,
+Max and Linux. EB Hack and EbProjEdit will run on any system with Java installed. The EarthboundMusic Editor, PSI Animation Editor and EarthBound Save State Editor are Windows-only programs, but
+using the Mono library on Wine, they could potentially be made to run on Linux and Mac.
+
+**Text editor**: Apart from an appropriate operating system, you’ll need various standard utilities to edit
+game files: a text editor to edit .yml files, such as NotePad++ (Windows), TextMate (Mac), or Gedit
+(Linux). A word processor (such as Microsoft Word) is unlikely to work.
+
+**Image editor**: Photoshop is the industry standard for image editing, and with good reason, but
+remains an extremely expensive program. If you can’t afford it, there are many other programs available,
+such as GraphicsGale (free). Warning: while GIMP is an extremely popular open-source alternative to
+Photoshop, there is currently a bug in recent versions when saving indexed PNGs; it is therefore not
+recommended to use GIMP.
+
+**Dependencies**: Individual programs might have third-party dependencies, or might even depend upon
+each other to work. Each tool’s documentation will outline what is needed.
+
+**One human brain**: Preferably not in a jar.
