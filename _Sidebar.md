@@ -1,3 +1,3 @@
-**Tutorial**
+**CoilSnake Tutorial**
 
-[[Introduction]]
+[[Introduction | Tutorial-Introduction]]
