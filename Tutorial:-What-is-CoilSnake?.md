@@ -1,4 +1,4 @@
-# What is CoilSnake
+# What is CoilSnake?
 
 **CoilSnake** is perhaps the single most important tool in your hacking arsenal, as it allows you to
 decompile ROM files to an organized directory which will contain (almost) everything from the game,
