@@ -5,12 +5,12 @@ Instructions for creating standalone binary versions of CoilSnake which are suit
 1. Install:
   1. [Python 2.7](https://python.org/download/releases/2.7.6)
   1. [Microsoft Visual C++ 2008 Express Edition](https://go.microsoft.com/?linkid=7729279)
+  1. [boost](http://sourceforge.net/projects/boost/files/boost-binaries/) (vc90 version)
   1. [SetupTools](https://pypi.python.org/pypi/setuptools#windows-7-or-graphical-install)
   1. [Pillow](http://pypi.python.org/pypi/Pillow)
   1. [PyYAML](http://pyyaml.org/wiki/PyYAML)
   1. [py2exe](http://www.py2exe.org/)
   1. [NSIS 3.x](http://nsis.sourceforge.net/Download)
-  1. [boost](http://sourceforge.net/projects/boost/files/boost-binaries/)
 1. Copy `EbProjEdit.jar` into `coilsnake/assets/bin`
 1. Copy the `mobile-sprout` repository into `coilsnake/assets/mobile-sprout`
 1. `python.exe setup.py install`
