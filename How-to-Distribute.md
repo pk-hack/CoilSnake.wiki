@@ -17,7 +17,6 @@ Instructions for creating standalone binary versions of CoilSnake which are suit
   1. `python.exe setup.py install_lib`
 1. Download mobile-sprout
 1. Download and Install [CoilSnake](https://github.com/kiij/CoilSnake)
-  1. Copy `EbProjEdit.jar` into `coilsnake/assets/bin`
   1. Copy the `mobile-sprout` repository into `coilsnake/assets/mobile-sprout`
   1. `python.exe setup.py install`
 1. Create CoilSnake Exe
