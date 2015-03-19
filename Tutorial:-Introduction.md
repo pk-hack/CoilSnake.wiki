@@ -8,6 +8,9 @@ This guide will hopefully instruct you in all the basic techniques required to g
 one of the greatest games in modern history. Beyond reasonable computer skills and a willingness to
 learn, there are no real prerequisites, so let’s jump right in!
 
+## Disclaimer
+This tutorial is currently a work in progress, so it is incomplete. A more complete tutorial is available [here](http://www.lyros.net/files/EBHack101Latest.pdf), however some portions of it may be out of date, as it targets users of CoilSnake 1.2.
+
 ## How can EarthBound be hacked? It’s on a console!
 
 EarthBound, like any other console game, can have its data extracted and manipulated on a computer
