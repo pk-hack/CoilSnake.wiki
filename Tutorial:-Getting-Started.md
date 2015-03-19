@@ -45,8 +45,8 @@ The **Tools** menu is used to perform a few smaller, miscellaneous functions oth
 - The **EB Project Editor** option in the Tools menu allows your to launch the EB Project Editor directly. Don't worry about what this is for now, we'll get into it later.
 - The **Expand ROM to 32 MBit** option is used to increase the size of an EarthBound ROM file to 32 megabits. EarthBound is 24 megabits by default, performing this expansion increases the size of the ROM by about 1 megabyte. This increased size is useful for giving CoilSnake extra room to store data during compilation. If CoilSnake reports that it ran out of free space during compilation, you'll want to use this option to increase the size of your base ROM used in the compilation.
 - The **Expand ROM to 48 MBit** option is identical to the Expand ROM to 32 Mbit option, except that it increases the size of a ROM even further, increasing the size of the ROM by about 2 megabytes instead of 1. CoilSnake supports expanding both 24 MBit ROMs and 32 MBit ROMs to 48 MBit.
-- The **Add Header to ROM** option is used to add 512 bytes of null data to the beginning of your ROM file. This is useful because sometimes ROMs are expected to have this header by some programs. If you don't know what this is for, don't worry about this option.
-- The **Remove Header from ROM** option does the opposite of the above option and removes the header from the ROM.
+- The **Add Header to ROM** option is used to add 512 bytes of null data to the beginning of a ROM file. This is useful because sometimes ROMs are expected to have this header by some programs. If you don't know what this is for, don't worry about this option.
+- The **Remove Header from ROM** option does the opposite of the above option and removes the header from a ROM.
 
 ### Settings
 
