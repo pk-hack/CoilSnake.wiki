@@ -4,11 +4,13 @@ At a first glance, CoilSnake can seem pretty bare, but this bellies its powerful
 while the GUI doesn’t seem to provide that many options, this is by design. Its true strength becomes
 apparent once you run the software a first time. Let’s take a look at the GUI first. In the next chapter, we’ll actually make it do something.
 
-## CoilSnake’s Graphical User Interface
-To start up CoilSnake's graphical user interface, download and run the newest CoilSnake executable, available on the [CoilSnake website](kiij.github.io/CoilSnake).
+## Installing CoilSnake
+Before doing anything else, you'll need to install CoilSnake. You can download and install CoilSnake by following the instructions on the [CoilSnake website](https://kiij.github.io/CoilSnake).
 
-Even though it’s not much to look at, it gets the job done, and it does it well. And while much of the
-interface appears self-explanatory, it never hurts to give more explanations. Each tab has its own purpose, so we'll go through them one by one.
+## CoilSnake’s Graphical User Interface
+To start up CoilSnake's graphical user interface on Windows, simply run the provided EXE file. On a Linux or OS X environment, after installation simply run the following command from your terminal: `coilsnake`
+
+Even though it’s not much to look at, CoilSnake's graphical user interface gets the job done, and it does it well. And while much of the interface appears self-explanatory, it never hurts to give more explanations. Each tab has its own purpose, so we'll go through them one by one.
 
 ### Decompile
 ![](tutorial_images/decompile.png)
