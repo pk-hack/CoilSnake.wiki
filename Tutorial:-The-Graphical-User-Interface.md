@@ -1,7 +1,7 @@
-# CoilSnake’s Graphical User Interface
-To start up CoilSnake's graphical user interface on Windows, simply run the provided EXE file. On a Linux or OS X environment, after installation simply run the following command from your terminal: `coilsnake`
-
+# The Graphical User Interface
 Even though it’s not much to look at, CoilSnake's graphical user interface gets the job done, and it does it well. And while much of the interface appears self-explanatory, it never hurts to give more explanations. Each tab has its own purpose, so we'll go through them one by one.
+
+To start up CoilSnake's graphical user interface on Windows, simply run the provided EXE file. On a Linux or OS X environment, after installation simply run the following command from your terminal: `coilsnake`
 
 ## Decompile
 ![](tutorial_images/decompile.png)
