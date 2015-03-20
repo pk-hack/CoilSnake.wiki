@@ -1,6 +1,6 @@
 # Shops
 
-There are 65 stores in EarthBound, all defined in one file listing the items available for purchase in it.
+There are 65 shops in EarthBound, all defined in one file listing the items available for purchase in it.
 
 _List of files used:_
 - `store_table.yml`
