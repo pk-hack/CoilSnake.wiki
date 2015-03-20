@@ -2,7 +2,7 @@
 
 When you decompile an EarthBound ROM with CoilSnake, it will create a **CoilSnake Project**. A CoilSnake Project is simply a directory on your computer with a great amount of folders and files. The files are usually in the YML or PNG format.
 
-(Image goes here)
+![](tutorial_images/project_directory.png)
 
 The sheer amount of configurability available offered to you by these files may appear a bit overwhelming at first, but each file is logically named and located to make things easier to manage.
 
