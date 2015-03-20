@@ -65,11 +65,11 @@ Now that we have our NPC ready, let’s place him in the appropriate location.
 
 You’ll need the EB Project Editor for this step, although for the purpose of this first hack, you won’t need to be fully knowledgeable with it yet (read the tutorial on it later on if you lack confidence on your ability to follow step-by-step directions). You can open up the EB Project Editor through the Tools menu of CoilSnake.
 
-<img align="right" src="placeholder.png" />
+<img align="right" src="tutorial_images/eb_project_editor.png" />
 
 When you first open it, you should see a tiny, unassuming initial screen, something like the one pictured to the right. You can’t really do anything yet with it, so click on the folder icon to open your `Project.snake` file. It might take a while to load all of the necessary data, but the EB Project Editor will get there eventually; you’ll know when it’s ready when all three buttons light up. We don’t want to edit existing tilesets or handle door mechanisms, so open up the Map Editor.
 
-(Map Editor screenshot goes here)
+![](tutorial_images/map_editor.png)
 
 A new screen will pop up with a default map loaded, looking similar to the screenshot above. Since we want to edit Ness’ bedroom at the beginning of the game, scroll over the map until you find it – it’s somewhere around the top-right corner.
 
@@ -79,7 +79,7 @@ Then, right-click someplace within Ness’ bedroom, and select “New NPC”. By
 
 Ness’ bedroom should now look something like this:
 
-(Zoom in on Ness' bedroom screenshot goes here)
+![](tutorial_images/map_editor_robot_ness.png)
 
 ## Scripting Some Dialogue
 
@@ -95,7 +95,7 @@ This will make our NPC say “Hello World!” to Ness, then stop the conversatio
 
 Looks like we’re good to go. Load up CoilSnake and open the "Compile" tab. Fill out the location of a base ROM to be read during compilation, the location of your Project Directory, and a path to a ROM file (either one that you don’t mind getting overwritten or one to be created) and hit Compile. Then, open up the outputted ROM in your favorite emulator (or simply click the Run button), and try out your work!
 
-(Insert screenshot here)
+![](tutorial_images/hello_world_screenshot.png)
 
 And there you have it. Your first hack. Isn’t he cute?
 
