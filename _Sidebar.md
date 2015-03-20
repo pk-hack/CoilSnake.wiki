@@ -18,3 +18,7 @@
   1. [[Shops | Tutorial: Shops]]
 1. [[The User Interface | Tutorial: The User Interface]]
 1. [[Music | Tutorial: Music]]
+1. [[EB Project Editor | Tutorial: EB Project Editor]]
+  1. [[Tile Editor | Tutorial: Tile Editor]]
+  1. [[Map Editor | Tutorial: Map Editor]]
+  1. [[Door Editor | Tutorial: Door Editor]]
