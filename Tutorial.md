@@ -60,3 +60,7 @@ recommended to use GIMP.
 each other to work. Each tool's documentation will outline what is needed.
 
 **One human brain**: Preferably not in a jar.
+
+## Acknowledgements
+
+Most of this tutorial is sourced (with permission) from [Lyrositor](https://github.com/lyrositor)'s [EB Hacking 101](http://www.lyros.net/files/EBHack101Latest.pdf) tutorial. However, that tutorial is out of date (since it was written when CoilSnake 1.2 was the latest version) and is no longer being updated, so this tutorial should be consulted instead when working with the newest versions of CoilSnake.
