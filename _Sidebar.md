@@ -10,7 +10,7 @@
 1. [[NPCs | Tutorial: NPCs]]
 1. [[Playable Characters | Tutorial: Playable Characters]]
 1. [[PSI Abilities | Tutorial: PSI Abilities]]
-1. [[Battle Data | Tutorial: Battle Data]]
+1. Battle Data
   1. [[Actions | Tutorial: Actions]]
   1. [[Enemies | Tutorial: Enemies]]
   1. [[Backgrounds | Tutorial: Backgrounds]]
