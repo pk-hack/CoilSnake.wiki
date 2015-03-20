@@ -147,7 +147,7 @@ be made (because the area is unreachable).
 completed.
 - `Sprite Group` - The ID of the sprite group of the delivery person.
 - `Timer` - The time it takes for an item to be delivered.
-- `Unknown` and Unknown2 - (Obviously) unknown properties. Can you figure them out?
+- `Unknown` and `Unknown2` - (Obviously) unknown properties. Can you figure them out?
 
 ## Conclusion
 
