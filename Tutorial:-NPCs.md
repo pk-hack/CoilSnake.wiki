@@ -5,7 +5,7 @@ Non-Player Characters are a staple of many (if not all) RPGs, and EarthBound is 
 Before we begin, you have to remember (and this applies in almost every case) that there is no way to add new objects directly. In the case of NPCs, each time you want to add a new one, be it a phone, a character, or
 anything else, you have to edit an existing entry and overwrite it with your new data. So before you start creating new things, make sure your hack can do away with at least one object which the player won’t need to enjoy your hack.
 
-List of files used:
+_List of files used:_
 - `SpriteGroups/`
 - `npc_config_table.yml`
 - `sprite_groups.yml`
