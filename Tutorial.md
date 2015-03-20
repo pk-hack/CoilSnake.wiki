@@ -1,3 +1,5 @@
+![](tutorial_images/coilsnake_logo.png)
+
 # Introduction
 Greetings, and congratulations on discovering this document! By doing so, you have not only
 ensured the renewal of hope for all of humanity, you have also saved an average of nine puppies from a
