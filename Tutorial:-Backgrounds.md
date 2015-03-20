@@ -1,6 +1,6 @@
 # Backgrounds
 
-One of EarthBound’s most noticeable features is that, unlike other RPGs which display animated enemies on static backgrounds, EarthBound displays a variety of shifting and twisting backgrounds behind the enemy sprites. CoilSnake allows you to customize your battles’ backgrounds to your liking in a surprisingly easy manner, without even requiring manual animation.
+One of EarthBound's most noticeable features is that, unlike other RPGs which display animated enemies on static backgrounds, EarthBound displays a variety of shifting and twisting backgrounds behind the enemy sprites. CoilSnake allows you to customize your battles' backgrounds to your liking in a surprisingly easy manner, without even requiring manual animation.
 
 _List of files used:_
 - `BattleBGs/`

@@ -18,8 +18,8 @@ The syntax for each block explains itself:
   Item 7: 0
 ```
 
-You can provide a total of 7 items defined in `item_configuration_table.yml`. And that’s all there is to it.
+You can provide a total of 7 items defined in `item_configuration_table.yml`. And that's all there is to it.
 
 ## Conclusion
 
-That was easy. Let’s move on to something a tad more involved now: the User Interface.
+That was easy. Let's move on to something a tad more involved now: the User Interface.

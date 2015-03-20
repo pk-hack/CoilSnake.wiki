@@ -1,7 +1,7 @@
 # PSI Abilities
 
 What would our heroes do without PSI abilities? Ness, Paula, <s>Jeff</s>, Poo... each has their own distinct
-set of PSI powers. And wouldn’t you know it, CoilSnake lets you customize them... to some extent. For
+set of PSI powers. And wouldn't you know it, CoilSnake lets you customize them... to some extent. For
 one thing, there is, as of this writing, no support for PSI animations.
 
 _List of files used:_
@@ -12,7 +12,7 @@ _List of files used:_
 
 ## Configuration
 
-All PSI abilities used by the playable characters are declared in `psi_ability_table.yml`, using the same standard format; let’slook at the declaration for “Healing γ", ID `29`:
+All PSI abilities used by the playable characters are declared in `psi_ability_table.yml`, using the same standard format; let'slook at the declaration for "Healing γ", ID `29`:
 
 ```yml
 29:
@@ -34,10 +34,10 @@ All PSI abilities used by the playable characters are declared in `psi_ability_t
 - `Level learned by Ness` - Indicates the lowest level at which the power is attained by Ness.
 - `Level learned by Paula` - Indicates the lowest level at which the power is attained by Paula.
 - `Level learned by Poo` - Indicates the lowest level at which the power is attained by Poo.
-- `PSI Menu position (Y)` - Specifies the row on which the ability’s name is written (going from 0 to 2) in the PSI selection menu.
+- `PSI Menu position (Y)` - Specifies the row on which the ability's name is written (going from 0 to 2) in the PSI selection menu.
 - `PSI Menu position (X)` - Specifies the horizontal location of the symbol for that level of power (α, β, γ, Ω, Σ).
 - `PSI Name` - Takes the ID of one of the names defined in `psi_name_table.yml`, such as ID `6` for
-“Lifeup “.
+"Lifeup ".
 - `Strength` - Indicates the level of the power (`alpha`, `beta`, `gamma`, `omega`, `sigma`, or `none` (which you should never use)).
 - `Text Address` - Either a pointer or a CCScript label to some text used to describe the PSI ability in the Status menu.
 - `Type` - A list of classification under which this ability should appear in the various PSI menus of the game. Possible values are `offense`, `recovery`, `assist`, or `other`.
@@ -48,7 +48,7 @@ _**Note:**_  Never edit the first or last entries in `psi_ability_table.yml`.
 ## Teleportation Abilities
 
 In the case of teleportation powers, additional configuration is required to specify the possible
-destinations; this is handled through `psi_teleport_dest_table.yml`. The syntax is simple as usual. Let’s look at the entry for Twoson for example:
+destinations; this is handled through `psi_teleport_dest_table.yml`. The syntax is simple as usual. Let's look at the entry for Twoson for example:
 
 ```yml
 2:

@@ -1,6 +1,6 @@
 # Enemies
 
-EarthBound wouldn’t be the same if it was deprived of its all of its unique enemies; fortunately, CoilSnake gives you a great degree of control over each and every one of them. From crows to Giygas, you can modify them to your heart’s content... as long as Giygas is... H... A... P... P... Y...
+EarthBound wouldn't be the same if it was deprived of its all of its unique enemies; fortunately, CoilSnake gives you a great degree of control over each and every one of them. From crows to Giygas, you can modify them to your heart's content... as long as Giygas is... H... A... P... P... Y...
 
 _List of files used:_
 - `BattleSprites/`
@@ -10,11 +10,11 @@ _List of files used:_
 
 ## Battle Sprites
 
-Anyone playing EarthBound must have noticed that the enemies you see in battle sometimes look nothing like what they look like on the world map. That’s because they’re drawn using completely different sprites, which can be found in the `BattleSprites/` directory, where they are classified by the number which identifies them. You can edit these sprites using one of the programs suggested in the introduction of this manual.
+Anyone playing EarthBound must have noticed that the enemies you see in battle sometimes look nothing like what they look like on the world map. That's because they're drawn using completely different sprites, which can be found in the `BattleSprites/` directory, where they are classified by the number which identifies them. You can edit these sprites using one of the programs suggested in the introduction of this manual.
 
 ## Enemy Statistics
 
-It stands to reason that enemies should have some of the most detailed property blocks of any object in EarthBound, and CoilSnake being very reasonable, there is much to configure with enemies in `enemy_configuration_table.yml`. Each number in the file references a sprite number in the `BattleSprites/` directory. Each block is a whopping 47 lines long – that’s a lot of properties, so let’s look them over as always. As an example, we’ll use the Armored Frog, ID `3`:
+It stands to reason that enemies should have some of the most detailed property blocks of any object in EarthBound, and CoilSnake being very reasonable, there is much to configure with enemies in `enemy_configuration_table.yml`. Each number in the file references a sprite number in the `BattleSprites/` directory. Each block is a whopping 47 lines long – that's a lot of properties, so let's look them over as always. As an example, we'll use the Armored Frog, ID `3`:
 
 ```yml
 3:
@@ -66,8 +66,8 @@ It stands to reason that enemies should have some of the most detailed property 
   Unknown: 2
 ```
 
-Ye gods above! Let’s examine that methodically.
-- ```'"The" Flag'``` - Sets whether the game should display a “the” before the enemy’s name (`true`) or not
+Ye gods above! Let's examine that methodically.
+- ```'"The" Flag'``` - Sets whether the game should display a "the" before the enemy's name (`true`) or not
 (`false`) when appropriate.
 - `Action 1`, `Action 2`, `Action 3`, `Action 4` - Indicate the action in `battle_action_table.yml` to execute; note that when an enemy is executing this action, the party in the battle action entries means the enemy group, whereas enemy indicates the player characters. The associated `Argument` specifies an option to be passed to the action, which has a different meaning depending on the action (it could be an item number, or an enemy number if the enemy is calling for help).
 - `Final Action` - Indicates an action to be executed by the enemy once it has been defeated, `Final Action Argument` being its argument.
@@ -78,12 +78,12 @@ then actions 3 and 4, each with a 12.5% chance,
   - `2` - cycles through each action in order,
   - `3`: staggered order, which gives a 50% chance of choosing either action 1 or 2 the first turn, then
 a 50% chance of choosing either action 3 or 4 the next turn, and then it repeats.
-- `Boss Flag` - Can be set either to `false` to indicate a normal enemy or `true` to indicate a boss (which means you won’t be able to run away from it).
+- `Boss Flag` - Can be set either to `false` to indicate a normal enemy or `true` to indicate a boss (which means you won't be able to run away from it).
 - `Death Sound` - Can either be `normal` for normal enemies or `boss` for bosses (which will make any
 other enemies in the battle disappear upon defeat of the boss). `Boss Flag` does not need to be set for this, however.
 - `Death Text Pointer` - Indicates the location of the text to display once the enemy has been defeated.
 - `Encounter Text Pointer` - Indicates the location of the text to display once the enemy has been encountered.
-- `Defense`, `Guts`, `HP`, `Level`, `Luck`, `Offense`, `PP` and `Speed` - Represents the enemy’s statistic levels, much like the player’s levels. `Level` itself is used to determine whether the enemy should run away on sight or not.
+- `Defense`, `Guts`, `HP`, `Level`, `Luck`, `Offense`, `PP` and `Speed` - Represents the enemy's statistic levels, much like the player's levels. `Level` itself is used to determine whether the enemy should run away on sight or not.
 - `Experience points` - Specifies the amount of experience which should be split between party members upon defeat of the enemy.
 - `Fire`/`Flash`/`Freeze`/`Hypnosis`/`Brainshock`/`Paralysis vulnerability` - Describes how the enemy should be affected by specified attack or effect: if it is an attack, the percentage represents the damage that should be dealt to the enemy instead of the one it would normally receive; if it is a status effect, it is the chance that the effect will succeed.
 - `Gender` - Used to tell EarthBound how the text should reference the enemy (as a `male`, `female`, or `neutral` being).
@@ -91,9 +91,9 @@ other enemies in the battle disappear upon defeat of the boss). `Boss Flag` does
 - `Item Dropped` - Points to the item from item_configuration_table.yml, if any, using its ID.
 - `Item Rarity` - If an `Item Dropped` is provided, its rarity must be specified here, which can take be either `1/128`, `2/128`, `4/128`, `8/128`, `16/128`, `32/128`, `64/128`, or `128/128`.
 - `Max Call` - References the maximal number of enemies that can be called by the current enemy if it calls for help.
-- `Mirror Success Rate` - Represents the chance that Poo’s Mirror ability will succeed using a percentage (despite the absence of a % sign).
+- `Mirror Success Rate` - Represents the chance that Poo's Mirror ability will succeed using a percentage (despite the absence of a % sign).
 - `Miss Rate` - The chance that the enemy will miss its attack upon the player character, with `0` being
-“always hit” and `16` being “always miss”.
+"always hit" and `16` being "always miss".
 - `Money` - The amount of money the enemy will drop upon being defeated.
 - `Movement pattern` - Specifies the type of movement to use on the world map.
 - `Music` - The musical piece which should play during the battle, assuming this enemy is the one encountered on the world map.
@@ -109,7 +109,7 @@ what it does?
 
 ## Enemy Groups
 
-The groups of enemies encountered in battle are described in `enemy_groups.yml`, and allow you to control what types of enemies should be available in one group initially, what backgrounds should be displayed (see below for configuring these), and more. For example, let’s take the group that makes up the Titanic Ant boss:
+The groups of enemies encountered in battle are described in `enemy_groups.yml`, and allow you to control what types of enemies should be available in one group initially, what backgrounds should be displayed (see below for configuring these), and more. For example, let's take the group that makes up the Titanic Ant boss:
 
 ```yml
 450:
@@ -125,7 +125,7 @@ The groups of enemies encountered in battle are described in `enemy_groups.yml`,
 
 - `Background 1` and `Background 2` - Specify two possible animated background to layer when the battle begins, as defined in `bg_data_table.yml`. If only one is specified, it should have a color depth of 4; if two are specified, they should have color depths of 2.
 - `Enemies` - a list of enemies to add to the enemy group, with the following format: `{Amount: number_of_enemies, Enemy: ID_of_enemy}`, where the ID references the IDs of `enemy_configuration_table.yml`.
-- `Fear event flag` - Specifies the flag which will determine the enemy group’s fleeing behavior, as
+- `Fear event flag` - Specifies the flag which will determine the enemy group's fleeing behavior, as
 set with the next property.
 - `Fear mode` - Describes the way the enemy group will behave according to the specified flag; it can
 either be `run away if flag is unset` or `run away if flag is set`.

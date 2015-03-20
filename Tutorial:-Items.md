@@ -1,6 +1,6 @@
 # Items
 
-In our modern, materialistic and consumerist societies, where would we be without our precious items? EagleLand seems to have adopted a similar consumerist philosophy, which is why there is such a variety of items available, in and out of battle. And, wouldn’t you know it, CoilSnake allows you to customize them too.
+In our modern, materialistic and consumerist societies, where would we be without our precious items? EagleLand seems to have adopted a similar consumerist philosophy, which is why there is such a variety of items available, in and out of battle. And, wouldn't you know it, CoilSnake allows you to customize them too.
 
 _List of files used:_
 - `condiment_table.yml`
@@ -11,7 +11,7 @@ _List of files used:_
 
 ## Configuring Items
 
-The standard properties for items are all set in `item_configuration_table.yml`. Let’s look at the entry for the Super plush bear.
+The standard properties for items are all set in `item_configuration_table.yml`. Let's look at the entry for the Super plush bear.
 
 ```yml
 3:
@@ -56,7 +56,7 @@ Again, a great deal of this should seem familiar.
   - `17` - ranged weapons (guns, yo-yos, beams...)
   - `20` - items that can be equipped on the body
   - `24` - items that can be equipped on the arms
-  - `28` - items that can be equipped in the “Other” section
+  - `28` - items that can be equipped in the "Other" section
   - `32` - food items
   - `36` - beverages and capsules
   - `40` - condiments
@@ -64,13 +64,13 @@ Again, a great deal of this should seem familiar.
   - `48` - items with special properties
   - `52` - one-use items
   - `53` - items which boost/lower stats in battle
-  - `56` - miscellaneous items which don’t fit elsewhere,
+  - `56` - miscellaneous items which don't fit elsewhere,
   - `58` - are for items which will only work if a sector property is set,
-  - `59` - game items that aren’t directly used.
+  - `59` - game items that aren't directly used.
 
 ## Condiments
 
-Condiments get a special treatment, since they allow for “upgrading” of food items. The food items which can get upgraded are defined in `condiment_table.yml`. Each block corresponds to one item in `item_configuration_table.yml`; let’s look at the one applied to Luxury jerky:
+Condiments get a special treatment, since they allow for "upgrading" of food items. The food items which can get upgraded are defined in `condiment_table.yml`. Each block corresponds to one item in `item_configuration_table.yml`; let's look at the one applied to Luxury jerky:
 
 ```yml
 40:
@@ -83,10 +83,10 @@ Condiments get a special treatment, since they allow for “upgrading” of food
   run time: 0
 ```
 
-It might not be immediately obvious what all of these do, so let’s take a look at them.
+It might not be immediately obvious what all of these do, so let's take a look at them.
 
 - `food` - The ID of the food item defined in `item_configuration_table.yml`.
-- `condiment 1` and `condiment 2` - Indicates the two condiments’ IDs from `item_configuration_table.yml` which can be applied to this item.
+- `condiment 1` and `condiment 2` - Indicates the two condiments' IDs from `item_configuration_table.yml` which can be applied to this item.
 - `effect` - The type of effect the condiment will have on the food item. This can either be `restore hp`, `restore pp`, `restore hp/pp`, `increase random stat`, `increase iq`, `increase guts`, `increase speed`, `increase vitality`, `increase luck`, or `no visible effect`.
 - `good recover` - The statistical gain any character but Poo will receive.
 - `bad recover` - The statistical gain Poo will receive.
@@ -111,8 +111,8 @@ There are two other files used in conjunction with items. The first is `timed_it
 - `New Item` - The ID of the item to transform into.
 - `Sound Effect` - The sound effect, if any, to play if the item is in any playable character's inventory. It shall repeated with the frequency set by `Sound Frequency`.
 
-Additionally, the Li’l UFO and the Cute Li’l UFO have a special property whereby they might drop a
-random “consolation item”. The consolation_item_table.yml file lists all the possible items they can drop. The file is completely self-explanatory: `Enemy ID` points to the appropriate UFO in `enemy_configuration_table.yml`, and the `Item ID`s are the ones defined in `item_configuration_table.yml`.
+Additionally, the Li'l UFO and the Cute Li'l UFO have a special property whereby they might drop a
+random "consolation item". The consolation_item_table.yml file lists all the possible items they can drop. The file is completely self-explanatory: `Enemy ID` points to the appropriate UFO in `enemy_configuration_table.yml`, and the `Item ID`s are the ones defined in `item_configuration_table.yml`.
 
 ## Timed Deliveries
 
@@ -140,7 +140,7 @@ certain time to arrive; these times are defined in `timed_delivery_table.yml` as
 
 This is the definition for a delivery by Mach Pizza.
 
-- `Delivery Failure Text Pointer` - Indicates the text to be displayed when the delivery couldn’t
+- `Delivery Failure Text Pointer` - Indicates the text to be displayed when the delivery couldn't
 be made (because the area is unreachable).
 - `Delivery Success Text Pointer` - Indicates the text displayed upon a successful delivery of the requested item.
 - `Event Flag` - The flag which, once set, schedules the delivery, and is unset once the delivery is
@@ -151,4 +151,4 @@ completed.
 
 ## Conclusion
 
-Now that you know how to manage items, it’s time to make sure the player can purchase them from shops... keep reading.
+Now that you know how to manage items, it's time to make sure the player can purchase them from shops... keep reading.

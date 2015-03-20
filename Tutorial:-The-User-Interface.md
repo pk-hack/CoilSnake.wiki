@@ -11,7 +11,7 @@ List of files used:
 
 ## Windows, Fonts, and Logos
 
-EarthBound uses windows to interact with the user; their appearance is defined in the `Windows1_X.png` files in `WindowGraphics/`, where the color palette is provided, along with the special images (such as “SMAAAASH!!”), the status icons, the HP/PP icons... Additionally, the `Windows2_X.png` files provide window borders and corners. The images 0 through 4 are used for the flavors listed in `flavor_names.txt` (in order), whereas 5 is used when a character is dead.
+EarthBound uses windows to interact with the user; their appearance is defined in the `Windows1_X.png` files in `WindowGraphics/`, where the color palette is provided, along with the special images (such as "SMAAAASH!!"), the status icons, the HP/PP icons... Additionally, the `Windows2_X.png` files provide window borders and corners. The images 0 through 4 are used for the flavors listed in `flavor_names.txt` (in order), whereas 5 is used when a character is dead.
 
 _**Note:**_ CoilSnake does not actually use anything but `Windows1_0.png` and `Windows2_0.png` for the layout of the windows. The other files are used purely to get the color for the other flavors.
 
@@ -44,4 +44,4 @@ There is one main file for editing the interface test: `text_misc.yml`. It conta
 
 ## Conclusion
 
-Modifying the interface might be useful for major changes to EarthBound (for example, a complete redesign of the menu interface). Looks aren’t everything, though – sound matters too, which is why we’ll look at music in the next chapter.
+Modifying the interface might be useful for major changes to EarthBound (for example, a complete redesign of the menu interface). Looks aren't everything, though – sound matters too, which is why we'll look at music in the next chapter.

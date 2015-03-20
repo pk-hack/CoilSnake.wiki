@@ -18,9 +18,9 @@ _List of files used:_
 
 ## Names
 
-This is a minor feature, but it might interest you if you are doing a complete overhaul of EarthBound. You can change the default names proposed to you (by the “Don’t Care” option) in the `dont_care_names.yml` file, where `0` is Ness, `1` is Paula, `2` is Jeff, and so on. A total of seven suggested names can be specified in total.
+This is a minor feature, but it might interest you if you are doing a complete overhaul of EarthBound. You can change the default names proposed to you (by the "Don't Care" option) in the `dont_care_names.yml` file, where `0` is Ness, `1` is Paula, `2` is Jeff, and so on. A total of seven suggested names can be specified in total.
 
-You can enforce names upon the user, if you so choose, through the use of the `naming_skip.yml` file. Setting `Enable Skip` to `true` skips the naming sequence once a new game is started, using the names specified in that file instead. Optionally, you can set `Enable Summary` to true if you want to show the player the names that are going to be set (if the user clicks “Nope” on the summary screen, he’ll just be taken back to the summary screen once more).
+You can enforce names upon the user, if you so choose, through the use of the `naming_skip.yml` file. Setting `Enable Skip` to `true` skips the naming sequence once a new game is started, using the names specified in that file instead. Optionally, you can set `Enable Summary` to true if you want to show the player the names that are going to be set (if the user clicks "Nope" on the summary screen, he'll just be taken back to the summary screen once more).
 
 ## Leveling Up
 
@@ -38,4 +38,4 @@ Finally, `playable_char_gfx_table.yml` is in various ways analogous in purpose t
 ## Conclusion
 With the ability to completely customize the main playable characters, you can potentially completely
 remake the game, each character coming from a different place, having a different personality and even a
-different appearance! It’s all up to you.
+different appearance! It's all up to you.

@@ -6,7 +6,7 @@ _List of files used:_
 - `map_music.yml`
 
 Each block in `map_music.yml` represents a set of background music tracks which can be played back by EarthBound at certain locations. The IDs for these entries are used in `map_sectors.yml` (which
-you should not edit manually, but instead use the EB Project Editor to edit). Let’s look at map music entry 35:
+you should not edit manually, but instead use the EB Project Editor to edit). Let's look at map music entry 35:
 
 ```yml
 35:
