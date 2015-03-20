@@ -67,7 +67,7 @@ You'll need the EB Project Editor for this step, although for the purpose of thi
 
 <img align="right" src="tutorial_images/eb_project_editor.png" />
 
-When you first open it, you should see a tiny, unassuming initial screen, something like the one pictured to the right. You can't really do anything yet with it, so click on the folder icon to open your `Project.snake` file. It might take a while to load all of the necessary data, but the EB Project Editor will get there eventually; you'll know when it's ready when all three buttons light up. We don't want to edit existing tilesets or handle door mechanisms, so open up the Map Editor.
+When you first open it, you should see a tiny, unassuming initial screen, something like the one pictured to the right. You can't really do anything yet with it, so click on the folder icon to open your project's `Project.snake` file. It might take a while to load all of the necessary data, but the EB Project Editor will get there eventually; you'll know when it's ready when all three buttons light up. We don't want to edit existing tilesets or handle door mechanisms, so open up the Map Editor.
 
 ![](tutorial_images/map_editor.png)
 
