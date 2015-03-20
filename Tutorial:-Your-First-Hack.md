@@ -86,7 +86,7 @@ Ness’ bedroom should now look something like this:
 CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. Go ahead and create an empty `robot.ccs` file with a text editor of your choice, and write this text into it:
 ```
 hello_world:
-"@Hello World!" end
+    "@Hello World!" end
 ```
 
 This will make our NPC say “Hello World!” to Ness, then stop the conversation. Neat, isn’t it?
