@@ -65,7 +65,7 @@ all available in the `Logos/` directory, and can be edited like any other image 
 
 ## Interface Text
 
-There is one main file for editing the interface test: `text_misc.yml`. It contains a great number of miscellaneous strings for you to edit.
+There is one main file for editing the interface text: `text_misc.yml`. It contains a great number of miscellaneous strings for you to edit.
 
 ## Conclusion
 
