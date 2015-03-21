@@ -24,7 +24,7 @@ You'll also notice the **Edit** button in this tab, next to where you've selecte
 ## Upgrade
 ![](tutorial_images/upgrade.png)
 
-The **Upgrade** tab is used to convert a CoilSnake project created with a previous version of CoilSnake to the latest CoilSnake projectformat, while preserving existing data. You need to provide a clean, unmodified ROM to serve as a reference, and the Project Directory to be upgraded by CoilSnake.
+The **Upgrade** tab is used to convert a CoilSnake project created with a previous version of CoilSnake to the latest CoilSnake project format, while preserving existing data. You need to provide a clean, unmodified ROM to serve as a reference, and the Project Directory to be upgraded by CoilSnake.
 
 ## Decompile Script
 ![](tutorial_images/decompile_script.png)
