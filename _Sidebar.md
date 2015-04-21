@@ -24,5 +24,4 @@
   1. [[Tile Editor | Tutorial: Tile Editor]]
   1. [[Map Editor | Tutorial: Map Editor]]
   1. [[Door Editor | Tutorial: Door Editor]]
-1. See Also
-  1. [How to Translate EarthBound](https://forum.starmen.net/forum/Community/PKHack/A-Guide-to-Translating-EarthBound/page/1)
+1. [[Translating Earthbound | Tutorial: Translating EarthBound]]
