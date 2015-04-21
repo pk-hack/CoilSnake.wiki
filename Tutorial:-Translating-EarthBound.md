@@ -27,8 +27,9 @@ Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how
 3. Select your EarthBound ROM  
 4. Now click on the "Browse" button next to the "Output Directory:" field  
 5. Choose where you want to save your translation project (YES, this is where all the files for your translation project will be stored, choose a good place!)  
-6. Now press the big "Decompile" button at the bottom  
-"Watch a video of these steps":https://youtu.be/qxIq2JK-4Ms
+6. Now press the big "Decompile" button at the bottom
+
+Watch a video of these steps: https://youtu.be/qxIq2JK-4Ms
 
 ### Adding Text to Your Translation Project
 Now that we have our base project created, it's time to add all of EarthBound's text to it
@@ -39,8 +40,9 @@ Now that we have our base project created, it's time to add all of EarthBound's 
 4. Select your EarthBound ROM  
 5. Now click on the "Browse..." button next to the Project: field and go to the directory of the coilsnake project we created above  
 6. Make sure that the path in the Project: field is to the actual folder where all your project files are stored  
-7. Now click on the big "Decompile Script" button  
-"Watch a video of these steps":http://youtu.be/C6bkgrGB-n8
+7. Now click on the big "Decompile Script" button
+
+Watch a video of these steps: http://youtu.be/C6bkgrGB-n8
 
 Another thing you will want to do now is go into your project directory and copy the ccscript folder and back it up somewhere. It contains all of the game text for EarthBound, and having an original copy somewhere will be an invaluable reference in the future.
 
@@ -77,8 +79,9 @@ Now that you have edited a line that you can easily find in the game, save your 
 6. Click on "Browse..." next to the Output ROM: field and create a new file with whatever name you want  
 7. Click on the big "Compile" button  
 8. CoilSnake will ask you if you want to expand your ROM. Say yes and it will expand your EarthBoundExpanded rom for you  
-9. Now sit back and let the compilation process complete  
-"Watch a video of these steps":http://youtu.be/cjVKUQSSkhQ
+9. Now sit back and let the compilation process complete
+  
+Watch a video of these steps: http://youtu.be/cjVKUQSSkhQ
 
 Now open up the newly created file with an emulator, and you'll be testing out your translation!
 
