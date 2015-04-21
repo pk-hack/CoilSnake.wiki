@@ -24,4 +24,4 @@
   1. [[Tile Editor | Tutorial: Tile Editor]]
   1. [[Map Editor | Tutorial: Map Editor]]
   1. [[Door Editor | Tutorial: Door Editor]]
-1. [[Translating Earthbound | Tutorial: Translating EarthBound]]
+1. [[Translating EarthBound | Tutorial: Translating EarthBound]]
