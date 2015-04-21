@@ -21,6 +21,7 @@ The first thing you'll need to do is get [CoilSnake](http://kiij.github.io/CoilS
 
 ### Creating your Translation Project
 Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how to get one, but they're pretty easy to find. Just ask your pal google and don't click on any questionable ads/links in the process.
+
 1. Open up CoilSnake and select the Decompile tab  
 2. Click on the "Browse..." button next to the ROM: field  
 3. Select your EarthBound ROM  
@@ -30,7 +31,8 @@ Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how
 "Watch a video of these steps":https://youtu.be/qxIq2JK-4Ms
 
 ### Adding Text to Your Translation Project
-Now that we have our base project created, it's time to add all of EarthBound's text to it  
+Now that we have our base project created, it's time to add all of EarthBound's text to it
+
 1. Back the project you just made somewhere - This helps if something goes wrong or you want to look at original files at some point  
 2. Click on the Decompile Script tab in CoilSnake  
 3. Click on the "Browse..." button next to the ROM: field  
@@ -50,6 +52,7 @@ All of the main game text is now located in the **ccscript** folder in your tran
 The ccscript folder now contains ccs files, most of which are data_xx.ccs. Please don't worry about main.ccs, this is a file that allows the game to know where all your translated text is, which means you don't have to worry how long or short your translation is compared to the original English, it's all handled for you. This may sound standard, but back in the day this wasn't the case, and translating EarthBound back then was a PAIN!
 
 In all the data files, you'll notice that it's not just plain text you're looking at. Here are some descriptions of what you're seeing:
+
 * **Normal Text:** You can tell if something is normal text if it is surrounded by quotation marks AND doesn't appear between square [ ] or curly { } braces. The Normal Text is really all you need to worry about translating, at least for now. Keep reading to learn more.
 * **Labels:** labels are what ccscript uses to organize blocks of text. They are a name, followed by a colon, such as l_0xc52d54: You do *NOT* want to edit these.
 * **Control codes:** These are hexidecimal values surrounded by square brackets, such as [1C 02 00].  Again, you do _NOT_ want to edit these, they tell the game all kinds of vital instructions. Later on, we will talk about how to move these around and better understand what they do to make your translation perfect.
@@ -64,7 +67,8 @@ So! Go ahead and open up each of the data files and edit the normal text that ap
 
 ## Trying Out Your Translation
 ### Compiling Your ROM
-Now that you have edited a line that you can easily find in the game, save your changes and go into CoilSnake once more. Before getting started, you'll need to copy your EarthBound ROM:  
+Now that you have edited a line that you can easily find in the game, save your changes and go into CoilSnake once more. Before getting started, you'll need to copy your EarthBound ROM:
+
 1. Copy your EarthBound ROM and rename it to something like EarthBoundExpanded.smc  
 2. Click on the Compile tab in CoilSnake  
 3. Click on the "Browse..." button next to the Base ROM field  
@@ -182,15 +186,16 @@ So! The á character is on the last row. It's in the [c0] spot, so to write Olá
 Ol[c0]!
 
 So, the codes for each of the characters in the entire font, with the rows and columns corresponding to each tile in your image file, would look like this:
-
-`50 51 52 53 54 55 56 57 58 59 5A 5B 5C 5D 5E 5F`  
-`60 61 62 63 64 65 66 67 68 69 6A 6B 6C 6D 6E 6F`  
-`70 71 72 73 74 75 76 77 78 79 7A 7B 7C 7D 7E 7F`  
-`80 81 82 83 84 85 86 87 88 89 8A 8B 8C 8D 8E 8F`  
-`90 91 92 93 94 95 96 97 98 99 9A 9B 9C 9D 9E 9F`  
-`A0 A1 A2 A3 A4 A5 A6 A7 A8 A9 AA AB AC AD AE AF`  
-`B0 B1 B2 B3 B4 B5 B6 B7 B8 B9 BA BB BC BD BE BF`  
-`C0 C1 C2 C3 C4 C5 C6 C7 C8 C9 CA CB CC CD CE CF`  
+```
+50 51 52 53 54 55 56 57 58 59 5A 5B 5C 5D 5E 5F  
+60 61 62 63 64 65 66 67 68 69 6A 6B 6C 6D 6E 6F  
+70 71 72 73 74 75 76 77 78 79 7A 7B 7C 7D 7E 7F  
+80 81 82 83 84 85 86 87 88 89 8A 8B 8C 8D 8E 8F  
+90 91 92 93 94 95 96 97 98 99 9A 9B 9C 9D 9E 9F  
+A0 A1 A2 A3 A4 A5 A6 A7 A8 A9 AA AB AC AD AE AF  
+B0 B1 B2 B3 B4 B5 B6 B7 B8 B9 BA BB BC BD BE BF  
+C0 C1 C2 C3 C4 C5 C6 C7 C8 C9 CA CB CC CD CE CF
+```
 
 The easiest way to do this, or at least the way I did, was to write all the translation normally, and then do a search and replace for each of the special characters in my expanded font. So, in my original ccs files I would have written "Olá!", but then I would have done a find and replace and replaced all occurrences of á with [c0] when I was done.
 
