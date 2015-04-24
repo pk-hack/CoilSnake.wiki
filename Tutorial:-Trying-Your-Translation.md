@@ -1,16 +1,16 @@
 # Trying Out Your Translation
-### Compiling Your ROM
+## Compiling Your ROM
 Now that you have edited a line that you can easily find in the game, save your changes and go into CoilSnake once more. Before getting started, you'll need to copy your EarthBound ROM:
 
 1. Copy your EarthBound ROM and rename it to something like EarthBoundExpanded.smc  
-2. Click on the Compile tab in CoilSnake  
-3. Click on the "Browse..." button next to the Base ROM field  
-4. Find the ROM you renamed to EarthBoundExpanded.smc  
-5. Click on "Browse..." next to the Project: field and navigate to your project folder  
-6. Click on "Browse..." next to the Output ROM: field and create a new file with whatever name you want  
-7. Click on the big "Compile" button  
-8. CoilSnake will ask you if you want to expand your ROM. Say yes and it will expand your EarthBoundExpanded rom for you  
-9. Now sit back and let the compilation process complete
+1. Click on the Compile tab in CoilSnake  
+1. Click on the "Browse..." button next to the Base ROM field  
+1. Find the ROM you renamed to EarthBoundExpanded.smc  
+1. Click on "Browse..." next to the Project: field and navigate to your project folder  
+1. Click on "Browse..." next to the Output ROM: field and create a new file with whatever name you want  
+1. Click on the big "Compile" button  
+1. CoilSnake will ask you if you want to expand your ROM. Say yes and it will expand your EarthBoundExpanded rom for you  
+1. Now sit back and let the compilation process complete
   
 Watch a video of these steps: http://youtu.be/cjVKUQSSkhQ
 
