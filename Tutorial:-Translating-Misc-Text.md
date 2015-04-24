@@ -13,3 +13,148 @@ When CoilSnake writes all the text you translated into the game, it converts eac
 Luckily, in the original ROM for EarthBound there are thousands of memory locations that contain what is called a pointer. A pointer tells the game where to find a specific value. There are pointers that tell the game where to find sprites, pointers that tell the game where to find strings of text, and much more. By changing these pointers so they point to new locations in our expanded memory, we can let the game know where all the new stuff we've made is.
 
 Changing a pointer is particularly valuable when we have something that is bigger than it was in the original EarthBound ROM.
+
+Modifying pointers can be pretty complicated, but luckily CCScript makes it pretty easy!
+
+## Misc Text
+Here is a list of all the different text_misc.yml values. This is a list of links, and each link leads to a downloadable file you can put in your ccscript folder to be able to use a string longer than in the English version of the game. If the translated string for any of these is the same size or smaller than the original English value, then you don't need to use the file for that text. BUT, if your translation is bigger at all, you should put the file for that string in your ccscript folder. If any of these do not currently have a link, it's because I haven't looked into how to make a fix for that text. Send me a message and I'll look into getting a file for it!
+
+**Ailments**  
+  * Ailment 01  
+  * Ailment 02  
+  * Ailment 03  
+  * Ailment 04  
+  * Ailment 05  
+  * Ailment 06  
+  * Ailment 07  
+  * Ailment 08  
+  * Ailment 09  
+  * Ailment 10  
+
+**Battle Menu**  
+  * Auto Fight  
+  * Bash  
+  * Defend  
+  * Do Nothing  
+  * Goods  
+  * Mirror  
+  * PSI  
+  * Pray  
+  * Run Away  
+  * Shoot  
+  * Spy  
+
+**Equip Menu**  
+  * Arms  
+  * Arms Window Title  
+  * Body  
+  * Body Window Title  
+  * Defense  
+  * No Equip  
+  * Offense  
+  * Other  
+  * Other Window Title  
+  * To  
+  * Unequip  
+  * Weapon  
+  * Weapon Window Title  
+
+**Item Menu**  
+  * Drop  
+  * Give  
+  * Help  
+  * Use  
+
+**Menu Action Targets**  
+  * Where  
+  * Where 2  
+  * Which  
+  * Who  
+  * Whom  
+
+**Other**  
+  * Lumine Hall Text  
+  *   * eu serei.... O que vai acontecer com a gente? Oh, o que [c4] isso? Meus  
+  *   * pensamentos est[c2]o aparecendo na parede... Ou ser[c0] que...?  
+  * Player Name Prompt  
+
+**Out of Battle Menu**  
+  * Check  
+  * Equip  
+  * Goods  
+  * PSI  
+  * Status  
+  * Talk to  
+
+**PSI Menu**  
+  * PP Cost  
+  * Row Back  
+  * [Row Front](https://dl.dropboxusercontent.com/u/8482/MiscText/Row_Front.ccs)  
+  * Row To  
+  * To all enemies  
+  * To all of us  
+  * To all of us 2  
+  * To enemy  
+  * To one enemy  
+  * To one enemy 2  
+  * To one of us  
+  * To one of us 2  
+  * To row of foes  
+  * himself  
+
+**PSI Types**  
+  * Assist  
+  * Offense  
+  * Other  
+  * Recover  
+
+**Starting Text**  
+  * Ask Name 1  
+  * Ask Name 2  
+  * Ask Name 3  
+  * Ask Name 4  
+  * Ask Name Food  
+  * Ask Name PSI  
+  * Ask Name Pet  
+  * Confirm All  
+  * Confirm All No  
+  * Confirm All Yes  
+  * Confirm Delete  
+  * Confirm Delete No  
+  * Confirm Delete Yes  
+  * Confirm Food  
+  * Confirm PSI  
+  * Continue  
+  * Copy  
+  * Copy to where?  
+  * Delete  
+  * Select Sound  
+  * Select Sound Mono  
+  * Select Sound Stereo  
+  * Select Speed  
+  * Select Style  
+  * Set Up  
+  * Start New Game  
+  * Text Speed  
+  * Text Speed Fast  
+  * Text Speed Medium  
+  * Text Speed Slow  
+
+**Status Window**  
+  * Defense  
+  * Exp. for next level  
+  * Experience Points  
+  * Guts  
+  * Hit Points  
+  * IQ  
+  * Level  
+  * Luck  
+  * Offense  
+  * PSI Prompt  
+  * Psychic Points  
+  * Speed  
+  * Vitality  
+
+**Window Titles**  
+  * Escargo Express Window Title  
+  * Phone Window Title  
