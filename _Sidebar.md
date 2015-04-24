@@ -25,3 +25,4 @@
   1. [[Map Editor | Tutorial: Map Editor]]
   1. [[Door Editor | Tutorial: Door Editor]]
 1. [[Translating EarthBound | Tutorial: Translating EarthBound]]
+  1. [[Translating The Main Text | Tutorial: Translating Main Text]]
