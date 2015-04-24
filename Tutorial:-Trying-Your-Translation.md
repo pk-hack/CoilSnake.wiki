@@ -1,4 +1,4 @@
-## Trying Out Your Translation
+# Trying Out Your Translation
 ### Compiling Your ROM
 Now that you have edited a line that you can easily find in the game, save your changes and go into CoilSnake once more. Before getting started, you'll need to copy your EarthBound ROM:
 
