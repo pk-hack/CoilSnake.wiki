@@ -1,0 +1,15 @@
+# Translating text_misc.yml
+Text_misc.yml is difficult to translate because the text in this file will all be inserted back into the same place the text was originally pulled from. This is problematic because it means you cannot make the text any longer than it was originally. So, if a string was originally seven characters in English, it will only be able to be seven characters in your target language.
+
+So, how do you fix this? To understand, we'll first go over the concept of pointers and memory addresses. If you already understand this, feel free to skip over the next section.
+
+## Memory and Pointers
+The EarthBound ROM is made up of bits of information, binary values represented by 1s and 0s. To keep things nice and simple, these 1s and 0s are represented by hexadecimal values. Sounds complicated, I know, but believe me. It really does make things much simpler. So! Hexadecimal is pretty simple! It's a method of counting that has 16 values. Where the normal way we count has 10 values (0 1 2 3 4 5 6 7 8 9), hexadecimal has another 6 values for a total of 16 (0 1 2 3 4 5 6 7 8 9 A B C D E F).
+
+So, why is this important? Remember when we setup a font, and we represented each character in the new characters we added with a value like B0? B0 is a hexadecimal value, and when the game sees it in the right context, it knows to print out a character from your expanded font! Very cool. While hexadecimal is used for things like the font, it is also used to indicate locations in the EarthBound ROM. Each byte in the ROM is represented by an address. For reference, a byte is two hexadecimal digits, such as C0, which means each letter in the game text takes up a byte!
+
+When CoilSnake writes all the text you translated into the game, it converts each character into a byte and puts it into the EarthBound ROM. Most of this text is added to a portion of the ROM known as Expanded Memory. It's called this because we made the EarthBound ROM a little bigger so we could add more stuff to it. And since we added things to the game, it means that the original game has no idea that any of that stuff is there. Because of this, we have to change a few things in the original ROM space to let it know where to find our new text.
+
+Luckily, in the original ROM for EarthBound there are thousands of memory locations that contain what is called a pointer. A pointer tells the game where to find a specific value. There are pointers that tell the game where to find sprites, pointers that tell the game where to find strings of text, and much more. By changing these pointers so they point to new locations in our expanded memory, we can let the game know where all the new stuff we've made is.
+
+Changing a pointer is particularly valuable when we have something that is bigger than it was in the original EarthBound ROM.
