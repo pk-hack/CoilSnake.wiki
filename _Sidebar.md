@@ -29,3 +29,4 @@
   1. [[Trying Out Your Translation | Tutorial: Trying Your Translation]]
   1. [[Translating Enemies and Items | Tutorial: Translating Items and Enemies]]
   1. [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
+  1. [[Translating Misc Text | Tutorial: Translating Misc Text]]
