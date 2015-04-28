@@ -30,3 +30,4 @@
   1. [[Translating Enemies and Items | Tutorial: Translating Items and Enemies]]
   1. [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
   1. [[Translating Misc Text | Tutorial: Translating Misc Text]]
+  1. [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
