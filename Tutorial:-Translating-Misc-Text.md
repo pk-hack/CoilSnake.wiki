@@ -35,7 +35,7 @@ Also, for all of these files to work, grab my copy of [asm65816.ccs](https://dl.
 
 **Battle Menu**  
   * Auto Fight  
-  * Bash  
+  * [Bash](https://dl.dropboxusercontent.com/u/8482/MiscText/bash.ccs)  
   * Defend  
   * Do Nothing  
   * Goods  
@@ -76,8 +76,6 @@ Also, for all of these files to work, grab my copy of [asm65816.ccs](https://dl.
 
 **Other**  
   * Lumine Hall Text  
-  *   * eu serei.... O que vai acontecer com a gente? Oh, o que [c4] isso? Meus  
-  *   * pensamentos est[c2]o aparecendo na parede... Ou ser[c0] que...?  
   * Player Name Prompt  
 
 **Out of Battle Menu**  
