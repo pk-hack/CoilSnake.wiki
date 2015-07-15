@@ -43,4 +43,4 @@ You can go ahead and add these three files to the ccscript folder in your Coilsn
 
 Now that you have edited the data_gender.ccs file, you can go ahead and edit the main text files, replacing the control code [1C 05 00] with {call(data_gender.item_article)} for indefinite articles and {call(data_gender.item_def_article)} for definite articles.
 
-If you want to try it out, I suggest editing data_35.ccs first, since it contains the text for the item boxes (Specifically, in line 431.)
+If you want to try it out, I suggest editing data_35.ccs first, since it contains the text for the item boxes in line 431. As an example, here is how that line would look like if you wanted to add an indefinite article to the item name:   "@There is {call(data_gender.item_article)} inside![03]" eob
