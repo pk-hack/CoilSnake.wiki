@@ -26,6 +26,76 @@ EarthBound supports three gender options:
 
 In my translation, since Portuguese doesn't need the neutral form, I used neutral to indicate that the enemy's name **is a proper noun**. This allows me to provide options in the text to NOT include an article when referring to the enemy.
 
+### Enemy articles
+
+First things first. You need to set the "THE" flag to 0 for all enemies and then update the gender for all enemies to reflect the gender of their name as outlined above.
+
+The next thing you need to know is how the control code [1C 14 XX] works. It checks the gender or number of the USER in a line (represented in ccscript as {user}). So if there is text somewhere, especially in battle, where you want to insert an article before the {user}, you can use a combination of two control codes: [1C 14 XX] and [09 XX {e(label)} ...]
+
+[1C 14 02] checks for number (for example, the number of enemies in a fight), and [1C 14 01] checks for gender.
+
+With [1C 14 01]:
+    It returns 01 if the enemy is Male
+    It returns 02 if the enemy is Female
+    It returns 03 if the enemy if neutral
+
+This works great with [09 XX ...] because it checks working memory and jumps to one of several locations based on the value there, and that's exactly where 1C 14 stores its result.
+
+So, if you have [1C 14 01] it will check for the gender of the current {user} and then drop the result into working memory. Then, you need to get 09 XX setup to properly handle the result. Since 1C 14 can have three different results, we set it up like this: [09 03 {e(label_1)}{e(label_2)}{e(label_3)}] where 03 corresponds with the range of results we can get from 1C 14 01, and then each of the {e(label_x)} point to a label somewhere in ccs that contains the text we want to display. We do the same thing with number, which is [1C 14 02], and that one will be setup with a [09 01 {e(label_1)}] because it only needs to check for one thing: is this more than one individual or several?
+
+I know that is a lot of information, but here is a basic example. Again, this is in Portuguese:
+
+// Here we check 1C 14 02, which checks number
+// If we get back 1 we have only ONE, and we jump to where we handle singular
+// Otherwise we start writing the line for a group, and then jump to where we handle gender for it
+l_0xef790b:
+    "[1C 14 02][09 01 {e(l_0xef792b)}]O grupo d" goto(l_group_gender) eob
+
+// This is where we handle singular, which means we need to check gender
+l_0xef792b:
+    "[1C 14 01][09 03 {e(l_singular_male)} {e(l_singular_female)} {e(l_singular_neutral)}]" eob
+
+// This is where we determine the gender with a group
+l_group_gender:
+	"[1C 14 01][09 03 {e(l_plural_male)} {e(l_plural_female)} {e(l_plural_neutral)}]" eob
+
+// Here we have results for singular gender
+l_singular_male:
+	"O {user}" eob
+
+l_singular_female:
+	"A {user}" eob
+
+l_singular_neutral:
+	"{user}." eob
+
+// The following are results for plural gender
+l_plural_male:
+	"o {user}." eob
+
+l_plural_female:
+	"a {user}." eob
+	
+l_plural_neutral:
+	"e {user}." eob
+
+This can be used in a TON of places in the game. Anywhere you need to determine gender or number, experiment with 14 1C!
+
+NOW! The most important part of all of this is that this has some SERIOUS limitations. The basic of it is: In combat, every ability has a USER and a TARGET. The USER works with [ 1C 14 XX ] but TARGET does not. And because of this, out of the box battle text will be inconsistent with how it uses articles. If an enemy is a user you will get the article to appear, but it will not work out with when the enemy is a target, and having articles show up only half the time is messy. Here is an example from Portuguese again:
+
+I added code to check for USER gender and number, and I attempted to do the same with TARGET situations. Here were my results:
+
+Notice here that the O (Masculine singular "The" in Portuguese) is there:
+O Guarda de Pedra atacou com um golpe destruidor!
+
+Now here is a line when the same enemy is a TARGET:
+
+Guarda de Pedra sentiu uma tontura e perdeu 15 HP!
+
+Articles weren't working. The code to CHECK and ATTEMPT to show the article was there with the enemy as a target, but it just wasn't working out.
+
+Ultimately I decided to only use the checks for the first line when encountering enemies, which allowed me to handle lines for the number and gender of an enemy in that first line, and then after that I just displayed the name without articles. I know this will work for some languages better than others, but it's the best solution with the system as it exists now. If you REALLY need to show articles everywhere, you'll need to request some custom ASSEMBLY work.
+
 ## Item Configuration Table
 
 This file is very similar to the enemy configuration table, in that it contains information about all the items in the game. Every item is represented by a number, followed by its attributes.
