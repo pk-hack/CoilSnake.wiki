@@ -152,7 +152,7 @@ This SNES address will be helpful to create a custom CCS file in which we are go
 
 Now, remember the complete 10 pairs of bytes pointer we got before?
 
-We are going to take a look into the first pair of bytes that follow the first 85, **A9 35 D8 85 **0E** A9 E1 00 85 10, so for our purposes it will be **0E**.
+We are going to take a look into the first pair of bytes that follow the first 85, A9 35 D8 85 **0E** A9 E1 00 85 10, so for our purposes it will be **0E**.
 
 We are going to use that very same "0E" to implement an ASM code into the CCS file.
 So let's grab the pointer SNES address (0xC4E446) and the "0E" into our CCS file like follows:
