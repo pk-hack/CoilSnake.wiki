@@ -160,7 +160,7 @@ So let's grab the pointer SNES address (0xC4E446) and the "0E" into our CCS file
 `import asm65816`
 `ROM[Pointer SNES Address] = ASMLoadAddress0E (Our_graphics_label)`
 
-`(Our_graphics_label):`
+`Our_graphics_label:`
 
 `"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file (CastTextCompressed.smc)]"`
 
@@ -174,7 +174,7 @@ Now that you have the "CastTextCompressed.smc" opened up in a HEX editor, copy t
 For our example of the Cast text, the CCS file should be as follows:
 
 `import asm65816`
-`ROM[0xC4E446] = ASMLoadAddress0E (cast_text_graphics)
+`ROM[0xC4E446] = ASMLoadAddress0E (cast_text_graphics)`
 
 `cast_text_graphics:`
 
