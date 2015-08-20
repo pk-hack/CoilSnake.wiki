@@ -116,7 +116,7 @@ For example purposes:
 
 Once you have this file, open up it up with any HEX Editor and be prepared to copy the ENTIRE HEX DATA some steps down this tutorial.
 
-_**1. Converting the graphics address from a PC Address to a SNES Address. **_
+_**1. Converting the graphics address from a PC Address to a SNES Address**_
 
 First of, we need to convert the address for the Cast text (0x21DA35) from PC Address to a SNES address.
 This can easily be done by adding BFFE00 to the PC address, so by doing the HEX math:
@@ -144,17 +144,41 @@ The pointers in EarthBound have the following format:
 _NOTE: Because the pointers might have 06, 0A, 0E or 12 after the 85, we will only look for up to the "85" so that we can cover up as many possible pointer types as possible._
 
 So we are going to look for the HEX value "A9 35 D8 85" in our HEX editor, which ended up in one match starting at 0x04E646. This is the pointer address.
-The full pointer consists of 10 pairs of bytes starting with A9, the full pointer for the Cast text graphics is A9 35 D8 85 0E A9 E1 00 85 10.
+The full pointer consists of 10 pairs of bytes starting with A9, the full pointer for the Cast text graphics is **A9 35 D8 85 0E A9 E1 00 85 10**.
 
 We are going to convert the pointer address to SNES address, just like we did at the beginning of this part for the graphics address.
 So for this example, 0x04E646 converted to SNES address is 0xC4E446.
-This SNES address will be helpful 
+This SNES address will be helpful to create a custom CCS file in which we are going to put our entire compressed graphics.
 
+Now, remember the complete 10 pairs of bytes pointer we got before?
+
+We are going to take a look into the first pair of bytes that follow the first 85, **A9 35 D8 85 **0E** A9 E1 00 85 10, so for our purposes it will be **0E**.
+
+We are going to use that very same "0E" to implement an ASM code into the CCS file.
+So let's grab the pointer SNES address (0xC4E446) and the "0E" into our CCS file like follows:
+
+`import asm65816`
+`ROM[Pointer SNES Address] = ASMLoadAddress**0E** (Our_graphics_label)`
+
+`(Our_graphics_label):`
+`"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file (CastTextCompressed.smc)]"`
+
+NOTE: The **0E** might vary, it could be a 06, 0A, 0E or 12, depending on what the pointer we found has after the first "85" HEX value.
+
+
+Remember the SMC file we created at Step 0 with INHAL?
+This is were it comes in handy.
+
+Now that you have the "CastTextCompressed.smc" opened up in a HEX editor, copy the ENTIRE HEX DATA between "[ ]".
+For our example of the Cast text, the CCS file should be as follows:
+
+`import asm65816`
 `ROM[0xC4E446] = ASMLoadAddress0E (cast_text_graphics)`
 
 `cast_text_graphics:`
-`"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file]"`
+`"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file (CastTextCompressed.smc)]"
 
+Now save your CCS file, add it to your "ccscript" folder and compile your project.
 
-
-
+Presto!
+You now have a fully functional custom compressed graphics without having to worry about the palette data or the next data bank being screwed!
