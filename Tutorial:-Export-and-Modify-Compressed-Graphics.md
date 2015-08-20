@@ -8,3 +8,73 @@ These graphics that are known as "compressed graphics", since this data is not v
 * [EarthBound ROM Map](http://datacrystal.romhacking.net/wiki/EarthBound:ROM_map)
 * [Tile Molester v0.19](http://www.romhacking.net/utilities/991/)
 * OPTIONAL: [HxD (HEX Editor)](http://mh-nexus.de/en/downloads.php?product=HxD)
+
+*I recommend that you put all of the files (inhal.exe, exhal.exe, EarthBound ROM (.smc file) and HxD into the same folder for convenience and to avoid issues with file paths in CMD.
+
+1. Knowing what data bank your graphics belong to.
+
+First of all, we need to know what graphics you are looking for and were to find them.
+Let's say that you want to edit the Cast Sequence text _**as an example**_, since those are handled as compressed graphics, you'll need to use this guide for it.
+
+Search in the EarthBound ROM Map website for the word "Cast", you'll find a match here:
+* 21DA35-21E6E6 (000cb2) = Character Names for Cast Sequence
+
+This means that the EarthBound ROM has the data regarding the Cast sequence text between addresses 0x21DA35 and 0x21E6E6. The one that we must focus on is where the data starts, which is 0x21DA35.
+
+2. Decompressing the compressed graphics from the ROM
+
+Now let's open up a CMD (Windows Command Prompt) to be able to run EXHAL (.exe).
+These are the commands we are going to use:
+
+* **To use exhal (the decompressor):**
+`exhal.exe romfile.smc (offset in 0x000000 format) outfile.smc`
+
+* **To insert compressed data into a ROM:**
+`inhal.exe infile.smc romfile.smc (offset in 0x000000 format)`
+
+Let's focus on exhal and follow the example of the Cast text.
+So we got 0x21DA35 as the offset, and our EB ROM is called EarthBound.smc, we should end up with a command in CMD like this one:
+
+* **To use exhal (the decompressor):**
+`exhal.exe EarthBound.smc 0x21DA35 CastText.smc`
+
+*The "CastText.smc" file can be named anyway you like, just remember to add the .smc at the end of it.
+
+After you press Enter, you will see that a file named "CastText.smc" has been created in the same folder as the rest of your other files. This is the file that we are going to use with Tile Molester.
+
+3. Open up the compressed graphics to edit them.
+
+This step depends solely on you and you want to achieve.
+All you need to do is grab your newly created .smc file (props to EXHAL) and open it up with Tile Molester.
+
+If you see some garbled data or something similar, you must change the view of the file.
+Go to View -> Codec -> 2bpp planar.
+The file should be readable now.
+
+If you are still struggling, mess around with the width and height indexes inside Tile Molester to accommodate the graphics.
+
+Once you are done editing them, save the file and be ready to compress it back into the ROM.
+
+4. Compress the graphics back into the ROM.
+
+Now all we gotta do is put the graphics back into the ROM.
+Open up CMD again and let's run the following command:
+
+* **To insert compressed data into a ROM:**
+`inhal.exe infile.smc romfile.smc (offset in 0x000000 format)`
+
+Example:
+* **To insert compressed data into a ROM:**
+`inhal.exe CastText.smc EarthBound.smc 0x21DA35`
+
+# How to avoid a data bank corruption if the compressed graphic size surpasses the original size after the edit.
+
+First of, we need to convert the address 21DA35 from PC Address to a SNES address.
+This can easily be done by adding BFFE00 to the PC address, so by doing the HEX math:
+
+* 21 DA 35 + BF FE 00 = **C1 D8 35**
+
+* **To write compressed data to a new file:**
+`inhal [-fast] -n infile outfile`
+
+
