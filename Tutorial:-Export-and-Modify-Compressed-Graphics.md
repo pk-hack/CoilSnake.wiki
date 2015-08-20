@@ -41,7 +41,7 @@ So we got 0x21DA35 as the offset, and our EB ROM is called EarthBound.smc, we sh
 
 `exhal.exe EarthBound.smc 0x21DA35 CastText.smc`
 
-*The "CastText.smc" file can be named anyway you like, just remember to add the .smc at the end of it.
+_The "CastText.smc" file can be named anyway you like, just remember to add the .smc at the end of it._
 
 After you press Enter, you will see that a file named "CastText.smc" has been created in the same folder as the rest of your other files. This is the file that we are going to use with Tile Molester.
 
