@@ -84,7 +84,15 @@ Don't worry, though!
 CoilSnake and CCScript are here to help us out!
 
 
-# How to avoid a data bank corruption if the compressed graphic size surpasses the original size after the edit.
+# How to avoid a data bank corruption if the compressed graphics size surpasses the original size after the edit.
+
+This might not always occur, but if you are going to add some additional pixels to the graphics, you might end up with the graphics in-game having different colours (messed palette).
+This occurs due to adding too much stuff into the graphics.
+When you use INHAL to compress them back, the graphics end up taking more space than what they original had within the ROM.
+
+Thankfully, we are going to work our way around this problem to make use of CoilSnake's ability to expand the EarthBound ROM and use that free space to our convenience.
+
+_I'm going to use the same example of the Cast text graphics just for consistency, just remember that it varies for each graphic._
 
 First of, we need to convert the address 21DA35 from PC Address to a SNES address.
 This can easily be done by adding BFFE00 to the PC address, so by doing the HEX math:
