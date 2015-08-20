@@ -158,9 +158,10 @@ We are going to use that very same "0E" to implement an ASM code into the CCS fi
 So let's grab the pointer SNES address (0xC4E446) and the "0E" into our CCS file like follows:
 
 `import asm65816`
-`ROM[Pointer SNES Address] = ASMLoadAddress**0E** (Our_graphics_label)`
+`ROM[Pointer SNES Address] = ASMLoadAddress0E (Our_graphics_label)`
 
 `(Our_graphics_label):`
+
 `"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file (CastTextCompressed.smc)]"`
 
 NOTE: The **0E** might vary, it could be a 06, 0A, 0E or 12, depending on what the pointer we found has after the first "85" HEX value.
@@ -173,10 +174,11 @@ Now that you have the "CastTextCompressed.smc" opened up in a HEX editor, copy t
 For our example of the Cast text, the CCS file should be as follows:
 
 `import asm65816`
-`ROM[0xC4E446] = ASMLoadAddress0E (cast_text_graphics)`
+`ROM[0xC4E446] = ASMLoadAddress0E (cast_text_graphics)
 
 `cast_text_graphics:`
-`"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file (CastTextCompressed.smc)]"
+
+`"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file (CastTextCompressed.smc)]"`
 
 Now save your CCS file, add it to your "ccscript" folder and compile your project.
 
