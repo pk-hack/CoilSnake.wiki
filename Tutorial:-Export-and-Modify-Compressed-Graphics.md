@@ -84,6 +84,7 @@ Don't worry, though!
 CoilSnake and CCScript are here to help us out!
 
 
+
 # How to avoid a data bank corruption if the compressed graphics size surpasses the original size after the edit.
 
 This might not always occur, but if you are going to add some additional pixels to the graphics, you might end up with the graphics in-game having different colours (messed palette).
@@ -94,12 +95,31 @@ Thankfully, we are going to work our way around this problem to make use of Coil
 
 _I'm going to use the same example of the Cast text graphics just for consistency, just remember that it varies for each graphic._
 
-First of, we need to convert the address 21DA35 from PC Address to a SNES address.
+First of, we need to convert the address for the Cast text (0x21DA35) from PC Address to a SNES address.
 This can easily be done by adding BFFE00 to the PC address, so by doing the HEX math:
 
 * 21 DA 35 + BF FE 00 = **C1 D8 35**
 
+Now, we are going to grab the new SNES address and put it in reverse, like this:
+
+* C1 D8 35 -> 35 D8 C1
+
+This is called "little-endian" and it is the format in which the HEX data is handled by the game.
+We are just going to use the first two pairs of bytes, 35 and D8.
+
+Now we need to open up our EarthBound ROM with a HEX Editor (HxD).
+We are going to search for the pointer to our SNES address.
+The pointers in EarthBound have the following format:
+
+* A9 ZZ YY 85 -> ZZ and YY are the two pairs that we just got from converting our SNES address to little endian, which in our case are ZZ= 35 and YY=D8.
+
+_NOTE: Because the pointers might have 06, 0A, 0E or 12 after the 85, we will only look for up to the "85" so that we can cover up as many possible pointer types as possible._
+
+So we are going to look for the HEX value "A9 35 D8 85" in our HEX editor, which ended up in one match starting at 0x04E646. This is the pointer address.
+(Just for he full address is this one A9 35 D8 85 0E A9 E1 00 85 10
+
 * **To write compressed data to a new file:**
+
 `inhal [-fast] -n infile outfile`
 
 
