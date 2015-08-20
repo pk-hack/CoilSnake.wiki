@@ -95,10 +95,36 @@ Thankfully, we are going to work our way around this problem to make use of Coil
 
 _I'm going to use the same example of the Cast text graphics just for consistency, just remember that it varies for each graphic._
 
+_**0. Before we start...**_
+
+This is VERY important.
+
+You need to compress our graphics into a CLEAN SMC file.
+If we end up using the decompressed data for this fix, you will end up with garbled info all over the place.
+In order for this to work, we are going to create a new SMC file which only has the data of the graphics compressed with INHAL.
+
+For that we are going to use this command:
+
+* **To write compressed data to a new file:**
+
+`inhal.exe -n infile outfile`
+
+For example purposes:
+* **To write compressed data to a new file:**
+
+`inhal.exe -n CastText.smc CastTextCompressed.smc`
+
+Once you have this file, open up it up with any HEX Editor and be prepared to copy the ENTIRE HEX DATA some steps down this tutorial.
+
+_**1. Converting the graphics address from a PC Address to a SNES Address. **_
+
 First of, we need to convert the address for the Cast text (0x21DA35) from PC Address to a SNES address.
 This can easily be done by adding BFFE00 to the PC address, so by doing the HEX math:
 
 * 21 DA 35 + BF FE 00 = **C1 D8 35**
+
+
+_**2. Converting the SNES Address to Little-Endian**_
 
 Now, we are going to grab the new SNES address and put it in reverse, like this:
 
@@ -106,6 +132,8 @@ Now, we are going to grab the new SNES address and put it in reverse, like this:
 
 This is called "little-endian" and it is the format in which the HEX data is handled by the game.
 We are just going to use the first two pairs of bytes, 35 and D8.
+
+_**3. Looking for the pointer to the compressed graphics.**_
 
 Now we need to open up our EarthBound ROM with a HEX Editor (HxD).
 We are going to search for the pointer to our SNES address.
@@ -116,10 +144,17 @@ The pointers in EarthBound have the following format:
 _NOTE: Because the pointers might have 06, 0A, 0E or 12 after the 85, we will only look for up to the "85" so that we can cover up as many possible pointer types as possible._
 
 So we are going to look for the HEX value "A9 35 D8 85" in our HEX editor, which ended up in one match starting at 0x04E646. This is the pointer address.
-(Just for he full address is this one A9 35 D8 85 0E A9 E1 00 85 10
+The full pointer consists of 10 pairs of bytes starting with A9, the full pointer for the Cast text graphics is A9 35 D8 85 0E A9 E1 00 85 10.
 
-* **To write compressed data to a new file:**
+We are going to convert the pointer address to SNES address, just like we did at the beginning of this part for the graphics address.
+So for this example, 0x04E646 converted to SNES address is 0xC4E446.
+This SNES address will be helpful 
 
-`inhal [-fast] -n infile outfile`
+`ROM[0xC4E446] = ASMLoadAddress0E (cast_text_graphics)`
+
+`cast_text_graphics:`
+`"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file]"`
+
+
 
 
