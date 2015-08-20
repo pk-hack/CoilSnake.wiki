@@ -11,7 +11,7 @@ These graphics that are known as "compressed graphics", since this data is not v
 
 *I recommend that you put all of the files (inhal.exe, exhal.exe, EarthBound ROM (.smc file) and HxD into the same folder for convenience and to avoid issues with file paths in CMD.
 
-1. Knowing what data bank your graphics belong to.
+_**1. Knowing your graphics offset in the ROM.**_
 
 First of all, we need to know what graphics you are looking for and were to find them.
 Let's say that you want to edit the Cast Sequence text _**as an example**_, since those are handled as compressed graphics, you'll need to use this guide for it.
@@ -21,7 +21,7 @@ Search in the EarthBound ROM Map website for the word "Cast", you'll find a matc
 
 This means that the EarthBound ROM has the data regarding the Cast sequence text between addresses 0x21DA35 and 0x21E6E6. The one that we must focus on is where the data starts, which is 0x21DA35.
 
-2. Decompressing the compressed graphics from the ROM
+_**2. Decompressing the compressed graphics from the ROM**_
 
 Now let's open up a CMD (Windows Command Prompt) to be able to run EXHAL (.exe).
 These are the commands we are going to use:
@@ -42,7 +42,7 @@ So we got 0x21DA35 as the offset, and our EB ROM is called EarthBound.smc, we sh
 
 After you press Enter, you will see that a file named "CastText.smc" has been created in the same folder as the rest of your other files. This is the file that we are going to use with Tile Molester.
 
-3. Open up the compressed graphics to edit them.
+_**3. Open up the compressed graphics to edit them.**_
 
 This step depends solely on you and you want to achieve.
 All you need to do is grab your newly created .smc file (props to EXHAL) and open it up with Tile Molester.
@@ -55,7 +55,7 @@ If you are still struggling, mess around with the width and height indexes insid
 
 Once you are done editing them, save the file and be ready to compress it back into the ROM.
 
-4. Compress the graphics back into the ROM.
+_**4. Compress the graphics back into the ROM.**_
 
 Now all we gotta do is put the graphics back into the ROM.
 Open up CMD again and let's run the following command:
@@ -66,6 +66,18 @@ Open up CMD again and let's run the following command:
 Example:
 * **To insert compressed data into a ROM:**
 `inhal.exe CastText.smc EarthBound.smc 0x21DA35`
+
+That's it!
+Your edited compressed graphics, have now been put back into the game!
+Now open up your ROM with an emulator and test the graphics in-game!
+
+But... whooops... 
+The colours are messed up!
+That happens when you get a little edit-happy and the compressed graphics have now surpassed the original size, resulting in the compressed graphics now going into the next data bank due to insufficient space.
+
+Don't worry, though!
+CoilSnake and CCScript are here to help us out!
+
 
 # How to avoid a data bank corruption if the compressed graphic size surpasses the original size after the edit.
 
