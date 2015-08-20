@@ -27,15 +27,18 @@ Now let's open up a CMD (Windows Command Prompt) to be able to run EXHAL (.exe).
 These are the commands we are going to use:
 
 * **To use exhal (the decompressor):**
+
 `exhal.exe romfile.smc (offset in 0x000000 format) outfile.smc`
 
 * **To insert compressed data into a ROM:**
+
 `inhal.exe infile.smc romfile.smc (offset in 0x000000 format)`
 
 Let's focus on exhal and follow the example of the Cast text.
 So we got 0x21DA35 as the offset, and our EB ROM is called EarthBound.smc, we should end up with a command in CMD like this one:
 
 * **To use exhal (the decompressor):**
+
 `exhal.exe EarthBound.smc 0x21DA35 CastText.smc`
 
 *The "CastText.smc" file can be named anyway you like, just remember to add the .smc at the end of it.
@@ -61,10 +64,12 @@ Now all we gotta do is put the graphics back into the ROM.
 Open up CMD again and let's run the following command:
 
 * **To insert compressed data into a ROM:**
+
 `inhal.exe infile.smc romfile.smc (offset in 0x000000 format)`
 
 Example:
 * **To insert compressed data into a ROM:**
+
 `inhal.exe CastText.smc EarthBound.smc 0x21DA35`
 
 That's it!
