@@ -31,3 +31,4 @@
   1. [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
   1. [[Translating Misc Text | Tutorial: Translating Misc Text]]
   1. [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
+  1. [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
