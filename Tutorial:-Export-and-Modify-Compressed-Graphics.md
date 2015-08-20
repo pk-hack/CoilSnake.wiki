@@ -47,7 +47,7 @@ After you press Enter, you will see that a file named "CastText.smc" has been cr
 
 _**3. Open up the compressed graphics to edit them.**_
 
-This step depends solely on you and you want to achieve.
+This step depends solely on you and what you want to achieve.
 All you need to do is grab your newly created .smc file (props to EXHAL) and open it up with Tile Molester.
 
 If you see some garbled data or something similar, you must change the view of the file.
