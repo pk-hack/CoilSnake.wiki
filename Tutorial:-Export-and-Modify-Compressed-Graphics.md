@@ -170,7 +170,7 @@ NOTE: The **0E** might vary, it could be a 06, 0A, 0E or 12, depending on what t
 Remember the SMC file we created at Step 0 with INHAL?
 This is were it comes in handy.
 
-Now that you have the "CastTextCompressed.smc" opened up in a HEX editor, copy the ENTIRE HEX DATA between "[ ]".
+Now that you have the "CastTextCompressed.smc" opened up in a HEX editor, copy the ENTIRE HEX DATA and paste it inbetween the square brackets "[ ]".
 For our example of the Cast text, the CCS file should be as follows:
 
 `import asm65816`
