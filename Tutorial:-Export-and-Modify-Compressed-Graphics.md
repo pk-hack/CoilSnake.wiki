@@ -146,9 +146,13 @@ _NOTE: Because the pointers might have 06, 0A, 0E or 12 after the 85, we will on
 So we are going to look for the HEX value "A9 35 D8 85" in our HEX editor, which ended up in one match starting at 0x04E646. This is the pointer address.
 The full pointer consists of 10 pairs of bytes starting with A9, the full pointer for the Cast text graphics is **A9 35 D8 85 0E A9 E1 00 85 10**.
 
+_**4. Converting the pointer address to SNES address.**_
+
 We are going to convert the pointer address to SNES address, just like we did at the beginning of this part for the graphics address.
 So for this example, 0x04E646 converted to SNES address is 0xC4E446.
 This SNES address will be helpful to create a custom CCS file in which we are going to put our entire compressed graphics.
+
+_**5. Determining the pointer type and creation of a custom CCS file.**_
 
 Now, remember the complete 10 pairs of bytes pointer we got before?
 
