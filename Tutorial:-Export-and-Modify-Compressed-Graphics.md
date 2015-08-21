@@ -99,7 +99,7 @@ _**0. Before we start...**_
 
 This is VERY important.
 
-You need to compress our graphics into a CLEAN SMC file.
+We need to compress our graphics into a CLEAN SMC file.
 If we end up using the decompressed data for this fix, you will end up with garbled info all over the place.
 In order for this to work, we are going to create a new SMC file which only has the data of the graphics compressed with INHAL.
 
