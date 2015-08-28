@@ -45,39 +45,39 @@ So, if you have [1C 14 01] it will check for the gender of the current {user} an
 
 I know that is a lot of information, but here is a basic example. Again, this is in Portuguese:
 
-// Here we check 1C 14 02, which checks number
-// If we get back 1 we have only ONE, and we jump to where we handle singular
-// Otherwise we start writing the line for a group, and then jump to where we handle gender for it
-l_0xef790b:
-    "[1C 14 02][09 01 {e(l_0xef792b)}]O grupo d" goto(l_group_gender) eob
+    // Here we check 1C 14 02, which checks number
+    // If we get back 1 we have only ONE, and we jump to where we handle singular
+    // Otherwise we start writing the line for a group, and then jump to where we handle gender for it
+    l_0xef790b:
+        "[1C 14 02][09 01 {e(l_0xef792b)}]O grupo d" goto(l_group_gender) eob
 
-// This is where we handle singular, which means we need to check gender
-l_0xef792b:
-    "[1C 14 01][09 03 {e(l_singular_male)} {e(l_singular_female)} {e(l_singular_neutral)}]" eob
+    // This is where we handle singular, which means we need to check gender
+    l_0xef792b:
+        "[1C 14 01][09 03 {e(l_singular_male)} {e(l_singular_female)} {e(l_singular_neutral)}]" eob
 
-// This is where we determine the gender with a group
-l_group_gender:
-	"[1C 14 01][09 03 {e(l_plural_male)} {e(l_plural_female)} {e(l_plural_neutral)}]" eob
+    // This is where we determine the gender with a group
+    l_group_gender:
+        "[1C 14 01][09 03 {e(l_plural_male)} {e(l_plural_female)} {e(l_plural_neutral)}]" eob
 
-// Here we have results for singular gender
-l_singular_male:
-	"O {user}" eob
+    // Here we have results for singular gender
+    l_singular_male:
+        "O {user}" eob
 
-l_singular_female:
-	"A {user}" eob
+    l_singular_female:
+        "A {user}" eob
 
-l_singular_neutral:
-	"{user}." eob
+    l_singular_neutral:
+        "{user}." eob
 
-// The following are results for plural gender
-l_plural_male:
-	"o {user}." eob
+    // The following are results for plural gender
+    l_plural_male:
+        "o {user}." eob
 
-l_plural_female:
-	"a {user}." eob
+    l_plural_female:
+        "a {user}." eob
 	
-l_plural_neutral:
-	"e {user}." eob
+    l_plural_neutral:
+        "e {user}." eob
 
 This can be used in a TON of places in the game. Anywhere you need to determine gender or number, experiment with 14 1C!
 
