@@ -68,6 +68,7 @@ Those are the only two tiles so far that must have both applied to them.
 --------------------------------------
 
 **6. Presto!**
+
 You should now have a nice looking graphic file that you can edit at your extent! :D
 
 This is the final result:
@@ -79,6 +80,7 @@ Be aware that the horizontal pixels at the beginning are the last part of the le
 --------------------------------------------------
 
 **7. Wait, wasn't step 6 the last one?**
+
 Heck no, there is still a little trick remaining.
 
 After you have edited your graphics to whatever thing you want it to say, you should now UNDO the mirroring and flipping you previously did to make the tiles "view-able".
