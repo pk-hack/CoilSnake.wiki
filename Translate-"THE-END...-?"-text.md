@@ -10,6 +10,8 @@ Let's start:
 
 ----------------------------------
 
+-------------------------------
+
 1. First off, you need to get EXHAL/INHAL and follow the instructions of the programs to decompress the data bank in 0x0C2EE1. If you have an unheadered ROM, it should be 0x0C2CE1 instead.
 The file should be around 4 kB in size.
 
@@ -18,8 +20,7 @@ The file should be around 4 kB in size.
 2. Now that you have your EndGraphics.smc file, download Tile Molester and open such file in it.
 Go to Vew -> Codec -> 2bpp planar. You should end up with something like this:
 
-![Open graphics](https://ssl-forum-files.fobby.net/forum_attachments/0039/7791/Untitled.png)!
-
+![Open graphics](https://ssl-forum-files.fobby.net/forum_attachments/0039/7791/Untitled.png)
 
 Can you see the form of the letters?
 If not, don't worry, we are going to work our way to do so. :)
@@ -50,7 +51,7 @@ We are only going to focus on the first 3x7 tiles of the graphics, the rest is b
 We are going to use the "Flip" and the "Mirror" tools for this task, so I added the Flip and Mirror icons to the tiles that SHOULD be flipped or mirrored.
 The Flip icon is represented by the Vertical Arrows in the tile map, and the Mirror icon is represented by the Horizontal Arrows in the tile map.
 
-![Tile Flip/Mirror](https://ssl-forum-files.fobby.net/forum_attachments/0039/7800/Untitled3_1.png)
+![Tile Flip/Mirror Map](https://ssl-forum-files.fobby.net/forum_attachments/0040/0251/Untitled5.png)
 
 *NOTE:* Please note that both the tile 2x4 and the tile 3x4 (the ones at the exact middle of the columns, and the 2nd and 3rd row tiles to avoid confusion) must be both flipped AND mirrored.
 Those are the only two tiles so far that must have both applied to them.
