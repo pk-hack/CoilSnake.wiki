@@ -12,12 +12,16 @@ Let's start:
 
 -------------------------------
 
-1. First off, you need to get EXHAL/INHAL and follow the instructions of the programs to decompress the data bank in 0x0C2EE1. If you have an unheadered ROM, it should be 0x0C2CE1 instead.
+**1. Decompressing the graphics.**
+
+First off, you need to get EXHAL/INHAL and follow the instructions of the programs to decompress the data bank in 0x0C2EE1. If you have an unheadered ROM, it should be 0x0C2CE1 instead.
 The file should be around 4 kB in size.
 
 ------------------------------------------
 
-2. Now that you have your EndGraphics.smc file, download Tile Molester and open such file in it.
+**2. View the graphics**
+
+Now that you have your EndGraphics.smc file, download Tile Molester and open such file in it.
 Go to Vew -> Codec -> 2bpp planar. You should end up with something like this:
 
 ![Open graphics](https://ssl-forum-files.fobby.net/forum_attachments/0039/7791/Untitled.png)
@@ -27,7 +31,9 @@ If not, don't worry, we are going to work our way to do so. :)
 
 ----------------------------------------
 
-3. Use the "Decrease Width" option that the top of the image, it's the one with the arrow pointing to the left, until you get something similar to this in Tile Molester:
+**3. Decreasing the graphic's width**
+
+Use the "Decrease Width" option that the top of the image, it's the one with the arrow pointing to the left, until you get something similar to this in Tile Molester:
 
 ![Aligning graphics](https://ssl-forum-files.fobby.net/forum_attachments/0039/7794/Untitled2.png)
 
@@ -35,7 +41,8 @@ As you can see, we are slowly getting the letters aligned to each other. We are 
 
 ------------------------------------------------------------
 
-4. Now here's the tricky part.
+**4. Now here's the tricky part.**
+
 For some odd reason, the graphics for this compressed data have flipped and mirrored tiles between each other.
 We are going to have play a little bit with each tile... But not you, I already did that part for you. :P
 
@@ -47,7 +54,9 @@ We are only going to focus on the first 3x7 tiles of the graphics, the rest is b
 
 -----------------------------------------
 
-5. I made a little Tile Map of the graphics so that you can see exactly how Tile Molester handles the tiles.
+**5. Tile Map for Flipping/Mirroring**
+
+I made a little Tile Map of the graphics so that you can see exactly how Tile Molester handles the tiles.
 We are going to use the "Flip" and the "Mirror" tools for this task, so I added the Flip and Mirror icons to the tiles that SHOULD be flipped or mirrored.
 The Flip icon is represented by the Vertical Arrows in the tile map, and the Mirror icon is represented by the Horizontal Arrows in the tile map.
 
@@ -58,7 +67,7 @@ Those are the only two tiles so far that must have both applied to them.
 
 --------------------------------------
 
-6. Presto!
+**6. Presto!**
 You should now have a nice looking graphic file that you can edit at your extent! :D
 
 This is the final result:
@@ -69,7 +78,7 @@ Be aware that the horizontal pixels at the beginning are the last part of the le
 
 --------------------------------------------------
 
-7. Wait, wasn't step 6 the last one?
+**7. Wait, wasn't step 6 the last one?**
 Heck no, there is still a little trick remaining.
 
 After you have edited your graphics to whatever thing you want it to say, you should now UNDO the mirroring and flipping you previously did to make the tiles "view-able".
