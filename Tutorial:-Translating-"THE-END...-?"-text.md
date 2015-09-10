@@ -2,7 +2,7 @@
 
 The overall method for changing this compressed text is similar to the [Export and Modify Compressed Graphics](https://github.com/kiij/CoilSnake/wiki/Tutorial%3A-Export-and-Modify-Compressed-Graphics) tutorial previous to this page.
 
-However, the tileset is arranged in a particular fashion which will require you to flip and mirror certain files.
+However, the tileset is arranged in a particular fashion which will require you to flip and mirror certain tiles from the graphics.
 
 Head over the [Export and Modify Compressed Graphics](https://github.com/kiij/CoilSnake/wiki/Tutorial%3A-Export-and-Modify-Compressed-Graphics) page and download the required tools if you haven't already.
 
