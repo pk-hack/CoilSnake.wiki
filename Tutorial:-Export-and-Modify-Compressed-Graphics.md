@@ -11,6 +11,10 @@ These graphics that are known as "compressed graphics", since this data is not v
 
 *I recommend that you put all of the files (inhal.exe, exhal.exe, EarthBound ROM (.smc file) and HxD into the same folder for convenience and to avoid issues with file paths in CMD.
 
+-------------------
+
+--------------------
+
 _**1. Knowing your graphics offset in the ROM.**_
 
 First of all, we need to know what graphics you are looking for and were to find them.
@@ -20,6 +24,8 @@ Search in the EarthBound ROM Map website for the word "Cast", you'll find a matc
 * 21DA35-21E6E6 (000cb2) = Character Names for Cast Sequence
 
 This means that the EarthBound ROM has the data regarding the Cast sequence text between addresses 0x21DA35 and 0x21E6E6. The one that we must focus on is where the data starts, which is 0x21DA35.
+
+-----------------------------
 
 _**2. Decompressing the compressed graphics from the ROM**_
 
@@ -45,6 +51,8 @@ _The "CastText.smc" file can be named anyway you like, just remember to add the 
 
 After you press Enter, you will see that a file named "CastText.smc" has been created in the same folder as the rest of your other files. This is the file that we are going to use with Tile Molester.
 
+---------------------------
+
 _**3. Open up the compressed graphics to edit them.**_
 
 This step depends solely on you and what you want to achieve.
@@ -57,6 +65,8 @@ The file should be readable now.
 If you are still struggling, mess around with the width and height indexes inside Tile Molester to accommodate the graphics.
 
 Once you are done editing them, save the file and be ready to compress it back into the ROM.
+
+-----------------------------
 
 _**4. Compress the graphics back into the ROM.**_
 
@@ -83,7 +93,9 @@ That happens when you get a little edit-happy and the compressed graphics have n
 Don't worry, though!
 CoilSnake and CCScript are here to help us out!
 
+--------------------------
 
+-------------------------
 
 # How to avoid a data bank corruption if the compressed graphics size surpasses the original size after the edit.
 
@@ -94,6 +106,8 @@ When you use INHAL to compress them back, the graphics end up taking more space 
 Thankfully, we are going to work our way around this problem to make use of CoilSnake's ability to expand the EarthBound ROM and use that free space to our convenience.
 
 _I'm going to use the same example of the Cast text graphics just for consistency, just remember that it varies for each graphic._
+
+-----------------------
 
 _**0. Before we start...**_
 
@@ -116,6 +130,8 @@ For example purposes:
 
 Once you have this file, open up it up with any HEX Editor and be prepared to copy the ENTIRE HEX DATA some steps down this tutorial.
 
+-----------------------------
+
 _**1. Converting the graphics address from a PC Address to a SNES Address**_
 
 First of, we need to convert the address for the Cast text (0x21DA35) from PC Address to a SNES address.
@@ -123,6 +139,7 @@ This can easily be done by adding BFFE00 to the PC address, so by doing the HEX 
 
 * 21 DA 35 + BF FE 00 = **C1 D8 35**
 
+----------------------------
 
 _**2. Converting the SNES Address to Little-Endian**_
 
@@ -132,6 +149,8 @@ Now, we are going to grab the new SNES address and put it in reverse, like this:
 
 This is called "little-endian" and it is the format in which the HEX data is handled by the game.
 We are just going to use the first two pairs of bytes, 35 and D8.
+
+-----------------------------
 
 _**3. Looking for the pointer to the compressed graphics.**_
 
@@ -146,11 +165,15 @@ _NOTE: Because the pointers might have 06, 0A, 0E or 12 after the 85, we will on
 So we are going to look for the HEX value "A9 35 D8 85" in our HEX editor, which ended up in one match starting at 0x04E646. This is the pointer address.
 The full pointer consists of 10 pairs of bytes starting with A9, the full pointer for the Cast text graphics is **A9 35 D8 85 0E A9 E1 00 85 10**.
 
+-------------------------
+
 _**4. Converting the pointer address to SNES address.**_
 
 We are going to convert the pointer address to SNES address, just like we did at the beginning of this part for the graphics address.
 So for this example, 0x04E646 converted to SNES address is 0xC4E446.
 This SNES address will be helpful to create a custom CCS file in which we are going to put our entire compressed graphics.
+
+----------------------
 
 _**5. Determining the pointer type and creation of a custom CCS file.**_
 
@@ -185,6 +208,8 @@ For our example of the Cast text, the CCS file should be as follows:
 `"[Insert HERE the complete HEX data of the graphics that we just compressed with INHAL into a new SMC file (CastTextCompressed.smc)]"`
 
 Now save your CCS file, add it to your "ccscript" folder and compile your project.
+
+----------------------------------
 
 Presto!
 You now have a fully functional custom compressed graphics without having to worry about the palette data or the next data bank being screwed!
