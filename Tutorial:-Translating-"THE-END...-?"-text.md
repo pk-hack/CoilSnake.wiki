@@ -22,7 +22,7 @@ The file should be around 4 kB in size.
 **2. View the graphics**
 
 Now that you have your EndGraphics.smc file, download Tile Molester and open such file in it.
-Go to Vew -> Codec -> 2bpp planar. You should end up with something like this:
+Go to View -> Codec -> 2bpp planar. You should end up with something like this:
 
 ![Open graphics](https://ssl-forum-files.fobby.net/forum_attachments/0039/7791/Untitled.png)
 
@@ -37,7 +37,7 @@ Use the "Decrease Width" option that the top of the image, it's the one with the
 
 ![Aligning graphics](https://ssl-forum-files.fobby.net/forum_attachments/0039/7794/Untitled2.png)
 
-As you can see, we are slowly getting the letters aligned to each other. We are getting there...
+As you can see, we are slowly putting the letters aligned to each other. We are getting there...
 
 ------------------------------------------------------------
 
@@ -46,7 +46,7 @@ As you can see, we are slowly getting the letters aligned to each other. We are 
 For some odd reason, the graphics for this compressed data have flipped and mirrored tiles between each other.
 We are going to have play a little bit with each tile... But not you, I already did that part for you. :P
 
-If you use the Rectangle selection provided by TM, you will notice that such tool grabs a huge chunk of pixels, this a tile.
+If you use the Rectangle selection provided by TM, you will notice that such tool grabs a huge chunk of pixels, this what we call a tile.
 
 ![Chunk of pixels](https://ssl-forum-files.fobby.net/forum_attachments/0039/7797/Untitled3.png)
 
