@@ -53,3 +53,4 @@ For example, in Spanish it would be "PV" for HP and "PP" stays the same.
 So we end up with something like this:
 
 ![Window Graphics arrangement](https://ssl-forum-files.fobby.net/forum_attachments/0040/1810/windowgraphics_hp-pp-fix.png)
+***
