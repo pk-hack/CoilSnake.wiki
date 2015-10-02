@@ -25,9 +25,24 @@ Here, you're going to enter the following addresses (depending on your ROM):
 Press enter and the HEX editor will take you directly to the desired offset.
 
 Once there, we are going to write the following bytes in there:
+
 0×08, 0×0A, 0×18, 0×1A 
+
 That will switch the positions of the letters "H" and "P" in the HP/PP window.
 
-Ah, and this is how your window graphics should be modified to after the fix :
+----------------------
+
+**2. Editing the Window Graphics images.**
+
+This is the easiest part.
+All you gotta do is enter the WindowGraphics folder from your project and open each one of the following .PNG images with GraphicsGale (Recommended):
+
+* Windows1_0.png
+* Windows1_1.png
+* Windows1_2.png
+* Windows1_3.png
+* Windows1_4.png
+* Windows1_5.png
+* Windows1_6.png
 
 ![Window Graphics arrangement](https://ssl-forum-files.fobby.net/forum_attachments/0040/1810/windowgraphics_hp-pp-fix.png)
