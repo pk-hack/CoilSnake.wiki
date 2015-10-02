@@ -13,7 +13,18 @@ So we are going to HEX edit our ROM (or create a custom CCS file) to fix this li
 
 --------------------------
 
-**1. HEX Editing the Base ROM**
+**1. Change the letters position**
+
+For this, we have two choices:
+
+1. Use a HEX editor to manually change the position.
+2. Use a CCS file with a one line code for this fix.
+
+The latter is the easiest as fastest to accomplish, since it only requires you to basically copy-paste the one line code into any CCS file (or a new one if you want to keep everything organized).
+
+-----------------------
+
+1.1 Using a HEX Editor to switch the position
 
 To start off, we are going to open the Base ROM with any Hex Editor (i.e. HxD).
 Then press Ctrl+G to open up the Offset Finder.
@@ -29,6 +40,14 @@ Once there, we are going to write the following bytes in there:
 0×08, 0×0A, 0×18, 0×1A 
 
 That will switch the positions of the letters "H" and "P" in the HP/PP window.
+
+-----------------------
+
+1.2 Add a one line code to a CCS file
+
+All you gotta do is put this line in any CCS file, or create a new CCS file with any name you want and include this line.
+
+`ROM[0xC3E3FC]= "[08 0A 18 1A]"`
 
 ----------------------
 
