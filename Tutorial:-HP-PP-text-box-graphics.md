@@ -48,4 +48,8 @@ All you gotta do is enter the WindowGraphics folder from your project and open e
 Each one of those images have a similar layout.
 The only part in which we should focus is the first row where the "HPP" letters are located.
 
+You should go ahead and modify the letters to whatever it is you need for your translation.
+For example, in Spanish it would be "PV" for HP and "PP" stays the same.
+So we end up with something like this:
+
 ![Window Graphics arrangement](https://ssl-forum-files.fobby.net/forum_attachments/0040/1810/windowgraphics_hp-pp-fix.png)
