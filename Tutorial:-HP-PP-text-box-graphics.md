@@ -47,8 +47,9 @@ All you gotta do is enter the WindowGraphics folder from your project and open e
 
 Each one of those images have a similar layout.
 The only part in which we should focus is the first row where the "HPP" letters are located.
+First, you're going to center the last "P" from the "HPP" arrangement.
 
-You should go ahead and modify the letters to whatever it is you need for your translation.
+After that, you should go ahead and modify the letters to whatever it is you need for your translation.
 For example, in Spanish it would be "PV" for HP and "PP" stays the same.
 So we end up with something like this:
 
