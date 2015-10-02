@@ -53,7 +53,7 @@ After that, you should go ahead and modify the letters to whatever it is you nee
 For example, in Spanish it would be "PV" for HP and "PP" stays the same.
 So we end up with something like this:
 
-<center>![Window Graphics arrangement](https://ssl-forum-files.fobby.net/forum_attachments/0040/1810/windowgraphics_hp-pp-fix.png)</center>
+                            ![Window Graphics arrangement](https://ssl-forum-files.fobby.net/forum_attachments/0040/1810/windowgraphics_hp-pp-fix.png)
 
 
 
