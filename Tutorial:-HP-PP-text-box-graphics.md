@@ -24,7 +24,7 @@ The latter is the easiest as fastest to accomplish, since it only requires you t
 
 -----------------------
 
-1.1 Using a HEX Editor to switch the position
+_**1.1 Using a HEX Editor to switch the position**_
 
 To start off, we are going to open the Base ROM with any Hex Editor (i.e. HxD).
 Then press Ctrl+G to open up the Offset Finder.
@@ -43,7 +43,7 @@ That will switch the positions of the letters "H" and "P" in the HP/PP window.
 
 -----------------------
 
-1.2 Add a one line code to a CCS file
+_**1.2 Add a one line code to a CCS file**_
 
 All you gotta do is put this line in any CCS file, or create a new CCS file with any name you want and include this line.
 
