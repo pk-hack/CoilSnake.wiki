@@ -5,4 +5,4 @@ The map fix for the HP/PP has to be done in the rom file (unheadered) at offset 
 Ah, and this is how your window graphics should be modified to after the fix :
 https://cloud.akiraprojects.org/index.php/s/HGJ8mHelIngOJ8J
 
-#Credits to Akira76, the creator of the French translation of EarthBound for this particular fix!
+**Credits to Akira76, the creator of the French translation of EarthBound for this particular fix!**
