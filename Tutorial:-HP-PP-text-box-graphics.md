@@ -55,5 +55,8 @@ So we end up with something like this:
 
 ![Window Graphics Arrangement](https://ssl-forum-files.fobby.net/forum_attachments/0040/1810/windowgraphics_hp-pp-fix.png)
 
+--------------------
 
+And that's it.
 
+Now try it out in-game and see your results.
