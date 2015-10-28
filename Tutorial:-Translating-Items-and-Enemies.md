@@ -116,3 +116,47 @@ Now that you have edited the data_gender.ccs file, you can go ahead and edit the
 If you want to try it out, I suggest editing data_35.ccs first, since it contains the text for the item boxes in line 431. As an example, here is how that line would look like if you wanted to add an indefinite article to the item name:
 
 "@There is {call(data_gender.item_article)} inside![03]" eob
+
+## Item Inventory Limit and Full-Name description.
+
+If you try to translate the items, you'll notice that you might end up getting a text overflow.
+You can tell if you get a text overflow if you have a full inventory and somehow the last row of items are not there:
+
+![Text Overflow](https://slack-files.com/files-tmb/T0535DMD8-F0D8KBMMK-baee7e8bf3/pasted_image_at_2015_10_27_02_27_am_360.png)
+
+If you overflow the item text too much, you'll even start to see the last letters of the item at the start of the next line in the inventory.
+
+For certain translations, you'll have to shorten the name of the item so that it fits the Inventory's text.
+Let's say you translate "Mammoth Burger" to spanish "Hamburguesa Mamut".
+The word "Hamburguesa" is too long to fit the Inventory text, so you can shorten the text to something like "Hamb. Mamut" or something similar, depends on what you want to translate it to and what you think looks better for the Inventory to recognize the item easily.
+
+Now that you have the Inventory text done, there is still some way to put the complete item name in the item description.
+
+The description for the items are stored from data_02.ccs up to data_05.ccs inside the "ccscript" folder.
+You will see something like this for the Franklin Badge:
+
+    l_0xc53711:
+        newline
+        " <[1C 05 01]>" next
+
+The code[1C 05 XX] is how CCScript determines which item is being loaded.
+To know exactly what code belongs to what item, download the following text file with the list of the items find in EarthBound with their corresponding HEX value for the code
+
+* [item_codes.txt](https://www.dropbox.com/s/p6g5usegtpswjl9/Item%20codes.txt?dl=0) - This file contains a list of all the items found in EarthBound with their corresponding HEX value.
+
+Now all you have to do is replace [1C 05 01] with the translation of the item you want to put in there.
+Let's try with the Franklin Badge's text:
+
+    l_0xc53711:
+        newline
+        " <Franklin Badge>" next
+
+Translated to spanish for example:
+
+    l_0xc53711:
+        newline
+        " <Medalla Franklin>" next
+
+That's it. 
+
+The game will now load whatever text you write in there instead of the shortened item name you used in item_configuration_table.yml.
