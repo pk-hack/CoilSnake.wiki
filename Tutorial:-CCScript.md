@@ -38,7 +38,7 @@ In all the data files, you'll notice that it's not just plain text you're lookin
 
 ## Adding Text
 
-Now, you don't need to modify EarthBound's text. You can also ADD it. 
+Now, you don't need to modify EarthBound's text. You can also ADD it, as you already did when doing your first hack. 
 
 CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. More information in [CCScript Command Reference](http://starmen.net/pkhack/ccscript/Reference.html)
   
