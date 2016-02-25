@@ -5,7 +5,7 @@ List of patches:
 
 * `Blue Magic`: This patch lets you learn PSI by having an enemy use it on you. E.g., Giygas does PSI Rockin' β on you, and you will learn PSI Rockin' β.
 
-* `EB++ Version 0.999`: This patch expands EarthBound capabilities, like adding approximately 12 000 flags. WARNING: 6MB ROMs can’t save with this patch.
+* `EB++ Version 0.999`: This patch expands EarthBound capabilities, like adding approximately 12 000 flags. **WARNING**: 6MB ROMs can’t save with this patch. However, it's recommended to use the 4 MB ROM.
 
 * _Note: There's an improved version of EB++ which contains less bugs (no known bugs at all!) and is improved! It's in the form of CCScript file. Remember to change the file extension to .ccs. [Download](https://files.slack.com/files-pri/T0535DMD8-F0FFWSTUG/download/EBPP_Disassembly_ccs.txt)_
 
