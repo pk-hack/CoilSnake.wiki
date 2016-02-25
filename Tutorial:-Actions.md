@@ -1,7 +1,7 @@
 ## Actions
 
 Like most RPGs, battles are an integral part of EarthBound, and what better way to fight than with
-yo-yos, baseball bats, and PSI Rockin? Of course, the properties of these actions have to be defined
+yo-yos, baseball bats, and PSI Rockin'? Of course, the properties of these actions have to be defined
 somewhere, and that's what we'll look at in this chapter.
 
 _List of files used:_
@@ -35,6 +35,10 @@ characters or an enemy.
 character), `row` (to indicate a row of enemies), `random` (to randomly select an enemy) or `none` (for
 miscellaneous battle actions).
 - `Text Address` - Takes either a pointer or a CCScript label to the text to use as the action's text displayed when it has been used.
+
+## Modifying PSI and Battle Items' Damage
+
+This nifty CCScript file can change the damage of PSI and some items! [Download](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/1979813)
 
 ## Modifying Actions' Effects
 
