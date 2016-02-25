@@ -1,7 +1,7 @@
 # Modifying Game Fonts
 Just a reminder: Make sure you are using at least CoilSnake 2.1 for the following to work.
 
-First off, you are going to need to get a graphics editing program. Photoshop works perfectly, but you can also use the free version of [GraphicsGale](http://www.humanbalance.net/gale/us/).
+First off, you are going to need to get a graphics editing program. Photoshop works perfectly, but you can also use the free version of [GraphicsGale](http://www.humanbalance.net/gale/us/) or [Aseprite](http://www.aseprite.org/) (the older versions are free).
 
 ## Preparing Your Font Images
 The first step to expanding your font is making more space for fonts in your images. Luckily, CoilSnake does this for you! Here are some things to keep in mind:
