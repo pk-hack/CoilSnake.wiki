@@ -18,13 +18,26 @@ _Additional note: There a few good tips here on [an old tutorial for JHack](star
 
 EarthBound is an RPG, so it would make sense if you saw "Hello World" said by a NPC instead of just printed on-screen. So we'll need to make a character say this at some point in the game. Oh, but that's pretty easy – you just need to substitute some dialog at one point. And it's boring besides. Maybe the character could be in a place where he's not supposed to be? Say (spoiler alert!) Robot Ness in Ness' house at the beginning of the game? Yeah, that sounds a bit more interesting (or not; everyone's entitled to their opinion). Let's work with that.
 
-So, what would we need to do? Well, the sprite already exists, so there's no need to create a new one. The map would have to be edited, though, so that Robot Ness can be placed somewhere in Ness' bedroom. But wait, since we can't create new NPCs (yup; that's a limitation currently), we'll have to use an existing NPC and modify it for our purposes. Maybe a more-or-less useless one could be used, like a present box (yes, a NPC CAN be an object!). And some dialogue should be tied to him; CCScript should get the job done. Alright, so we need:
+So, what would we need to do? Well, the sprite already exists, so there's no need to create a new one. The map would have to be edited, though, so that Robot Ness can be placed somewhere in Ness' bedroom. But wait, since we can't create new NPCs (yup; that's a limitation currently), we'll have to use an existing NPC and modify it for our purposes. Maybe a more-or-less useless one could be used, like a present box (yes, a NPC CAN be an object!). And some dialogue should be tied to him; CCScript should get the job done. Obviously, before all this, first we would have to decompile the ROM. Alright, so we need:
 
+1. To decompile the ROM.
 1. To replace a mostly useless NPC (such as a present) with our custom one.
 1. To add Robot Ness to Ness' bedroom using EbProjEdit.
 1. To tie some dialogue to him with CCScript.
 
 Doesn't sound that hard, right? So let's hop to it!
+
+## Creating your Translation Project
+Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how to get one, but they're pretty easy to find. Just ask your pal Google and don't click on any questionable ads/links in the process.
+
+1. Open up CoilSnake and select the Decompile tab  
+1. Click on the "Browse..." button next to the ROM: field  
+1. Select your EarthBound ROM  
+1. Now click on the "Browse" button next to the "Output Directory:" field  
+1. Choose where you want to save your project (YES, this is where all the files for your project will be stored, choose a good place!)  
+1. Now press the big "Decompile" button at the bottom
+
+Watch a video of these steps: https://youtu.be/qxIq2JK-4Ms
 
 ## Replacing a NPC
 
