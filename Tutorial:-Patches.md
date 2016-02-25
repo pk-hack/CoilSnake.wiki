@@ -9,7 +9,7 @@ List of patches:
 
 * `EB++ Version 0.999`: This patch expands EarthBound capabilities, like adding approximately 12 000 flags. **WARNING**: 6MB ROMs can’t save with this patch. However, it's recommended to use the 4 MB ROM.
 
-* _Note: There's an improved version of EB++ which contains less bugs (no known bugs at all!) and is improved! It's in the form of CCScript file. Remember to change the file extension to .ccs. [Download](https://slack-files.com/T0535DMD8-F0FFWSTUG-1198021308)_
+* _Note: There's an improved version of EB++ which contains less bugs (no known bugs at all!) and is improved! It's in the form of CCScript file. [Download](https://www.dropbox.com/s/85p2ded0z1fb0t8/EBPP_Disassembly.ccs?dl=1)_
 
 * `General Movement Hack`: Lets you edit movement of NPCs. _Note: EB++ can also do it, and EB++ does it better, so you can just use EB++._
 
