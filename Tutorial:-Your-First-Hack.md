@@ -27,7 +27,7 @@ So, what would we need to do? Well, the sprite already exists, so there's no nee
 
 Doesn't sound that hard, right? So let's hop to it!
 
-## Creating your Translation Project
+## Creating your Project
 Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how to get one, but they're pretty easy to find. Just ask your pal Google and don't click on any questionable ads/links in the process.
 
 1. Open up CoilSnake and select the Decompile tab  
