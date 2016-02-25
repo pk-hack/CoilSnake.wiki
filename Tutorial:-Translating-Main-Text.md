@@ -1,9 +1,9 @@
 # Translating the Main Game Text
 ## Getting Started with CoilSnake
-The first thing you'll need to do is get [CoilSnake](http://kiij.github.io/CoilSnake/) setup on your computer. Make sure you at least have CoilSnake 2.1, but I would always recommend downloading the latest. The AWESOME thing about CoilSnake these days is it has CCSript and CCScriptWriter stuff baked right into it, so that's super helpful. Just go to that link, hit the download link, and follow the directions.
+The first thing you'll need to do is get [CoilSnake](http://kiij.github.io/CoilSnake/) set up on your computer. Make sure you at least have CoilSnake 2.1, but I would always recommend downloading the latest. The AWESOME thing about CoilSnake these days is it has CCScript and CCScriptWriter stuff baked right into it, so that's super helpful. Just go to that link, hit the download link, and follow the directions.
 
 ## Creating your Translation Project
-Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how to get one, but they're pretty easy to find. Just ask your pal google and don't click on any questionable ads/links in the process.
+Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how to get one, but they're pretty easy to find. Just ask your pal Google and don't click on any questionable ads/links in the process.
 
 1. Open up CoilSnake and select the Decompile tab  
 1. Click on the "Browse..." button next to the ROM: field  
@@ -27,14 +27,14 @@ Now that we have our base project created, it's time to add all of EarthBound's 
 
 Watch a video of these steps: http://youtu.be/C6bkgrGB-n8
 
-Another thing you will want to do now is go into your project directory and copy the ccscript folder and back it up somewhere. It contains all of the game text for EarthBound, and having an original copy somewhere will be an invaluable reference in the future.
+Another thing you will want to do now is go into your project directory and copy the CCScript folder and back it up somewhere. It contains all of the game text for EarthBound, and having an original copy somewhere will be an invaluable reference in the future.
 
 Congratulations, you now have everything you need to start translating the main game text!
 
 ## Translating the Main Text
 All of the main game text is now located in the **ccscript** folder in your translation files. If you haven't backed up a copy of this folder I would recommend doing that before you edit it. Having the original English somewhere for reference is a good idea. Just put a copy of it somewhere outside of your project folder.
 
-The ccscript folder now contains ccs files, most of which are data_xx.ccs. Please don't worry about main.ccs, this is a file that allows the game to know where all your translated text is, which means you don't have to worry how long or short your translation is compared to the original English, it's all handled for you. This may sound standard, but back in the day this wasn't the case, and translating EarthBound back then was a PAIN!
+The ccscript folder now contains .CCS files, most of which are data_xx.ccs. Please don't worry about main.ccs, this is a file that allows the game to know where all your translated text is, which means you don't have to worry how long or short your translation is compared to the original English, it's all handled for you. This may sound standard, but back in the day this wasn't the case, and translating EarthBound back then was a PAIN!
 
 In all the data files, you'll notice that it's not just plain text you're looking at. Here are some descriptions of what you're seeing:
 
@@ -45,7 +45,7 @@ In all the data files, you'll notice that it's not just plain text you're lookin
 * **Comments:** These occur after forward slashes // or between a /\* and a \*/. They are meant to tell you what is going on in the script and can be left exactly as they are.
 * **@**: The @ character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound. You can leave these where they are for now
 
-So! Go ahead and open up each of the data files and edit the normal text that appears between the quotation marks, leaving all the labels, control codes, ccscript commands and comments just as they are. To get started, I would recommend translating a line or two. The first line you will probably want to edit will be the line Tracy says to Ness in the very beginning of the game, which can be found in the file data_21.ccs, line 463, just after the label l_0xc66aa4:
+So! Go ahead and open up each of the data files and edit the normal text that appears between the quotation marks, leaving all the labels, control codes, CCScript commands and comments just as they are. To get started, I would recommend translating a line or two. The first line you will probably want to edit will be the line Tracy says to Ness in the very beginning of the game, which can be found in the file data_21.ccs, line 463, just after the label l_0xc66aa4:
 
 > ### A Note on Editing Text
 > To edit text, you'll need a good text editor. In windows, I would recommend using Notepad++ instead of the default notepad program windows comes with. When using Linux, I personally prefer gedit, but any good text editor you prefer will do fine.
