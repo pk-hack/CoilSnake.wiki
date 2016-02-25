@@ -23,6 +23,7 @@ _1. Whenever you try to teleport and such teleport fails, the burnt sprites for 
 _2. If you die to the Starman DX at Stonehenge and continue from the last saved place being Andonut's lab, the lab will have some tiles (mostly floor tiles) blacked up. This fixes itself once you re-enter the area._
 
 _To add a proper Run button patch to your hack without these bugs/glitches, put this .ccs file made by ShadowOne333 into your ''ccscript'' folder and *DISABLE* both Run button patches from the patches.yml file in order for this to work properly:_
-[asm_run.ccs](https://ssl-forum-files.fobby.net/forum_attachments/0040/5792/asm_run.ccs)_
+
+[asm_run.ccs](https://ssl-forum-files.fobby.net/forum_attachments/0040/5792/asm_run.ccs)
 
 * `Show Sprites Without Flyover`: Exactly what it says on the tin. 
