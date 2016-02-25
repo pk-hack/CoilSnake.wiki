@@ -17,7 +17,7 @@ Before you begin, let me outline some potential problems with translating EarthB
 
 ## FAQ
 **Isn't it bad to make a translation of a translation?**
-* Generally, translating a translation is frowned upon, but there are some things you can do to help avoid falling into the pitfalls of translating a translation. First off, Tomato has written the EXCEELENT guide on how Mother 2 is different from EarthBound at [Legends of Localization](http://legendsoflocalization.com/earthbound/) and I HIGHLY recommend you read that before starting your translation and refer to it during your translation. Beyond this, one thing I did was get a copy of Mother 2 and play over certain portions of the game and slowly translate the text on screen to try and get a feel for the differences between Mother 2 and EarthBound.
+* Generally, translating a translation is frowned upon, but there are some things you can do to help avoid falling into the pitfalls of translating a translation. First off, Tomato has written the EXCELLENT guide on how Mother 2 is different from EarthBound at [Legends of Localization](http://legendsoflocalization.com/earthbound/) and I HIGHLY recommend you read that before starting your translation and refer to it during your translation. Beyond this, one thing I did was get a copy of Mother 2 and play over certain portions of the game and slowly translate the text on screen to try and get a feel for the differences between Mother 2 and EarthBound.
 
 **Is there a way to translate the text from Mother 2?**
 * Sort of! But it's a slow process and I honestly wouldn't recommend it, currently. Perhaps, someday, there will be a script dump of Mother 2 for CCScript... one can only dream...
