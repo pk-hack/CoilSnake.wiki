@@ -106,7 +106,20 @@ This will make our NPC say "Hello World!" to Ness, then stop the conversation. N
 
 ## Compiling and Running
 
-Looks like we're good to go. Load up CoilSnake and open the "Compile" tab. Fill out the location of a base ROM to be read during compilation, the location of your Project Directory, and a path to a ROM file (either one that you don't mind getting overwritten or one to be created) and hit Compile. Then, open up the outputted ROM in your favorite emulator (or simply click the Run button), and try out your work!
+Looks like we are good to go. Go into CoilSnake once more. Before getting started, you'll need to copy your EarthBound ROM:
+
+1. Copy your EarthBound ROM and rename it to something like EarthBoundExpanded.smc or EarthBoundExpanded.sfc
+1. Click on the Compile tab in CoilSnake
+1. Click on the "Browse..." button next to the Base ROM field
+1. Find the ROM you renamed to EarthBoundExpanded.smc
+1. Click on "Browse..." next to the Project: field and navigate to your project folder
+1. Click on "Browse..." next to the Output ROM: field and create a new file with whatever name you want
+1. Click on the big "Compile" button
+1. CoilSnake will ask you if you want to expand your ROM. Say yes and it will expand your ROM for you
+1. Now sit back and let the compilation process complete
+
+Watch a video of these steps: http://youtu.be/cjVKUQSSkhQ
+Then, open up the outputted ROM in your favorite emulator (or simply click the Run button), and try out your work!
 
 ![](tutorial_images/hello_world_screenshot.png)
 
