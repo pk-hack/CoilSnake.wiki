@@ -1,3 +1,5 @@
+# Patches
+
 Over the years, a series of patches useful for EarthBound development have been developed by various people; CoilSnake can apply some of these patches automatically, using the patches.yml file.
 EB++, for example, which lets you store variables and perform arithmetic on them; switch it to enabled if you wish to make use of it.
 
