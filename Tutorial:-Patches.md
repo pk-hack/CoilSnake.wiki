@@ -9,19 +9,18 @@ List of patches:
 
 * `EB++ Version 0.999`: This patch expands EarthBound capabilities, like adding approximately 12 000 flags. **WARNING**: 6MB ROMs can’t save with this patch. However, it's recommended to use the 4 MB ROM.
 
-* _Note: There's an improved version of EB++ which contains less bugs (no known bugs at all!) and is improved! It's in the form of CCScript file. Don't forget to change the extension to .ccs! [Download](https://www.dropbox.com/s/85p2ded0z1fb0t8/EBPP_Disassembly.ccs?dl=1)_
+_Note: There's an improved version of EB++ which contains less bugs (no known bugs at all!) and is improved! It's in the form of CCScript file. Don't forget to change the extension to .ccs! [Download](https://www.dropbox.com/s/85p2ded0z1fb0t8/EBPP_Disassembly.ccs?dl=1)_
 
 * `General Movement Hack`: Lets you edit movement of NPCs. _Note: EB++ can also do it, and EB++ does it better, so you can just use EB++._
 
 * `Run Button`: Exactly what it says on the tin. Hold the Y button and run!
 * `Run Button (Alternate)`: Run Button, but stored on the different place of the game.
 
-* _Note: Both of these Run button patches have two particular bugs in-game._
+_Note: Both of these Run button patches have two particular bugs in-game._
 
-* _ 1. Whenever you try to teleport and such teleport fails, the burnt sprites for the characters will be replaced by the walking animation._
+1. Whenever you try to teleport and such teleport fails, the burnt sprites for the characters will be replaced by the walking animation._
+2. If you die to the Starman DX at Stonehenge and continue from the last saved place being Andonut's lab, the lab will have some tiles (mostly floor tiles) blacked up. This fixes itself once you re-enter the area._
 
-* _ 1. If you die to the Starman DX at Stonehenge and continue from the last saved place being Andonut's lab, the lab will have some tiles (mostly floor tiles) blacked up. This fixes itself once you re-enter the area._
-
-* _To add a proper Run button patch to your hack without these bugs/glitches, put this .ccs file made by ShadowOne333 into your ''ccscript'' folder and *DISABLE* both Run button patches from the patches.yml file in order for this to work properly:_ [*asm_run.ccs*](https://ssl-forum-files.fobby.net/forum_attachments/0040/5792/asm_run.ccs)
+_To add a proper Run button patch to your hack without these bugs/glitches, put this .ccs file made by ShadowOne333 into your ''ccscript'' folder and *DISABLE* both Run button patches from the patches.yml file in order for this to work properly:_ [*asm_run.ccs*](https://ssl-forum-files.fobby.net/forum_attachments/0040/5792/asm_run.ccs)
 
 * `Show Sprites Without Flyover`: Exactly what it says on the tin. 
