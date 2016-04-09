@@ -18,7 +18,7 @@
   1. [[Shops | Tutorial: Shops]]
 1. [[The User Interface | Tutorial: The User Interface]]
 1. [[Music | Tutorial: Music]]
-  1. [[EBMusED | Tutorial: EBMusEd]]
+  1. [[EBMusEd | Tutorial: EBMusEd]]
 1. [[Patches | Tutorial: Patches]]
 1. [[CCScript | Tutorial: CCScript]]
 1. [[EB Project Editor | Tutorial: EB Project Editor]]
