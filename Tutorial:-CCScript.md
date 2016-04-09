@@ -3,6 +3,12 @@
 CCScript is an amazing programming language made specifically for EarthBound hacking.
 This contains all CCScript commands - [CCScript Command Reference](http://starmen.net/pkhack/ccscript/Reference.html)
 
+## Adding Text
+
+Now, you don't need to modify EarthBound's text. You can also ADD it, as you already did when doing your first hack. 
+
+CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. More information in [CCScript Command Reference](http://starmen.net/pkhack/ccscript/Reference.html)
+  
 ## Adding EarthBound's Text to Your Project
 
 If you will want to modify original EB's text, you will need to do this.
@@ -36,11 +42,5 @@ In all the data files, you'll notice that it's not just plain text you're lookin
 * **Comments:** These occur after forward slashes // or between a /\* and a \*/. They are meant to tell you what is going on in the script and can be left exactly as they are.
 * **@**: The @ character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound.
 
-## Adding Text
-
-Now, you don't need to modify EarthBound's text. You can also ADD it, as you already did when doing your first hack. 
-
-CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. More information in [CCScript Command Reference](http://starmen.net/pkhack/ccscript/Reference.html)
-  
 > ### A Note on Editing Text
 > To edit text, you'll need a good text editor. In windows, I would recommend using Notepad++ instead of the default notepad program windows comes with. When using Linux, I personally prefer gedit, but any good text editor you prefer will do fine.
