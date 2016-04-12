@@ -7,7 +7,7 @@ This contains all CCScript commands - [CCScript Command Reference](http://starme
 
 Now, you don't need to modify EarthBound's text. You can also ADD it, as you already did when doing your first hack. 
 
-CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Now, take a look how to add EarthBound's original text and modify it, and learn more about the labels and etc. in [https://github.com/kiij/CoilSnake/wiki/Tutorial%3A-CCScript-%28Text%29](here.) Even more information in [CCScript Command Reference](http://starmen.net/pkhack/ccscript/Reference.html).
+CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Now, take a look how to add EarthBound's original text and modify it, and learn more about the labels and etc. in [here.](https://github.com/kiij/CoilSnake/wiki/Tutorial%3A-CCScript-%28Text%29) Even more information in [CCScript Command Reference](http://starmen.net/pkhack/ccscript/Reference.html).
 ## Adding EarthBound's Text to Your Project
 
 If you will want to modify original EB's text, you will need to do this.
