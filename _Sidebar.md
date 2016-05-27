@@ -35,3 +35,4 @@
   1. [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
   1. [[Translating "THE END... ?" text | Tutorial: Translating "THE END... ?" text]]
   1. [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
+  1. [[Staff credits text | Tutorial: Staff credits text]]
