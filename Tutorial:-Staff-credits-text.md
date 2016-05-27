@@ -96,14 +96,24 @@ The HEX values for the 8x8 tiles (purple letters/characters) add 0x10 per row of
 
 For example, you have the purple letter ''A'', which takes the value of [42], since it is located in the first row [40] and it is located in the third tile (or third column), taking the value of [02] (remember that the first value is 00, second 01, third 02, etc).
 The purple ''B'' letter is located in the second row, [50], and is located in the third tile also [02] = [52].
-The purple font will grow by [10] with each 8x8 character
+
+The purple font will grow by [10] with each 8x8 character.
+
+As an example, this is how I'd write Project in spanish "Proyecto" for the Staff using the 8x8 font:
+
+    "[ 03 06 ][ 01 ][ 5B 7A 4B 6E 45 44 7B 4B ][ 00 ]"		// Proyecto
 
 Now to give you an example of the 8x16 tiles:
 The ''!'' symbol starts at the first row, which gives it the value of [40] and is located in the second column, which is [01], giving it the total value of [41], but what happens when you want to write the number 9 of the 8x16 font?
 Well, for those you have to remember that the values of the rows are all based in the 8x8 tiles.
 The number ''9'' starts at the third row [60], and is located at the tenth column [09], giving it the total HEX value of [69].
+**The lower portion of the 8x16 font is not taken into account!**
 
 As you can see, the White font (8x16 font) grows by [20] with each 8x16 character.
+
+For example, this is how Shigesato Itoi will be written with that font in the CCS file using the 8x16 font:
+
+    "[ 02 ][ A3 88 89 87 85 A3 81 A4 8F 40 89 A4 8F 89 ][ 00 ]"	// Shigesato Itoi 
 
 ----------------------------------
 
@@ -111,4 +121,31 @@ As you can see, the White font (8x16 font) grows by [20] with each 8x16 characte
 
 This part is not difficult at all.
 
-Basically, you have to do the same thing you did in the 
+Basically, you have to do the same thing you did in the [Modifying Game Fonts](https://github.com/kiij/CoilSnake/wiki/Tutorial%3A-Modifying-Game-Fonts) section of this tutorial.
+
+You add your custom character to the credits.png font, and then simply call it into the CCS file according to where it is located in the Font and the HEX value that position takes.
+
+For example, in the following image I added a custom accentuated ''I'' to use with the 8x8 font next to the 8x16 font letter ''Z''.
+
+![creditsmod.png](http://imgur.com/qWj4igJ)
+
+The row in which the letter is located is row 12, or [A0] in HEX, and it's vertical position is [0B], giving it the value of [AB]. You can also use the portion below that very same letter to add another 8x8 letter.
+
+For 8x16 letters it's basically the same thing, just remember to use the row value where the letter starts and not the row of the bottom of the letter.
+
+----------------------------------
+
+**5. Limitations.**
+
+* There is no limit as to how many lines you can add to this sequence.
+The only real limit to this is the length of the song that plays during the Staff sequence.
+If you shorten the lines, the song won't have enough time to end properly, and if you add too much lines, the song will end before the sequence finishes.
+
+* You can write up to 32 letters in one single line.
+If you surpass the 32 letters for the line, you'll end up with the additional letters being parsed above and below the current line.
+Just take into consideration the 32 character limit for each line.
+
+You can separate a line of text into two rows in the CCS if you have a lengthy phrase, like this:
+
+    "[ 03 06 ][ 01 ][ 59 4B 6B 40 5B 7A 4B 54 6C 44 7B 4B 7A 45 6B ][ 00 ]"	// Los productores
+    "[ 01 ][ 6A 6C 48 45 7A 45 5A 40 42 46 7A 42 54 45 44 45 7A 40 42 ][ 00 ]"	// quieren agradecer a
