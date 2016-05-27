@@ -71,3 +71,44 @@ Also, don't forget that [00] is the value to end the current line!
 Now that you understand what each HEX code in between square brackets does, the only thing left for you to to is to start writing text.
 
 ![credits.png](http://i.imgur.com/egSCloP.png?1)
+
+The value for this Font starts at 40 with the up-most row.
+Then each tile of 8x8 adds 0x10 to that value.
+Which means we start at [40] with the first row and end up at [F0] with the last row, giving the musical note an HEX value of [FC] and the ''o'' like symbol the value of [FF].
+
+```
+40 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F
+50 51 52 53 54 55 56 57 58 59 5A 5B 5C 5D 5E 5F  
+60 61 62 63 64 65 66 67 68 69 6A 6B 6C 6D 6E 6F  
+70 71 72 73 74 75 76 77 78 79 7A 7B 7C 7D 7E 7F  
+80 81 82 83 84 85 86 87 88 89 8A 8B 8C 8D 8E 8F  
+90 91 92 93 94 95 96 97 98 99 9A 9B 9C 9D 9E 9F  
+A0 A1 A2 A3 A4 A5 A6 A7 A8 A9 AA AB AC AD AE AF  
+B0 B1 B2 B3 B4 B5 B6 B7 B8 B9 BA BB BC BD BE BF  
+C0 C1 C2 C3 C4 C5 C6 C7 C8 C9 CA CB CC CD CE CF
+D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 DA DB DC DD DE DF
+E0 E1 E2 E3 E4 E5 E6 E7 E8 E9 EA EB EC ED EE EF
+F0 F1 F2 F3 F4 F5 F6 F7 F8 F9 FA FB FC FD FE FF
+```
+
+One thing that you should be really careful about, is the difference between the HEX values for the 8x8 font and the 8x16 font.
+The HEX values for the 8x8 tiles (purple letters/characters) add 0x10 per row of characters, while the values for the 8x16 tiles (white letters/characters) add 0x20 per row of characters.
+
+For example, you have the purple letter ''A'', which takes the value of [42], since it is located in the first row [40] and it is located in the third tile (or third column), taking the value of [02] (remember that the first value is 00, second 01, third 02, etc).
+The purple ''B'' letter is located in the second row, [50], and is located in the third tile also [02] = [52].
+The purple font will grow by [10] with each 8x8 character
+
+Now to give you an example of the 8x16 tiles:
+The ''!'' symbol starts at the first row, which gives it the value of [40] and is located in the second column, which is [01], giving it the total value of [41], but what happens when you want to write the number 9 of the 8x16 font?
+Well, for those you have to remember that the values of the rows are all based in the 8x8 tiles.
+The number ''9'' starts at the third row [60], and is located at the tenth column [09], giving it the total HEX value of [69].
+
+As you can see, the White font (8x16 font) grows by [20] with each 8x16 character.
+
+----------------------------------
+
+**4. Expanding the Font for extra characters.**
+
+This part is not difficult at all.
+
+Basically, you have to do the same thing you did in the 
