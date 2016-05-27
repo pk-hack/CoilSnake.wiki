@@ -15,7 +15,7 @@ Let's start then.
 
 **1. Finding the CCS file that handles the Staff text.**
 
-First off, you need to a quick search through your data_XX.ccs files to find which one of them has the Staff text in it. You should look for the following text:
+First off, you need to a quick search through your data_XX.ccs files inside the /ccscript/ folder to find which one of them has the Staff text in it. You should look for the following text:
 
     l_0xe1413f:
 
