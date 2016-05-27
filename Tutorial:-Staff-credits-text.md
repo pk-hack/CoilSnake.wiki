@@ -15,12 +15,13 @@ Let's start then.
 
 **1. Finding the CCS file that handles the Staff text.**
 
-First off, you need to a quick search through your data_XX.ccs files inside the /ccscript/ folder to find which one of them has the Staff text in it. You should look for the following text:
+First off, you need to a quick search through your data_XX.ccs (data_55.ccs for newer dumps) files inside the /ccscript/ folder to find which one of them has the Staff text in it. You should look for the following text:
 
     l_0xe1413f:
 
 And it should be immediately followed by a bunch of HEX code.
 This is the text for the Staff sequence.
+If you are using a fresh dump with the newest CoilSnake version (2.3.1), this part should be in **data_55.ccs**
 
 ----------------------------------
 
