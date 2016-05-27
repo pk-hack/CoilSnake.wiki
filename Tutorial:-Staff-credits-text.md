@@ -62,3 +62,12 @@ So just remember to set this part after the [ 03 XX ] control code, or at the be
     "[ 02 ][ 82 8F A5 40 8E 81 8B 81 8A 89 8D 81 ][ 00 ]"	// Bou Nakajima
     "[ 02 ][ A3 85 89 8B 81 40 81 82 85 ][ 00 ]"		// Seika Abe
 
+Also, don't forget that [00] is the value to end the current line!
+
+----------------------------------
+
+**3. Credits.png Font HEX values.**
+
+Now that you understand what each HEX code in between square brackets does, the only thing left for you to to is to start writing text.
+
+![credits.png](http://i.imgur.com/egSCloP.png?1)
