@@ -6,3 +6,6 @@ apparent once you run the software a first time. Let's take a look at the GUI fi
 
 ## Installing CoilSnake
 Before doing anything else, you'll need to install CoilSnake. You can download and install CoilSnake by following the instructions on the [CoilSnake website](https://kiij.github.io/CoilSnake).
+
+## Getting Other Tools
+Later, you might need other tools for hacking EarthBound. They're all listed in [STARMEN.NET's PK Hack forum Hacks, Tools, and Tutorials section](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Hack-Tools-Index-Thread/), under "Tools".
