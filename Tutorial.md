@@ -37,8 +37,7 @@ EarthBound engine, since the latter offers a greater degree of customization. In
 the architecture of its ROM makes it difficult to hack, so few efforts have been expanded toward doing
 so.
 
-There are a few tools, however; check them out at [STARMEN.NET's PK Hack section](http://starmen.net/pkhack/downloads/utilities/), under "Editing
-Tools for Mother 1 and Mother 3". These tools will not be covered in this manual.
+There are a few tools, however; check them out at [STARMEN.NET's PK Hack forum Hacks, Tools, and Tutorials section](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Hack-Tools-Index-Thread/), under "Tools". These tools will not be covered in this manual.
 
 ## What do I need to start hacking?
 
