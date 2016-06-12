@@ -3,6 +3,8 @@
 CCScript is an amazing programming language made specifically for EarthBound hacking.
 This contains all CCScript commands - [CCScript Command Reference](http://starmen.net/pkhack/ccscript/Reference.html)
 
+Also, hackers uploaded lots of stuff made with CCScript! [Here](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques) are tricks, techniques, and more! (For example, easier editing of the flyover)
+
 ## Adding Text
 
 Now, you don't need to modify EarthBound's text. You can also ADD it, as you already did when doing your first hack. 
