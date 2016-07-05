@@ -14,7 +14,7 @@ want some levers and other controls on that train, because unless derailing trai
 hobby, you're not likely to enjoy the trip in the long-run, once you realize you don't know where you're
 going. So let's think a bit before making this hack.
 
-_Additional note: There a few good tips here on [an old tutorial for JHack](starmen.net/pkhack/tutorials/prototype/section1.php) which might be of interest to you once you start fleshing out your own hacks; check it out!_
+_Additional note: There a few good tips here on [an old tutorial for JHack](http://starmen.net/pkhack/tutorials/prototype/section1.php) which might be of interest to you once you start fleshing out your own hacks; check it out!_
 
 EarthBound is an RPG, so it would make sense if you saw "Hello World" said by a NPC instead of just printed on-screen. So we'll need to make a character say this at some point in the game. Oh, but that's pretty easy – you just need to substitute some dialog at one point. And it's boring besides. Maybe the character could be in a place where he's not supposed to be? Say (spoiler alert!) Robot Ness in Ness' house at the beginning of the game? Yeah, that sounds a bit more interesting (or not; everyone's entitled to their opinion). Let's work with that.
 
