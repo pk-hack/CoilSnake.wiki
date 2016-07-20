@@ -98,9 +98,9 @@ So take that into consideration if you want to change the order of the tiles dow
 We have four possible bytes:
 
 **20** = Normal orientation (as we left them in the compressed graphics)
-**60 **= Tile is flipped horizontally
-**A0 **= Tile is flipped vertically
-**E0 **= Tile is flipped 180º
+**60** = Tile is flipped horizontally
+**A0** = Tile is flipped vertically
+**E0** = Tile is flipped 180º
 
 Let's take the first row of bytes at 0x000480 as an example.
 
@@ -121,7 +121,7 @@ Well, basically, the game reads the data found at 0x000480 first, and after some
 Consider this if you want to play around with making certain symbols or an inverted question mark appear.
 You can make an inverted question mark appear by adding tile ID 10 with a byte orientation of E0 so that's it's flipped by 180º (useful for Spanish translations).
 
-That byte should be added right **before **the [01 20] pair of bytes at 0x000B80 (replacing the [00 20] before [01 20]) ending up like [10 E0 01 20]. And the same should be done with the bytes at 0x000BC0, except this should be with tile ID 11 instead of 10, ending up with [11 E0 08 20].
+That byte should be added right **before** the [01 20] pair of bytes at 0x000B80 (replacing the [00 20] before [01 20]) ending up like [10 E0 01 20]. And the same should be done with the bytes at 0x000BC0, except this should be with tile ID 11 instead of 10, ending up with [11 E0 08 20].
 
 If you have issues with size limitation when compressing the file back into the game, don't worry.
 Simply create a new .SMC file with ONLY the compressed data into it, and apply the method of adding the whole SMC file of the compressed graphics into a CCS file inside brackets [] and adding the pointer with CCS commands to use the data that we just added.
