@@ -19,9 +19,9 @@ First off, you need to get EXHAL/INHAL and follow the instructions of the progra
 
 ----------------------------------
 
-**2. View the graphics**
+**2. Viewing the graphics**
 
-Now that you have your EndGraphics.smc file, download Tile Molester and open such file in it. Go to Vew -> Codec -> 2bpp planar. You should end up with something like this:
+Now that you have your EndGraphics.smc file, download Tile Molester and open such file in it. Go to View -> Codec -> 2bpp planar. You should end up with something like this:
 
 ![Open graphics](https://camo.githubusercontent.com/534faa731c6494c77a4caa1dfab618dc5bff9d17/68747470733a2f2f73736c2d666f72756d2d66696c65732e666f6262792e6e65742f666f72756d5f6174746163686d656e74732f303033392f373739312f556e7469746c65642e706e67)
 
@@ -76,12 +76,55 @@ Be aware that the horizontal pixels at the beginning are the last part of the le
 **7. Wait, wasn't step 6 the last one?**
 
 Heck no, there is still a little trick remaining.
+Thanks to Starmen.net user _**josete2k**_, we can now work with the tiles in the way we left them!
 
-After you have edited your graphics to whatever thing you want it to say, you should now UNDO the mirroring and flipping you previously did to make the tiles "view-able".
+We need to modify certain Hex values so that the ROM works with the tiles in the new ungarbled way we have edited them.
+For that, we need to find addresses 0x000480 and 0x000B80 by _**opening up the decompressed graphics SMC file**_ in a HEX editor. This means that we should open up our EndGraphics.smc in HxD to find this:
 
-If you don't do this, the game will salute you with a nice mess of graphics at the end of your game! :D Just open up the Tile Map I uploaded a few images above and you should be fine, just follow the map to undo whatever flipping and mirroring you have done. :) If you flipped a particular tile, at the end of your edit, simply flip it again, that's it.
+![Tiles IDs](http://i.imgur.com/M10M8Rn.png)
+![Flip byte](http://i.imgur.com/lgtEBWh.png)
 
-If you, by whatever reason, still end up with moved tiles in-game, just do some trial and error with the tile flipping/mirroring, and you will eventually get it.
+Here we have two things to note:
+
+* **Green-square byte:** Here you will find the Tile ID for each tile of the graphics we just modified.
+This is more or less how the Tile IDs are matched with the actual tile:
+
+![Flip byte](http://i.imgur.com/30FDt40.png)
+
+Pretty self explanatory.
+So take that into consideration if you want to change the order of the tiles down the road.
+
+* **Red-squarebyte:** This byte is the one that specifies exactly how the tile will be flipped.
+We have four possible bytes:
+
+**20** = Normal orientation (as we left them in the compressed graphics)
+**60 **= Tile is flipped horizontally
+**A0 **= Tile is flipped vertically
+**E0 **= Tile is flipped 180º
+
+Let's take the first row of bytes at 0x000480 as an example.
+
+First we have [01 20].
+The first byte **01** tells us exactly which tile is being used first, in this case it is the upper-left part of the T from "THE".
+The second byte **20** tells us the orientation that the tile will have. Since we have a 20, it means that the tile will be read as it is in the compressed graphics, without any mirroring.
+
+The second pair of bytes is [02 60]. This means the second tile printed will be the upper part of the letter "H" from "THE" and will be flipped horizontally, which is told by the byte **60**.
+
+To avoid any possible issues, we are going to change all of the bytes within 0x000480 and 0x0004D0 which contain 60, A0 and E0 to 20. That way we are making sure that ALL the tils will be read as we left them accommodated in the compressed graphics.
+
+The same will be done for the 60, A0 and E0 bytes found within the range of 0x000B80 and 0x000BD0.
+
+You might have noticed that the bytes in 0x000B80 include tiles 10 and 11 (question mark tiles).
+What does this mean?
+
+Well, basically, the game reads the data found at 0x000480 first, and after some seconds, the game will load up the data at 0x000B80, which is what makes the question mark appear.
+Consider this if you want to play around with making certain symbols or an inverted question mark appear.
+You can make an inverted question mark appear by adding tile ID 10 with a byte orientation of E0 so that's it's flipped by 180º (useful for Spanish translations).
+
+That byte should be added right **before **the [01 20] pair of bytes at 0x000B80 (replacing the [00 20] before [01 20]) ending up like [10 E0 01 20]. And the same should be done with the bytes at 0x000BC0, except this should be with tile ID 11 instead of 10, ending up with [11 E0 08 20].
+
+If you have issues with size limitation when compressing the file back into the game, don't worry.
+Simply create a new .SMC file with ONLY the compressed data into it, and apply the method of adding the whole SMC file of the compressed graphics into a CCS file inside brackets [] and adding the pointer with CCS commands to use the data that we just added.
 
 -------------------------
 
