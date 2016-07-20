@@ -94,7 +94,7 @@ This is more or less how the Tile IDs are matched with the actual tile:
 Pretty self explanatory.
 So take that into consideration if you want to change the order of the tiles down the road.
 
-* **Red-squarebyte:** This byte is the one that specifies exactly how the tile will be flipped.
+* **Red-square byte:** This byte is the one that specifies exactly how the tile will be flipped.
 We have four possible bytes:
 
 **20** = Normal orientation (as we left them in the compressed graphics)
