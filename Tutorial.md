@@ -37,12 +37,12 @@ EarthBound engine, since the latter offers a greater degree of customization. In
 the architecture of its ROM makes it difficult to hack, so few efforts have been expanded toward doing
 so.
 
-There are a few tools, however; check them out at [STARMEN.NET's PK Hack forum Hacks, Tools, and Tutorials section](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Hack-Tools-Index-Thread/), under "Tools". These tools will not be covered in this manual.
+There are a few tools, however; check them out at [STARMEN.NET's PK Hack forum Hacks, Tools, and Tutorials section](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Resources-Hacks-Index-Thread/page/1), under "Tools". These tools will not be covered in this manual.
 
 ## What do I need to start hacking?
 
 **Operating system**: CoilSnake and CCScript are cross-platform programs, and will work on Windows,
-Max and Linux. EB Hack and EbProjEdit will run on any system with Java installed. The EarthboundMusic Editor, PSI Animation Editor and EarthBound Save State Editor are Windows-only programs, but
+Max and Linux. EB Hack and EbProjEdit will run on any system with Java installed. EBMusEd, PSI Animation Editor and EarthBound Save State Editor are Windows-only programs, but
 using the Mono library on Wine, they could potentially be made to run on Linux and Mac.
 
 **Text editor**: Apart from an appropriate operating system, you'll need various standard utilities to edit
