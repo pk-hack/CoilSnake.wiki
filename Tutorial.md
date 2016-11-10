@@ -41,9 +41,11 @@ There are a few tools, however; check them out at [STARMEN.NET's PK Hack forum H
 
 ## What do I need to start hacking?
 
-**Operating system**: CoilSnake and CCScript are cross-platform programs, and will work on Windows,
-Max and Linux. EB Hack and EbProjEdit will run on any system with Java installed. EBMusEd, PSI Animation Editor and EarthBound Save State Editor are Windows-only programs, but
+**Operating system**: CoilSnake, CCScript, EarthBound Patcher and EBMusEd are cross-platform programs, and will work on Windows,
+Mac and Linux. EbProjEdit will run on any system with Java installed. PSI Animation Editor and EarthBound Save State Editor are Windows-only programs, but
 using the Mono library on Wine, they could potentially be made to run on Linux and Mac.
+
+_Note: If you have problems with CoilSnake in Mac, take a look at this [tutorial](https://forum.starmen.net/forum/Community/PKHack/EarthBound-hacking-for-Mac-OS-X/2174023/).
 
 **Text editor**: Apart from an appropriate operating system, you'll need various standard utilities to edit
 game files: a text editor to edit .yml files, such as NotePad++ (Windows), TextMate (Mac), or Gedit
