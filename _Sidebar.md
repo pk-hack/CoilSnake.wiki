@@ -36,3 +36,4 @@
   1. [[Translating "THE END... ?" text | Tutorial: Translating "THE END... ?" text]]
   1. [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
   1. [[Staff credits text | Tutorial: Staff credits text]]
+  1. [[Cast Sequence credits text | Tutorial: Cast Sequence credits text]]
