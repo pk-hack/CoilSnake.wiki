@@ -1,9 +1,9 @@
 # Cast Sequence credits text
 
 The Cast sequence text is stored into the ROM as a compressed graphic, located in the data bank 21DA35-21E6E6.
-You can 
+You can rely on the tutorial found in Part VII of the Translation tutorial to 
 
-*[Export and Modify Compressed Graphics](https://github.com/mrtenda/CoilSnake/wiki/Tutorial%3A-Export-and-Modify-Compressed-Graphics)
+* [Export and Modify Compressed Graphics](https://github.com/mrtenda/CoilSnake/wiki/Tutorial%3A-Export-and-Modify-Compressed-Graphics)
 
 -------------------------------------
 
