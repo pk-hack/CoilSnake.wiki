@@ -107,7 +107,7 @@ The only part you need to modify is the following line:
 Just to make things clearer, we will also try with the Portuguese translation of "Paula's mom", which is "Mãe de Paula". Go to the line specified above and change it to the following:
 
 > paula_mom:
->     "M[XX]e de paula [00]"
+>     "M[XX]e de [00]"
 
 (Note: The [XX] represents a value from the font, which should be the Hex value that the user made in font image "0.png" for the character "ã")
 
