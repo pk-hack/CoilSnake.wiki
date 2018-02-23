@@ -18,7 +18,7 @@ game's programming and art is located. The ROM can then be passed through someth
 emulator, which attempts to recreate an SNES environment so that you can play EarthBound on a
 personal computer.
 
-Once you have your ROM, you'll need to get an emulator. [ZSNES](http://www.zsnes.com/) is highly recommended, as it is cross-platform, possesses a plethora of features, and is easy to use. Just open your ROM with ZSNES and voilà – you can now play EarthBound on your computer.
+Once you have your ROM, you'll need to get an emulator. [SNES9x](http://www.snes9x.com/) is highly recommended, as it works on Windows and Linux, possesses a plethora of features, and is easy to use. For Mac OS X, get [BSNES](http://www.bannister.org/software/bsnes.htm). Just open your ROM with Snes9x or BSNES and voilà – you can now play EarthBound on your computer.
 
 Now that you have the game data on your computer, you can
 start modifying the game. To do so, you can either manually
