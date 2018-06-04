@@ -127,6 +127,13 @@ And there you have it. Your first hack. Isn't he cute?
 
 Of course, this is just the beginning, and there's a lot to learn yet...
 
+## Troubleshooting
+
+If you are getting an error like `Unknown pointer label[robot.hello_world]`, please check that:
+- You did not make a typo in the contents of `robot.ccs`.
+- The file is actually named `robot.ccs` and not, for example, `robot.css`.
+- The file has the proper extension, and is not named something like `robot.ccs.txt`. Windows Explorer hides extensions by default, so it may not be showing you the `.txt` at the end of the filename. You should check that Windows is set to not hide file extensions. There are many tutorials online that can tell you how to do this, such as [this one](http://www.thewindowsclub.com/show-file-extensions-in-windows).
+
 ## Conclusion
 
 You got to build your first hack for EarthBound and you got familiar with some of the tools you'll be
