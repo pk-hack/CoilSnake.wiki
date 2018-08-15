@@ -20,6 +20,6 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
       to use this script though, you can't use the psi_ability_table.yml file in your project folder since this one
       overwrites that. Special thanks to **the_kirby** for finding all of the ASM addresses that points to
       EB's psi ability table.
-* [Extended_Playable_Char_GFX_Table.ccs](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae)
+* [Extended_Playable_Char_GFX_Table.ccs](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
     * Extends the playable character graphics table so that you can have more than EB's 17 character graphics entry.
       This means that you can have alternative costumes for each of the main 4 characters by setting specific flags.
