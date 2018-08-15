@@ -150,3 +150,8 @@ You can separate a line of text into two rows in the CCS if you have a lengthy p
 
     "[ 03 06 ][ 01 ][ 59 4B 6B 40 5B 7A 4B 54 6C 44 7B 4B 7A 45 6B ][ 00 ]"	// Los productores
     "[ 01 ][ 6A 6C 48 45 7A 45 5A 40 42 46 7A 42 54 45 44 45 7A 40 42 ][ 00 ]"	// quieren agradecer a
+
+* The length of the "text scroll" is by default $11b0. This is the value that determines when the scrolling will stop; by default, it stops with the player name in the middle of the screen. If you change the vertical length of the credits, you will need to change this value at three locations, finding the correct new value by trial and error:
+  * 0x4f583
+  * 0x4f58c
+  * 0x4f66f
