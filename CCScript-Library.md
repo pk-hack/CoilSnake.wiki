@@ -33,7 +33,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### (TODO: Add the HP/PP Window Extendo script here)
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
-### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man
+### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man / The Kirby
 * Adds the rest of the Status (Speed, Guts, Luck) to the Equip menu.
 * Shows changes to all Status when equipping a new item.
 * Adds a new window showing the Resistances and which ones are modified when equipping a new item.
