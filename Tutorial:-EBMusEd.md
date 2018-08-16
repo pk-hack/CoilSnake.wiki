@@ -10,6 +10,8 @@ explanation of what instrument packs are
 
 link to a gist with documentation of all of them
 
+The noise generator-based instruments don't work properly in the program itself, but you can save your changes and listen in an emulator if you want to use and fine-tune them. They make excellent shaker sounds, or cymbals if combined with volume fade.
+
 ## Editing note data
 explain what note lengths are
 
@@ -73,3 +75,8 @@ Load up the ROM in SNES9X, BSNES Plus, or whatever you like using! Not zsnes tho
 
 Use [game genie code] to invoke the debug menu, or change [ROM offset] to [value] to get the game to always load the debug menu on initialization. 
 You can also use the debug menu accessible through the ATM Card's help text (explain how to set this up, and again, figure out why ebm likes certain ROMs and can't stand others)
+
+Do you like how the echo sounds?
+
+Do you hear any signs of low Audio RAM? (instruments cutting out, screeching, the SPC700 having a heart attack) If so, you probably used too much echo
+
