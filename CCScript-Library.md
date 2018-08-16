@@ -29,7 +29,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### (TODO: Add the HP/PP Window Extendo script here)
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
-### (TODO: Add the MSU-1 script here)
+### [MSU-1 patch for EarthBound](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9)
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
 * Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
