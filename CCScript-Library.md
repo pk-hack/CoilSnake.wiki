@@ -12,6 +12,10 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Should work on actual Super NES hardware!
 ### (TODO: Add the latest version of asm65816.ccs here)
 * Reference this in your ccs files to do ASM magic
+### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
+* Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
+* [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
+* Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
 ### [Branching Dialogue System](https://gist.github.com/mrtenda/8f2a01792defac742040db516eeed664) by mrtenda
 * An implementation of branching dialogue via EB++
 * [general.ccs](https://gist.github.com/mrtenda/8f2a01792defac742040db516eeed664#file-general-ccs) of this contains a bunch of other miscellaneous useful commands too
@@ -29,9 +33,9 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### (TODO: Add the HP/PP Window Extendo script here)
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
+### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man
+* Adds the rest of the Status (Speed, Guts, Luck) to the Equip menu.
+* Shows changes to all Status when equipping a new item.
+* Adds a new window showing the Resistances and which ones are modified when equipping a new item.
 ### [Editable Misc Battle Text](https://gist.github.com/Ari3s220/c7c770ec092f098bfe30f0412b661a2a) by Ari3s
 * Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
-### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
-* Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
-* [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
-* Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
