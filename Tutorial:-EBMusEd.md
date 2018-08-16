@@ -1,0 +1,61 @@
+The EarthBound Music Editor is a weird relic of a program, with a pretty bad learning curve. However, it can be used to turn EarthBound into a versatile musical instrument, and I'm here to help you practice! (wip)
+
+## Loading a ROM
+To load a copy of the game into EBMusEd properly, you'll need an identical copy of it, named something like Reference.smc. This is required to let you save your changes.
+
+You can (or can't??? I've been meaning to get to the bottom of this once and for all) use CoilSnake to expand the base ROM. It has to be [size] bytes, and make sure you've got a header 'cause even the latest build freaks the frick out if there's no header. You can add a header to your ROM with [NSRT](https://www.romhacking.net/utilities/400/). 
+
+## Instrument packs
+explanation of what instrument packs are
+
+link to a gist with documentation of all of them
+
+## Editing note data
+explain what note lengths are
+
+explain about how you can add a staccato/note volume code after a note length code, and how this is required for you to hear anything if you're starting from scratch
+
+Use the keyboard to enter notes if you're
+If you're used to doing things by ear and this infuriates you, use PK Piano, which provides auditory feedback so you don't have to play the song back to tell if you hit the wrong note or not
+
+You might want to gain experience with other tracker-like programs like OpenMPT if you're having trouble understanding the program's layout, they're pretty similar and OpenMPT is much less obtuse/easier to have fun with
+
+This part isn't technical advice, but you might want to brush up on arrangement and music theory in general. I'm spoiled 'cause I've been through piano lessons and choir in high school... All anyone needs is practice! [This tutorial](https://wildmatsu.xyz/ripguide4/) touches on a few good concepts, though it's about a different topic.
+
+Now you can be a SOUND  PROGRAM just like those folks in end credits sequences! 
+
+## Special effects
+Set channel Volume
+
+Don't set global volume to be FF, the vanilla game uses D0 (iirc. double-check that)
+
+Use the help menu, PK Piano, or make your own TXT file for syntax clarification. For the longest time I used a HALP.TXT file, ordered by how often I found myself using each command
+
+Things like pitch bend last until you explicitly turn them OFF
+
+If you abuse the pitch bend commands, weird stuff happens like in the underground/cave theme
+
+Set echo information!
+
+You might not necessarily want echo in the song you're making, though... If you don't turn it off at the beginning [insert code here] and don't include any commands to _set_ it, it'll inherit the previously-playing song's echo settings, which can make for some weird-sounding glitches
+
+Setting feedback to [FF] is fun
+
+## Saving your changes
+explain the SPC Packs tab and how all of that works
+explain the offset dropdown
+
+## Import and Export
+You can use File -> Export to save a backup of your work, in case the base ROM you're building breaks from too much mucking about with the SPC Packs tab
+To import, first choose which song you want to import over
+Then use Song -> Clear to clear it
+Now go to the song tab (so you can see the empty song) and go to File -> Import
+Now go to the SPC Packs tab and look at that mess. eugh
+Look for the one that's just 21 bytes. That's the empty song you imported over, delete it and take note of what offset the thing you imported starts
+Go to the first tab and use the dropdown to choose that offset. 
+Hit CTRL-S to save the song data and the save pack info button to save pack info
+
+##Custom instrument packs
+i dunno ask pinci or h.s, this is pretty unexplored territory
+
+Pinci made [this thread](https://forum.starmen.net/forum/Community/PKHack/Earthbound-Custom-Samples) a while back, try it if you dare
