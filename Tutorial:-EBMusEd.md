@@ -65,4 +65,4 @@ Hit CTRL-S to save the song data and the save pack info button to save pack info
 ## Custom Instrument Packs
 i dunno ask pinci or h.s, this is pretty unexplored territory
 
-Pinci made [this thread](https://forum.starmen.net/forum/Community/PKHack/Earthbound-Custom-Samples) a while back, try it if you dare
+Pinci made [this tutorial](https://www.dropbox.com/s/coch12g7cyejn1x/MrPinci%27s%20Custom%20Sample%20Tutorial.html?dl=0) a while back, try it if you dare
