@@ -10,7 +10,7 @@ explanation of what instrument packs are
 
 link to a gist with documentation of all of them
 
-The noise generator-based instruments don't work properly in the program itself, but you can save your changes and listen in an emulator if you want to use and fine-tune them. They make excellent shaker sounds, or cymbals if combined with volume fade.
+The noise generator-based instruments don't work properly in the program itself, but you can save your changes and listen in an emulator if you want to use and fine-tune them. They make excellent shaker sounds, or cymbals if combined with volume fade. They also sound pretty cool if you use pitch bend on them
 
 ## Editing note data
 explain what note lengths are
