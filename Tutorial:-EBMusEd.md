@@ -65,6 +65,8 @@ Go to the first tab and use the dropdown to choose that offset.
 
 Hit CTRL-S to save the song data and the save pack info button to save pack info
 
+Check the song tab one last time to see if it plays back properly!
+
 ## Custom Instrument Packs
 i dunno ask pinci or h.s, this is pretty unexplored territory
 
