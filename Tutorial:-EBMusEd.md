@@ -23,7 +23,7 @@ If you're used to doing things by ear and this infuriates you, use [PK Piano](ht
 
 You might want to gain experience with other tracker-like programs like OpenMPT if you're having trouble understanding the program's layout, they're pretty similar and OpenMPT is much less obtuse/easier to have fun with
 
-This part isn't technical advice, but you might want to brush up on arrangement and music theory in general. I'm spoiled 'cause I've been through piano lessons and choir in high school... All anyone needs is practice! [This tutorial](https://wildmatsu.xyz/ripguide4/) touches on a few cool concepts relating to this, though it's about a different topic in general.
+This part isn't technical advice, but you might want to brush up on music theory, or practice making arrangements of things in other music programs to get t h e   f e e l for it. I've been through piano lessons in elementary school and choir in high school, but all anyone needs is practice! [This tutorial](https://wildmatsu.xyz/ripguide4/) touches on a few concepts relating to this, though it's about a different topic in general.
 
 Now you can be a SOUND  PROGRAM just like those folks in end credits sequences! 
 
