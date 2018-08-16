@@ -10,6 +10,8 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * A version of EB++ that compliments the ebpp.ccs file. 
 * Adds more event flags to the game (up to 0x668)
 * Should work on actual Super NES hardware!
+### (TODO: Add ebpp.ccs here)
+* A group of useful commands, created with EB++
 ### (TODO: Add the latest version of asm65816.ccs here)
 * Reference this in your ccs files to do ASM magic
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
