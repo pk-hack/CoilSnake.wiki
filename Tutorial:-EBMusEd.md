@@ -15,12 +15,13 @@ explain what note lengths are
 
 explain about how you can add a staccato/note volume code after a note length code, and how this is required for you to hear anything if you're starting from scratch
 
-Use the keyboard to enter notes if you're
-If you're used to doing things by ear and this infuriates you, use PK Piano, which provides auditory feedback so you don't have to play the song back to tell if you hit the wrong note or not
+Use the keyboard to enter notes if you want... The keys are supposedly divvied out like a piano, with white keys and black keys
+
+If you're used to doing things by ear and this infuriates you, use [PK Piano](https://github.com/vince94/pkpiano/releases)! It provides auditory feedback so you don't have to play the song back every time you add a note to tell if it's sour or not
 
 You might want to gain experience with other tracker-like programs like OpenMPT if you're having trouble understanding the program's layout, they're pretty similar and OpenMPT is much less obtuse/easier to have fun with
 
-This part isn't technical advice, but you might want to brush up on arrangement and music theory in general. I'm spoiled 'cause I've been through piano lessons and choir in high school... All anyone needs is practice! [This tutorial](https://wildmatsu.xyz/ripguide4/) touches on a few good concepts, though it's about a different topic.
+This part isn't technical advice, but you might want to brush up on arrangement and music theory in general. I'm spoiled 'cause I've been through piano lessons and choir in high school... All anyone needs is practice! [This tutorial](https://wildmatsu.xyz/ripguide4/) touches on a few cool concepts relating to this, though it's about a different topic in general.
 
 Now you can be a SOUND  PROGRAM just like those folks in end credits sequences! 
 
@@ -66,3 +67,9 @@ Hit CTRL-S to save the song data and the save pack info button to save pack info
 i dunno ask pinci or h.s, this is pretty unexplored territory
 
 Pinci made [this tutorial](https://www.dropbox.com/s/coch12g7cyejn1x/MrPinci%27s%20Custom%20Sample%20Tutorial.html?dl=0) a while back, try it if you dare
+
+## Listening to your masterpiece
+Load up the ROM in SNES9X, BSNES Plus, or whatever you like using! Not zsnes though. zsnes sucks
+
+Use [game genie code] to invoke the debug menu, or change [ROM offset] to [value] to get the game to always load the debug menu on initialization. 
+You can also use the debug menu accessible through the ATM Card's help text (explain how to set this up, and again, figure out why ebm likes certain ROMs and can't stand others)
