@@ -62,7 +62,7 @@ Go to the first tab and use the dropdown to choose that offset.
 
 Hit CTRL-S to save the song data and the save pack info button to save pack info
 
-##Custom instrument packs
+## Custom Instrument Packs
 i dunno ask pinci or h.s, this is pretty unexplored territory
 
 Pinci made [this thread](https://forum.starmen.net/forum/Community/PKHack/Earthbound-Custom-Samples) a while back, try it if you dare
