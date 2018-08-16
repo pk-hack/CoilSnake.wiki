@@ -21,7 +21,7 @@ Use the keyboard to enter notes if you want... The keys are supposedly divvied o
 
 If you're used to doing things by ear and this infuriates you, use [PK Piano](https://github.com/vince94/pkpiano/releases)! It provides auditory feedback so you don't have to play the song back every time you add a note to tell if it's sour or not
 
-You might want to gain experience with other tracker-like programs like OpenMPT if you're having trouble understanding the program's layout, they're pretty similar and OpenMPT is much less obtuse/easier to have fun with
+You might want to gain experience with other tracker-like programs like OpenMPT if you're having trouble understanding the program's layout, they're pretty similar and OpenMPT is much less obtuse/a lot easier to have fun with
 
 This part isn't technical advice, but you might want to brush up on music theory, or practice making arrangements of things in other music programs to get t h e   f e e l for it. I've been through piano lessons in elementary school and choir in high school, but all anyone needs is practice! [This tutorial](https://wildmatsu.xyz/ripguide4/) touches on a few concepts relating to this, though it's about a different topic in general.
 
