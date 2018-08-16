@@ -29,6 +29,8 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### (TODO: Add the HP/PP Window Extendo script here)
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
+### [Editable Misc Battle Text](https://gist.github.com/Ari3s220/c7c770ec092f098bfe30f0412b661a2a) by Ari3s
+* Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
