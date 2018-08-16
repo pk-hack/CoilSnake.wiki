@@ -47,12 +47,19 @@ explain the offset dropdown
 
 ## Import and Export
 You can use File -> Export to save a backup of your work, in case the base ROM you're building breaks from too much mucking about with the SPC Packs tab
+
 To import, first choose which song you want to import over
+
 Then use Song -> Clear to clear it
+
 Now go to the song tab (so you can see the empty song) and go to File -> Import
+
 Now go to the SPC Packs tab and look at that mess. eugh
+
 Look for the one that's just 21 bytes. That's the empty song you imported over, delete it and take note of what offset the thing you imported starts
+
 Go to the first tab and use the dropdown to choose that offset. 
+
 Hit CTRL-S to save the song data and the save pack info button to save pack info
 
 ##Custom instrument packs
