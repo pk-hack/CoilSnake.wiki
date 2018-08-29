@@ -40,6 +40,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Adds the rest of the Status (Speed, Guts, Luck) to the Equip menu.
 * Shows changes to all Status when equipping a new item.
 * Adds a new window showing the Resistances and which ones are modified when equipping a new item.
+
 _Note:Make sure to edit the window_configuration_table.yml how the .ccs file shows._
 ### [Editable Misc Battle Text](https://gist.github.com/Ari3s220/c7c770ec092f098bfe30f0412b661a2a) by Ari3s
 * Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
