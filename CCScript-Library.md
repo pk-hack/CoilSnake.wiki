@@ -41,7 +41,14 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Shows changes to all Status when equipping a new item.
 * Adds a new window showing the Resistances and which ones are modified when equipping a new item.
 
-_Note:Make sure to edit the window_configuration_table.yml how the .ccs file shows._
+_Note: Windows 7, 45 and 52 require the following changes inside window_configuration_table.yml:_
+
+| 7:  | 45: | 52: |
+| --- | --- | --- |
+| Height: 12 | Height: 12 | Height: 14 |
+| Width: 13 | Width: 14 | Width: 16 |
+| X Offset: 18 | X Offset: 1 | X Offset: 15 |
+| Y Offset: 1 | Y Offset: 13 | Y Offset: 13 |
 ### [Editable Misc Battle Text](https://gist.github.com/Ari3s220/c7c770ec092f098bfe30f0412b661a2a) by Ari3s
 * Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
 ### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
