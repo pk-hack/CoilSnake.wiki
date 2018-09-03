@@ -12,7 +12,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Should work on actual Super NES hardware!
 ### (TODO: Add ebpp.ccs here)
 * A group of useful commands, created with EB++
-### (TODO: Add the latest version of asm65816.ccs here)
+### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281)
 * Reference this in your ccs files to do ASM magic
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
