@@ -6,18 +6,20 @@ To load a copy of the game into EBMusEd properly, you'll need an identical copy 
 You can (or can't??? I've been meaning to get to the bottom of this once and for all) use CoilSnake to expand the base ROM. It has to be [size] bytes, and make sure you've got a header 'cause even the latest build freaks the frick out if there's no header. You can add a header to your ROM with [NSRT](https://www.romhacking.net/utilities/400/). 
 
 ## Instrument packs
+
+**[Here is a list of all of the instrument packs in EarthBound and what they contain.](https://gist.github.com/vince94/cb70ddd4c5309c0c52e662f985d6648b)**
+
 So the SPC700 has some pretty restrictive limitations. The note data, instrument samples, and the echo buffer (if you use it) all have to fit into the same 58K (citation needed) of memory. EarthBound has loads of long samples with big filesizes, so the way it gets around it is that it only loads certain ones into memory at a time. Think of the SNES like a makeshift recording studio in a small apartment. You can't fit an upright bass player, an organist, a guitar player, a flute player, and three violinists all in that small room for the entire recording session!
 After you click on a song, look at this part of the screen:
 
 ![(The instrument pack part of the screen)](https://i.imgur.com/Z1xi2qj.png)
 
 So there's a lot to unpack here.
-The group of textboxes on the right show which packs will be used if you play back the song in EBMusEd itself. Use this to experiment and listen to 
-The group of textboxes on the left show what's currently saved in the ROM. If you want to listen to your song in an emulator and you want to use a different instrument pack, type it in and hit save. This is seperate from File -> Save, which saves your edits to the note data.
+The group of textboxes on the right show which packs will be used if you play back the song in EBMusEd itself. When you're making a song from scratch, use this to experiment and listen to various instrument packs to decide which one would sound cool/be appropriate for your song.
+
+The group of textboxes on the left show what's currently saved in the ROM. If you want to listen to your song in an emulator and you want to use a different instrument pack, type it in and hit save. This is seperate from File -> Save, which saves the note data you edit in the Edit Song tab.
 
 The Song Address dropdown controls which song is currently loaded into EBMusEd/displayed in the Edit Song tab, and ready to play (and save). It corresponds with information on the SPC Packs tab, which is going to be a massive pain to explain. heck. more on that later??
-
-[Here is a list of all of the instrument packs in EarthBound](https://gist.github.com/vince94/cb70ddd4c5309c0c52e662f985d6648b) and what they contain.
 
 The noise generator-based instruments don't work properly in the program itself, but you can save your changes and listen in an emulator if you want to use and fine-tune them. They make excellent shaker sounds, or cymbals if combined with volume fade. They also sound pretty cool if you use pitch bend on them.
 
