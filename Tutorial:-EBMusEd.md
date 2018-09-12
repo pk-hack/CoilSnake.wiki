@@ -8,7 +8,7 @@ You can (or can't??? I've been meaning to get to the bottom of this once and for
 ## Instrument packs
 explanation of what instrument packs are
 
-Here is a [list](https://gist.github.com/vince94/cb70ddd4c5309c0c52e662f985d6648b) of all of the instrument packs in EarthBound and what they contain.
+[Here is a list of all of the instrument packs in EarthBound](https://gist.github.com/vince94/cb70ddd4c5309c0c52e662f985d6648b) and what they contain.
 
 The noise generator-based instruments don't work properly in the program itself, but you can save your changes and listen in an emulator if you want to use and fine-tune them. They make excellent shaker sounds, or cymbals if combined with volume fade. They also sound pretty cool if you use pitch bend on them.
 
