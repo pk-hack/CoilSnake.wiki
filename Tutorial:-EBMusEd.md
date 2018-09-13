@@ -1,9 +1,9 @@
-The EarthBound Music Editor is a weird relic of a program, with a pretty bad learning curve. However, it can be used to turn EarthBound into a versatile musical instrument, and I'm here to help you practice! (wip, incomplete, far too silly by seven eights)
+The EarthBound Music Editor is a weird relic of a program, with a pretty bad learning curve. However, it can be used to turn EarthBound into a versatile musical instrument, and this tutorial will help you practice! (wip, incomplete, far too silly by seven eights)
 
 ## Loading a ROM
 To load a copy of the game into EBMusEd properly, you'll need an identical copy of it, named something like Reference.smc. This is required to let you save your changes.
 
-You can (or can't??? I've been meaning to get to the bottom of this once and for all) use CoilSnake to expand the base ROM. It has to be [size] bytes, and make sure you've got a header 'cause even the latest build freaks the frick out if there's no header. You can add a header to your ROM with [NSRT](https://www.romhacking.net/utilities/400/). 
+You can use CoilSnake to expand the base ROM. It has to be least 3 MB, and make sure you've got a header on your ROM. You can add a header to your ROM with CoilSnake.
 
 ## Instrument packs
 
@@ -92,4 +92,3 @@ You can also use the debug menu accessible through the ATM Card's help text (exp
 Do you like how the echo sounds?
 
 Do you hear any signs of low Audio RAM? (instruments cutting out, screeching, the SPC700 having a heart attack) If so, you probably used too much echo
-
