@@ -22,12 +22,12 @@ CoilSnake can adjust window sizes using the values in window_configuration_table
 9	19 x 18	(12, 1)		Shop windows  
 10	8 x 4	(1, 10)		Cash on hand window  
 11	11 x 4	(1, 15)		???  
-12	19 x 16	(12, 1)		???  
+12	19 x 16	(12, 1)		Store window/Debug menu status effect window  
 13	24 x 16	(7, 1)		???  
 14	24 x 6	(4, 1)		Battle message window  
 15	21 x 6	(1, 1)		Standard-width battle menu  
 16	8 x 8	(4, 1)		Offense/Defense/Assist PSI selection menu  
-17	12 x 4	(12, 1)		???  
+17	12 x 4	(12, 1)		Displays PSI name when selected in battle  
 18	14 x 6	(1, 1)		Jeff's battle menu  
 19	30 x 8	(1, 2)		The file selection menu  
 20	22 x 4	(5, 9)		Continue/Copy/Delete file menu  
@@ -47,21 +47,21 @@ CoilSnake can adjust window sizes using the values in window_configuration_table
 34	13 x 6	(15, 7)		Confirmation box: Favorite food  
 35	13 x 6	(15, 13)	Confirmation box: Favorite thing  
 36	24 x 4	(4, 21)		Confirmation box: "Are you sure?"  
-37	13 x 8	(18, 6)		???  
+37	13 x 8	(18, 6)		Healer/Mach Pizza window (Contains enough room for 3 choices)
 38	12 x 4	(12, 1)		???  
 39	26 x 6	(3, 3)		???  
-40	7 x 4	(1, 1)		???  
-41	15 x 4	(16, 8)		???  
-42	21 x 4	(10, 8)		???  
-43	27 x 4	(4, 8)		???  
-44	24 x 16	(8, 2)		???  
-45	15 x 6	(3, 11)		???  
-46	8 x 10	(4, 1)		???  
-47	30 x 10	(1, 9)		???  
-48	28 x 6	(1, 1)		???  
-49	20 x 4	(10, 4)		???  
+40	7 x 4	(1, 1)		Menu helper window (At top left of screen, displays "Who?", "Where?", etc)  
+41	15 x 4	(16, 8)		Character select window with 2 characters  
+42	21 x 4	(10, 8)		Character select window with 3 characters  
+43	27 x 4	(4, 8)		Character select window with 4 characters  
+44	24 x 16	(8, 2)		Giving items to other characters window  
+45	15 x 6	(3, 11)		Equip menu offense/defense listing  
+46	8 x 10	(4, 1)		The Offense/Defense/Assist/Other PSI menu (for outside of battle)  
+47	30 x 10	(1, 9)		Save game corrupted window, PSI information window  
+48	28 x 6	(1, 1)		Party leader battle menu  
+49	20 x 4	(10, 4)		"To: Enemy" (Battle window)  
 50	15 x 16	(14, 11)	???  
-51	9 x 4	(22, 8)		???  
+51	9 x 4	(22, 8)		Character select window with 1 character (Normally not seen, but used in debug menu)  
 52	18 x 18	(7, 9)		???  
 ```
 
