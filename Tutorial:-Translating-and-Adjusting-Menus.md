@@ -60,7 +60,7 @@ CoilSnake can adjust window sizes using the values in window_configuration_table
 47	30 x 10	(1, 9)		Save game corrupted window, PSI information window  
 48	28 x 6	(1, 1)		Party leader battle menu  
 49	20 x 4	(10, 4)		"To: Enemy" (Battle window)  
-50	15 x 16	(14, 11)	???  
+50	15 x 16	(14, 11)	Flavor chooser window
 51	9 x 4	(22, 8)		Character select window with 1 character (Normally not seen, but used in debug menu)  
 52	18 x 18	(7, 9)		???  
 ```
