@@ -26,7 +26,7 @@ CoilSnake can adjust window sizes using the values in window_configuration_table
 13	24 x 16	(7, 1)		???  
 14	24 x 6	(4, 1)		Battle message window  
 15	21 x 6	(1, 1)		Standard-width battle menu  
-16	8 x 8	(4, 1)		Offense/Defense/Assist PSI selection menu  
+16	8 x 8	(4, 1)		Offense/Defense/Assist PSI selection menu (used during battle) 
 17	12 x 4	(12, 1)		Displays PSI name when selected in battle  
 18	14 x 6	(1, 1)		Jeff's battle menu  
 19	30 x 8	(1, 2)		The file selection menu  
