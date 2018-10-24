@@ -11,7 +11,12 @@ Although, there's two parts which encapsulate the Cast sequence text:
 * Compressed graphics (21DA35-21E6E6)
 * Raw text and ASM code for Paula's mom, Paula's dad and Poo's master.
 
-So, how do we translate the remaining three names in the Cast credits?
+In case you need to expand or shorten the length of a certain name, you can take these info into consideration:
+https://datacrystal.romhacking.net/wiki/EarthBound:Formatting_For_Cast_Sequence_Text
+
+Just be sure to make the proper changes in the compressed graphics when it comes to number of tiles (in length), and make the proper changes in the Hex data, that should give you any required space to translate each Cast text.
+
+But, how do we translate the remaining three names in the Cast credits for Paula's mom, Paula's dad and Poo's master?
 Well, let's start!
 
 -------------------------------------
