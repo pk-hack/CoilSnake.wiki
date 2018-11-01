@@ -16,6 +16,8 @@ All the NPC sprites CoilSnake can extract from EarthBound are located within the
 
 The sprite groups images can be modified using one of the programs suggested in the introduction of this manual.
 
+While enemy sprites can be any combination of 15 colors + one color for transparency, overworld sprites are more complicated to work with palette-wise. If you change one of the sprites to use a combination of colors that aren't in sprite_group_palettes.yml, that sprite won't compile properly. However, if you change that YML file, it'll break any other sprites that use the palette you edited. Normally, people either don't mess with the palette information, or use a tool like JHack to change a vanilla ROM's palettes, then decompile _that_ to get the right values in the YML file.
+
 Sprite groups also need to be configured so that the game engine knows how to animate characters correctly. Their properties are all defined in `sprite_groups.yml`, using a rather self-explanatory format (as you will soon find out, a lot of CoilSnake's project files are easy to understand):
 
 ```yml
