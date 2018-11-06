@@ -28,7 +28,7 @@ The noise generator-based instruments don't work properly in the program itself,
 
 **Entering notes**
 
-The main way of entering notes is through the keyboard... The keys are divvied out like a piano, with white keys and black keys. When you press a key, it'll insert the corresponding note, but it won't give any auditory feedback. If you're used to doing things by ear and this infuriates you, try using [PK Piano](https://github.com/vince94/pkpiano/releases), a program I made with this sort of thing in mind.
+The main way of entering notes is through the keyboard... The keys are divvied out like a piano, with white keys and black keys. When you press a key, it'll insert the corresponding note, but it won't give any auditory feedback. If you're used to doing things by ear and this infuriates you, try using [PK Piano](https://github.com/vince94/pkpiano), a program I made with this sort of thing in mind.
 
 **Note lengths**
 
@@ -46,13 +46,13 @@ That's much more efficient! I got the new value by counting the number of [06]-l
 
 I use an iOS app called DevCalc because I don't like having too much stuff onscreen at once (my computer for the past few years wasn't the best), but Windows' default calculator has a "Programmer Mode," which I've heard is quite useful. I also made a dedicated control for these calculations in PK Piano. (TODO: Take a screenshot)
 
-**Note volume and staccato**
+**Staccato and volume**
 
 Now that you have a good idea of how normal note lengths work, let's complicate things a bit! Hah!
 
 So far I've only showed note length commands with one number in them, but they can have two numbers as well. This extra number is used to set volume on the fly (not to be confused with the dedicated channel volume command, [ED XX]), as well as [staccato](https://youtu.be/IUUCocvyIZc?t=107). 
 
-The highest volume/staccato value you can have is 7F. So, if you have a note with [06 7F] before it, it'll play at full volume and full length. However, if you use [06 0F] instead, the note will play at full volume, but it'll be extra short! 
+The highest staccato/volume value you can have is 7F. So, if you have a note with [06 7F] before it, it'll play at full volume and full length. However, if you use [06 0F] instead, the note will play at full volume, but it'll be extra short! 
 
 The first digit (7) sets staccato, and the second digit (F) sets volume. If you're making a song from scratch, you have to include this second number when you set note length for the first time, or you won't be able to hear anything. Just like normal note lengths, once you set this stuff, it persists until you put in another command to change it.
 
