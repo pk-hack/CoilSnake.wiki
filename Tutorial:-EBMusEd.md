@@ -28,11 +28,11 @@ The noise generator-based instruments don't work properly in the program itself,
 
 **Entering notes**
 
-The main way of entering notes is through the keyboard... The keys are divvied out like a piano, with white keys and black keys. When you press a key, it'll insert the corresponding note, but it won't give any auditory feedback. If you're used to doing things by ear and this infuriates you, try using [PK Piano](https://github.com/vince94/pkpiano/releases), a program I made! 
+The main way of entering notes is through the keyboard... The keys are divvied out like a piano, with white keys and black keys. When you press a key, it'll insert the corresponding note, but it won't give any auditory feedback. If you're used to doing things by ear and this infuriates you, try using [PK Piano](https://github.com/vince94/pkpiano/releases), a program I made with this sort of thing in mind.
 
 **Note lengths**
 
-Unlike most tracker formats, [Nintendo's proprietary music data format](https://wiki.superfamicom.org/nintendo-music-format-(n-spc)) for SNES games uses codes to specify how long notes are. A note length code sets how long the next notes will last, and this stays the same until you put in another note length code - you don't have to put one in for every note. Here's an example using Beethoven's Fifth:
+Unlike most tracker formats, [Nintendo's proprietary music data format](https://wiki.superfamicom.org/nintendo-music-format-(n-spc)) uses codes to specify how long notes are. A note length code sets how long the next notes will last, and this stays the same until you put in another note length code - you don't have to put one in for every note. Here's an example using Beethoven's Fifth:
 
 Da da da daaaaaa, da da da daaaaaa
 
