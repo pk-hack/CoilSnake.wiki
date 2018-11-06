@@ -1,6 +1,6 @@
 # Music
 
-While CoilSnake does not allow you to actually edit the music in EarthBound (a task better suited to other tools), it does allow you to select what music will be played and when.
+While CoilSnake does not allow you to actually edit the music in EarthBound (see the next section), it does allow you to select what music will be played and when.
 
 _List of files used:_
 - `map_music.yml`
