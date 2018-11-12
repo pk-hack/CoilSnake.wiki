@@ -1,5 +1,7 @@
 The EarthBound Music Editor is a weird relic of a program, with a pretty bad learning curve. However, it can be used to turn EarthBound into a versatile musical instrument, and this tutorial will help you practice! (wip, incomplete, far too silly by seven eights)
 
+(Here is a [link](https://ssl-forum-files.fobby.net/forum_attachments/0040/5149/ebmused22.zip) to download the latest version of EBMusEd.)
+
 ## Loading a ROM
 To load a copy of the game into EBMusEd properly, you'll need an identical copy of it, named something like Reference.smc. This is required to let you save your changes.
 
