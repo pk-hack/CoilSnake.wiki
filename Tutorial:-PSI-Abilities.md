@@ -63,6 +63,49 @@ destinations; this is handled through `psi_teleport_dest_table.yml`. The syntax 
 somewhere on the world map (as can be seen in the Map Editor under Options->Show Coordinates->Warp X, Y).
 - `Event Flag` - Specifies the flag required to be set in order for this destination to be displayed in the menu.
 
+
+## Changing the "PSI" prefix for the special PSI / Favorite thing PSI
+
+While editing the PSI Abilities for your hack, you might notice that there's one in particular that doesn't change.
+The 0 entry, PSI(????).
+This one gets its name from the Favorite Thing that EarthBound asks for at the very start of the game.
+However, the "PSI" prefix that accompanies this ability doesn't change at all, even if you modify the "PSI" in the YML file.
+
+So how can you modify what this part says?
+
+Well, there are two ways to tackle this.
+First off, let's try to change "PSI" to "PK" for that ability in particular.
+The following code should handle that just fine:
+
+```/*Change PSI Rockin to PK Rockin */
+ROM[0xC1C415] = byte [0] 0x26
+ROM[0xC1FE3D] = byte [0] 0x80
+ROM[0xC1FE42] = byte [0] 0x7B
+```
+
+But what if you don't want to remove the first letter, and want to keep all three but rename them to something else?
+That's simple as well, all you have to do is know what Hex value corresponds to the letter you want to overwrite, and then you are good to go with the following code:
+
+```/* Rename "PSI" for the Favorite thing to "MXN" (as an example) */
+ROM[0xC1FE38] = byte [0] 0x7D
+ROM[0xC1FE3D] = byte [0] 0x88
+ROM[0xC1FE42] = byte [0] 0x7E
+```
+
+In this code, each value after "byte [0]" is a particular character taken from the Font 0.png file.
+The original game uses "PSI", which in Hex values are:
+* 0x80 = P
+* 0x83 = S
+* 0x79 = I
+
+For this example, I replaced each letter with a different character from Font #0.
+Now the attack will say "MXN" instead of "PSI".
+* 0x7D = M
+* 0x88 = X
+* 0x7E = N
+
+Refer to the [Modifying Game Fonts](https://github.com/mrtenda/CoilSnake/wiki/Tutorial%3A-Modifying-Game-Fonts) section for further details!
+
 ## Conclusion
 
 You can now configure PSI abilities for each character, but how can you actually set the action it will
