@@ -132,7 +132,7 @@ either be `run away if flag is unset` or `run away if flag is set`.
 - `Letterbox Size` - Indicates the size of the black bars at the top and bottom of the screen when
 entering battle mode; it can go from 0 to 3.
 
-_**Note:**_ The ID of the enemy group determines whether or not the party's sprites will flash and briefly become invincibile after the conclusion of the battle. If the ID is less than `448` then the party will flash, otherwise they won't.
+_**Note:**_ The ID of the enemy group determines whether or not the party's sprites will flash and briefly become invincible after the conclusion of the battle. If the ID is less than `448` then the party will flash, otherwise they won't.
 
 However, defining the enemy groups is insufficient for them to be used; you also need to specify how they should be handled on the map in `map_enemy_groups.yml`; you can later use these definitions in the EB Project Editor. Each map group is divided into two sub-groups, the first to be used before the flag is set, the
 second used after the flag is set. Each sub-group randomly selects an enemy group to present to the
@@ -159,10 +159,15 @@ This syntax should look pretty familiar to you by now.
 
 - `Event Flag` - The flag which, when set, specifies that `Sub-Group 2` should be used; when unset,
 `Sub-Group 1` will be used.
-- `Sub-Group 1` and `Sub-Group 2` - List the enemy groups which could be selected randomly (using its `Probability`), specified by their ID from `enemy_groups.yml`. The probablities in each sub-group must add up to 8.
+- `Sub-Group 1` and `Sub-Group 2` - List the enemy groups which could be selected randomly (using its `Probability`), specified by their ID from `enemy_groups.yml`. The probabilities in each sub-group must add up to 8.
 - `Sub-Group 1`/`2 Rate` - Specifies the chance, expressed as a percentage without the percentage
 sign, that a group will spawn.
 
 ## Conclusion
 
 That was quite a bit of information, but at least you now know that your enemies are fully configurable. So, will you come up with the next Giygas?
+
+(For more information of what each action and its argument does, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like.)
+
+EarthBound ROM Explorer: https://earthbound-rom-explorerr.herokuapp.com
+Data Crystal, EarthBound: https://datacrystal.romhacking.net/wiki/EarthBound
