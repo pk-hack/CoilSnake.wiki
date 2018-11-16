@@ -163,12 +163,14 @@ This syntax should look pretty familiar to you by now.
 - `Sub-Group 1`/`2 Rate` - Specifies the chance, expressed as a percentage without the percentage
 sign, that a group will spawn.
 
-## Conclusion
+## What are all these numbers in the Argument and Action commands?
 
-That was quite a bit of information, but at least you now know that your enemies are fully configurable. So, will you come up with the next Giygas?
-
-(For more information of what each action and its argument does, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like.)
+Good question! For more information of what each action and its argument does, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like.
 
 EarthBound ROM Explorer: https://earthbound-rom-explorerr.herokuapp.com
 
 Data Crystal, EarthBound: https://datacrystal.romhacking.net/wiki/EarthBound
+
+## Conclusion
+
+That was quite a bit of information, but at least you now know that your enemies are fully configurable. So, will you come up with the next Giygas?
