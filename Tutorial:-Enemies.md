@@ -107,7 +107,7 @@ made of `metal`? Is it an `insect`?
 And finally, there is an additional `Unknown` property for each enemy. Will you be the first to discover
 what it does?
 
-Also, if you require additional data regarding the Enemies and their configurations, please be sure to check out the page entry at Data Crystal about the very own [Enemy Configuration Table](https://datacrystal.romhacking.net/wiki/EarthBound:Enemy_Configuration_Table) page.
+Also, if you require additional data regarding the Enemies, their configurations and what each one does, please be sure to check out the page entry at Data Crystal about the very own [Enemy Configuration Table](https://datacrystal.romhacking.net/wiki/EarthBound:Enemy_Configuration_Table) page.
 
 ## Enemy Groups
 
