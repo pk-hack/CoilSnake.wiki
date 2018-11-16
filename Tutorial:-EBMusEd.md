@@ -111,7 +111,7 @@ i dunno ask pinci or h.s, this is pretty unexplored territory
 Pinci made [this tutorial](https://www.dropbox.com/s/coch12g7cyejn1x/MrPinci%27s%20Custom%20Sample%20Tutorial.html?dl=0) a while back, try it if you dare
 
 ## Listening to your masterpiece
-Load up the ROM in SNES9X, BSNES Plus, or whatever you like using! Not zsnes though. zsnes sucks
+Load up the ROM in [SNES9X](https://github.com/snes9xgit/snes9x/releases), [BSNES Plus](https://github.com/devinacker/bsnes-plus/releases), or whatever you like using! Not zsnes though. zsnes sucks
 
 Use [these instructions](https://starmen.net/mother2/gameinfo/debug2/) to invoke the Debug Menu, either by using the game genie codes (I've never tried this), or by editing those three digits in a hex editor.
 
