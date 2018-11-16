@@ -163,7 +163,7 @@ This syntax should look pretty familiar to you by now.
 - `Sub-Group 1`/`2 Rate` - Specifies the chance, expressed as a percentage without the percentage
 sign, that a group will spawn.
 
-## What are all these numbers in the Argument and Action commands?
+## What Are All Of These Numbers Next To The Different Commands And What Do They Mean?
 
 Good question! For more information of what each action and its argument does, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like.
 
