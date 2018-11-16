@@ -165,11 +165,13 @@ sign, that a group will spawn.
 
 ## What Are All Of These Numbers Next To The Different Commands And What Do They Mean?
 
-Good question! For more information of what each action and its argument does, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like.
+Good question! For more information of what each action and its argument does, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like. It's also recommended to look at the CCScript tutorial.
 
 EarthBound ROM Explorer: https://earthbound-rom-explorerr.herokuapp.com
 
 Data Crystal, EarthBound: https://datacrystal.romhacking.net/wiki/EarthBound
+
+CCScript Tutorial: http://starmen.net/pkhack/ccscript/Reference.html#1
 
 ## Conclusion
 
