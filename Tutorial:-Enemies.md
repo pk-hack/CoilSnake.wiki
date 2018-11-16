@@ -107,6 +107,8 @@ made of `metal`? Is it an `insect`?
 And finally, there is an additional `Unknown` property for each enemy. Will you be the first to discover
 what it does?
 
+Also, if you require additional data regarding the Enemies and their configurations, please be sure to check out the page entry at Data Crystal about the very own [Enemy Configuration Table](https://datacrystal.romhacking.net/wiki/EarthBound:Enemy_Configuration_Table) page.
+
 ## Enemy Groups
 
 The groups of enemies encountered in battle are described in `enemy_groups.yml`, and allow you to control what types of enemies should be available in one group initially, what backgrounds should be displayed (see below for configuring these), and more. For example, let's take the group that makes up the Titanic Ant boss:
