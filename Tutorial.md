@@ -64,10 +64,12 @@ each other to work. Each tool's documentation will outline what is needed.
 
 ## Acknowledgements
 
-Much of the content of this tutorial was sourced (with permission) from [Lyrositor](https://github.com/lyrositor)'s [EB Hacking 101](http://www.lyros.net/files/EBHack101Latest.pdf) tutorial. However, that tutorial is out of date (since it was written when CoilSnake 1.2 was the latest version) and is no longer being updated, so this tutorial should be consulted instead when working with the newest versions of CoilSnake. For information of what actions, arguments, and other things to know about, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like. It's also recommended to look at the CCScript tutorial.
+Much of the content of this tutorial was sourced (with permission) from [Lyrositor](https://github.com/lyrositor)'s [EB Hacking 101](http://www.lyros.net/files/EBHack101Latest.pdf) tutorial. However, that tutorial is out of date (since it was written when CoilSnake 1.2 was the latest version) and is no longer being updated, so this tutorial should be consulted instead when working with the newest versions of CoilSnake.
 
-EarthBound ROM Explorer: https://earthbound-rom-explorerr.herokuapp.com
+## Other Resources
 
-Data Crystal, EarthBound: https://datacrystal.romhacking.net/wiki/EarthBound
+For information of what actions, arguments, and other things to know about, please visit Data Crystal. It has pretty much everything you need to know about command codes, ROM and RAM information. You can also visit EarthBound ROM Explorer if you'd like. It's also recommended to look at the CCScript reference.
 
-CCScript Tutorial: http://starmen.net/pkhack/ccscript/Reference.html#1
+- EarthBound ROM Explorer: https://earthbound-rom-explorerr.herokuapp.com
+- Data Crystal, EarthBound: https://datacrystal.romhacking.net/wiki/EarthBound
+- CCScript Tutorial: http://starmen.net/pkhack/ccscript/Reference.html#1
