@@ -72,4 +72,4 @@ For information of what actions, arguments, and other things to know about, plea
 
 - EarthBound ROM Explorer: https://earthbound-rom-explorerr.herokuapp.com
 - Data Crystal, EarthBound: https://datacrystal.romhacking.net/wiki/EarthBound
-- CCScript Tutorial: http://starmen.net/pkhack/ccscript/Reference.html#1
+- CCScript Reference: http://starmen.net/pkhack/ccscript/Reference.html
