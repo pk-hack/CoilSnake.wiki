@@ -53,3 +53,5 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 * Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
 ### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
 * Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
+### [Blue Magic with Level Ups](https://gist.github.com/mrtenda/2b67fbe836c59af8d861) by mrtenda
+* Extends the Blue Magic mod by allowing character to learn PSI on levelup if a flag is set. Uses EB++
