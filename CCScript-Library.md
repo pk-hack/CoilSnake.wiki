@@ -14,6 +14,8 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * A group of useful commands, created with EB++
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
 * Reference this in your ccs files to do ASM magic
+### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
+* A collection of labels/shortcuts to various ASM functions in the ROM
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
