@@ -57,6 +57,6 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 * Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
 ### [Blue Magic with Level Ups](https://gist.github.com/mrtenda/2b67fbe836c59af8d861) by mrtenda
 * Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
-### [4 Digit HP/PP Window](https://gist.github.com/D-Programming-Man/cf3995628253b430d30cd920f98abf6d)
+### [4 Digit HP/PP Window](https://gist.github.com/D-Programming-Man/cf3995628253b430d30cd920f98abf6d) by D-Man
 * Adds a fourth digit slot to the HP/PP window. Now you can display numbers in the thousands!
 * NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
