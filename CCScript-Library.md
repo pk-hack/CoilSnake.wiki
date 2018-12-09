@@ -34,9 +34,10 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [Extended Playable Char GFX Table](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
 * The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
-### (TODO: Add the HP/PP Window Extendo script here)
+### [4 Digit HP/PP Window](https://gist.github.com/D-Programming-Man/cf3995628253b430d30cd920f98abf6d) by D-Man
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
+* NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
 ### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man
 * [Original/Old script](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/2040050) made by The Kirby
 * Adds the rest of the Status (Speed, Guts, Luck) to the Equip menu.
@@ -57,6 +58,3 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 * Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
 ### [Blue Magic with Level Ups](https://gist.github.com/mrtenda/2b67fbe836c59af8d861) by mrtenda
 * Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
-### [4 Digit HP/PP Window](https://gist.github.com/D-Programming-Man/cf3995628253b430d30cd920f98abf6d) by D-Man
-* Adds a fourth digit slot to the HP/PP window. Now you can display numbers in the thousands!
-* NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
