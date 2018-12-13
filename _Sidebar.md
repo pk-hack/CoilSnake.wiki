@@ -13,7 +13,7 @@
 1. Battle Data
     1. [[Actions | Tutorial: Actions]]
     1. [[Enemies | Tutorial: Enemies]]
-    1. [[Backgrounds | Tutorial: Battle Backgrounds]]
+    1. [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
 1. [[Items | Tutorial: Items]]
     1. [[Shops | Tutorial: Shops]]
 1. [[The User Interface | Tutorial: The User Interface]]
