@@ -58,3 +58,6 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 * Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
 ### [Blue Magic with Level Ups](https://gist.github.com/mrtenda/2b67fbe836c59af8d861) by mrtenda
 * Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
+### [Name-Printing Commands](https://gist.github.com/PhoenixBound/30b90b46d155076aebb47773932dc4ca) by PhoenixBound
+* A collection of commands to deal with the names of playable character names and other strings character-by-character.
+* Effects include printing names slowly, making them randomly "corrupt" like in the final boss fight with the player name, and finding how long they are.
