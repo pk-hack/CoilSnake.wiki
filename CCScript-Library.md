@@ -61,3 +61,6 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 ### [Name-Printing Commands](https://gist.github.com/PhoenixBound/30b90b46d155076aebb47773932dc4ca) by PhoenixBound
 * A collection of commands to deal with the names of playable character names and other strings character-by-character.
 * Effects include printing names slowly, making them randomly "corrupt" like in the final boss fight with the player name, and finding how long they are.
+### [Edit the Time Spent on the Three Logos](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s
+* As the title entails, this script makes changing the time spent on each of the three logos much more accessible via ROM overwrite commands and simple ASM.
+* asm65816.ccs is needed for this script to work.
