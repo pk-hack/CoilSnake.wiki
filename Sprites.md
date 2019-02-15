@@ -29,10 +29,33 @@ This is what your screen should look like:
 
 ![](https://pbs.twimg.com/media/DzdkhQlXgAEWfFy.png:small)
 
-Now, what if you want to make your new character taller? This is actually simple. To make the character taller; just to save some time, we'll use a different sprite that already exists in EarthBound. How about Venus?
+Now, what if you want to make your new character taller? This is actually simple. To make the character taller; just to save some time, we'll use a different sprite that already exists in EarthBound. How about a tree in a pot?
 
 This is the easiest way to do this with GraphicsGale. Taking whatever sprite you want to be the main character, and saving the image as `001.png` (Make sure it's a `.png` image, otherwise, it won't work.)
 
+This is what your screen should look like:
 
+![](https://pbs.twimg.com/media/Dzdo1mFX4AAz6vG.png:small)
+
+Now, notice that the palette is a little different, this is okay since the colors have updated to the current palette.
+
+Once you have the base for your new character; now you can add diagonal sprites! (Only for party members) So, now that you've finished, and you're satisfied with what you have; it's time to open the `sprite_groups.yml` file. We will scroll through it and find the new sprite's (`266.png`) data, and paste some of its properties in `001.png`'s data.
+
+This is what `001.png`'s data looks like now:
+
+```
+1:
+  East/West Collision Height: 8
+  East/West Collision Width: 8
+  Length: 16
+  North/South Collision Height: 8
+  North/South Collision Width: 8
+  Size: 16x24
+  Swim Flags: [false, false, false, false, false, false, false, false, false, false,
+    false, false, false, false, false, false]
+```
+We will want to take the `Size` number and change it to `16x48` and make sure nothing else is changed.
+
+After saving and compiling, this is what it should look like in-game: (WIP) 
 
 
