@@ -56,6 +56,17 @@ This is what `001.png`'s data looks like now:
 ```
 We will want to take the `Size` number and change it to `16x48` and make sure nothing else is changed.
 
-After saving and compiling, this is what it should look like in-game: (WIP) 
+After saving and compiling, this is what it should look like in-game:
+
+![](https://pbs.twimg.com/media/DzeBpvCWkAEzEyb.png:small) 
+
+Annnnnd... Presto! You now know the basics of sprite editing!
+
+## Conclusion
+
+You got to edit sprites and change how they behave in-game. It's your next giant step in becoming a hacker! 
+
+Is your heart beating incredibly fast?
+
 
 
