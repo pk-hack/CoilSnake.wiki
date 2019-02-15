@@ -35,7 +35,7 @@ This is the easiest way to do this with GraphicsGale. Taking whatever sprite you
 
 This is what your screen should look like:
 
-![](https://pbs.twimg.com/media/Dzdo1mFX4AAz6vG.png:small)
+![](https://pbs.twimg.com/media/Dzd9NL5X4AM_hN5.png:small)
 
 Now, notice that the palette is a little different, this is okay since the colors have updated to the current palette.
 
