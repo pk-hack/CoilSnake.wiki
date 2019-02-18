@@ -62,6 +62,9 @@ After saving and compiling, this is what it should look like in-game:
 
 Annnnnd... Presto! You now know the basics of sprite editing!
 
+Wait! What about Battle sprites?
+TODO
+
 ## Conclusion
 
 You got to edit sprites and change how they behave in-game. It's your next giant step in becoming a hacker! 
