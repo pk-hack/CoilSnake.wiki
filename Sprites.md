@@ -1,6 +1,6 @@
 # Sprites
 
-What would a game do without sprites? It wouldn't be a good game. Editing sprites is one of the most simplest things to hack in EarthBound. Luckily for us, CoilSnake allows us to change sprites. (Before we begin, there is no way to add new sprites. So don't be surprised when CoilSnake gives you an error.) Let's go over on how it's done. 
+What would a game do without sprites? It wouldn't be a good game. Editing sprites are one of the simplest things to hack in EarthBound. Luckily for us, CoilSnake allows us to change sprites. (Before we begin, there is no way to add new sprites. So don't be surprised when CoilSnake gives you an error.) Let's go over on how it's done. 
 
 _List of files and folders used:_
 - `SpriteGroups`
@@ -23,7 +23,7 @@ There is a variety of images you can change in EarthBound, but to keep it simple
 
 So, how _do_ you edit sprites? Well, you should know by now that CoilSnake doesn't have the option to edit sprites. You're going to have to use a completely separate program. It is strongly recommended to use GraphicsGale. You can also use Gimp, but it can wonk up sprites.
 
-Once you have GraphicsGale open, you can now choose what you want edit, just to show an example, we'll edit Ness's sprite. (Make sure the name of the folder for your project doesn't have any special characters, otherwise GraphicsGale will give you an error.)
+Once you have GraphicsGale open, you can now choose what you want to edit, just to show an example, we'll edit Ness's sprite. (Make sure the name of the folder for your project doesn't have any special characters, otherwise GraphicsGale will give you an error.) One other thing to keep in mind is the palettes. Don't try to add a new color in the sprite, this will give an error.
 
 This is what your screen should look like:
 
