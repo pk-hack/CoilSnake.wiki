@@ -63,7 +63,7 @@ After saving and compiling, this is what it should look like in-game:
 Annnnnd... Presto! You now know the basics of sprite editing!
 
 Wait! What about Battle sprites?
-TODO
+Battle sprites are a lot less limited with palettes and size. So, go crazy, just not _too_ crazy.
 
 ## Conclusion
 
