@@ -8,7 +8,6 @@
     1. [[The Project Directory | Tutorial: The Project Directory]]
 1. [[Your First Hack | Tutorial: Your First Hack]]
 1. [[Sprites]]
-    1. [[Battle Sprites]]
     1. [[Compressed Graphics]]
 1. [[NPCs | Tutorial: NPCs]]
 1. [[Playable Characters | Tutorial: Playable Characters]]
