@@ -23,7 +23,7 @@ There is a variety of images you can change in EarthBound, but to keep it simple
 
 So, how _do_ you edit sprites? Well, you should know by now that CoilSnake doesn't have the option to edit sprites. You're going to have to use a completely separate program. It is strongly recommended to use GraphicsGale. You can also use Gimp, but it can wonk up sprites.
 
-Once you have GraphicsGale open, you can now choose what you want to edit, just to show an example, we'll edit Ness's sprite. (Make sure the name of the folder for your project doesn't have any special characters, otherwise GraphicsGale will give you an error.) One other thing to keep in mind is the palettes. Don't try to add a new color in the sprite, this will give an error.
+Once you have GraphicsGale open, you can now choose what you want to edit, just to show an example, we'll edit Ness's sprite. (Make sure the name of the folder for your project doesn't have any special characters, otherwise GraphicsGale will give you an error.) One other thing to keep in mind is the palettes. Don't try to add a new color in the sprite, this will give you an error.
 
 This is what your screen should look like:
 
