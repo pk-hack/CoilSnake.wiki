@@ -66,7 +66,7 @@ Battle sprites are a lot less limited with palettes and size. So, go crazy, just
 ## Palettes
 So, what do we need to know what we can and can't do with palettes? And how do we check to see if our custom sprite is valid? Let's check the `sprite_group_palettes.yml` file. 
 
-There are 8 different palettes in EarthBound. (Starting with 0) Each palette contains 3 sets of numbers in a row. 16 rows to be exact. -TODO 
+TODO  
 
 ## Conclusion
 
