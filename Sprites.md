@@ -61,7 +61,7 @@ After saving and compiling, this is what it should look like in-game:
 ![](https://pbs.twimg.com/media/DzeBpvCWkAEzEyb.png:small) 
 
 Wait! What about Battle sprites?
-Battle sprites are a lot less limited with palettes and size. So, go crazy, just not _too_ crazy.
+Battle sprites are a lot less limited with palettes and size. So, go crazy, just not _too_ crazy. Make sure to _NEVER_ use colors from battle sprites to overworld sprites. Trust me, I've tried.
 
 ## Palettes
 So, what do we need to know what we can and can't do with palettes? And how do we check to see if our custom sprite is valid? Let's check the `sprite_group_palettes.yml` file. 
@@ -73,6 +73,3 @@ TODO
 You got to edit sprites and change how they behave in-game. It's your next giant step in becoming a hacker! 
 
 Is your heart beating incredibly fast?
-
-
-
