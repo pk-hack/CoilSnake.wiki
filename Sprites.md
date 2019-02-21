@@ -60,10 +60,13 @@ After saving and compiling, this is what it should look like in-game:
 
 ![](https://pbs.twimg.com/media/DzeBpvCWkAEzEyb.png:small) 
 
-Annnnnd... Presto! You now know the basics of sprite editing!
-
 Wait! What about Battle sprites?
 Battle sprites are a lot less limited with palettes and size. So, go crazy, just not _too_ crazy.
+
+## Palettes
+So, what do we need to know what we can and can't do with palettes? And how do we check to see if our custom sprite is valid? Let's check the `sprite_group_palettes.yml` file. 
+
+There are 8 different palettes in EarthBound. (Starting with 0) Each palette contains 3 sets of numbers in a row. 16 rows to be exact. These sets of numbers are the colors themselves. -TODO 
 
 ## Conclusion
 
