@@ -37,7 +37,7 @@ This is what your screen should look like:
 
 ![](https://pbs.twimg.com/media/Dzd9NL5X4AM_hN5.png:small)
 
-Now, notice that the palette is a little different, this is okay since the colors have updated to the current palette.
+Now, notice that the palette is a little different, this is okay since the colors have updated to the current palette. (The reason why this is okay is that the different palette contains colors that are in the `sprite_group_palettes.yml` file. As previously mentioned, changing colors to a completely new one is a lot of work, only recommended if you _really_ know what you're doing. Changing palettes would also mean that the replaced colors will be replaced for all sprites that use them.)
 
 Once you have the base for your new character; now you can add diagonal sprites! (Only for party members) So, now that you've finished, and you're satisfied with what you have; it's time to open the `sprite_groups.yml` file. We will scroll through it and find the new sprite's (`266.png`) data, and paste some of its properties in `001.png`'s data.
 
