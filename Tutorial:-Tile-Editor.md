@@ -23,6 +23,3 @@ In order from left to right, there are three dropdowns for selecting which tiles
 Click a minitile, then click on the editor to add it. Right-click to apply horizontal flip, vertical flip, or both to minitiles in the editor. 
 
 You can go about this by either assembling the existing tiles in the tileset to make new chunks or by creating a mockup in a program like GraphicsGale and re-creating the palette and all of the tiles in the map editor. Drawing on graph paper to get ideas helps a lot too!
-
-## Conclusion 
-So, you managed to get your hands on the fancy tile editor? Changing tiles just like _that_? That's one small step for you! Only one step closer to learning how to hack EarthBound.
