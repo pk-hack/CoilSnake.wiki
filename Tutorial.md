@@ -18,7 +18,7 @@ game's programming and art is located. The ROM can then be passed through someth
 emulator, which attempts to recreate an SNES environment so that you can play EarthBound on a
 personal computer.
 
-Once you have your ROM, you'll need to get an emulator. [SNES9x](http://www.snes9x.com/) is highly recommended, as it works on Windows and Linux, possesses a plethora of features, and is easy to use. For Mac OS X, get [BSNES](http://www.bannister.org/software/bsnes.htm). Just open your ROM with Snes9x or BSNES and voilà – you can now play EarthBound on your computer.
+Once you have your ROM, you'll need to get an emulator. [SNES9x](http://www.snes9x.com/) is highly recommended, as it works on Windows and Linux, possesses a plethora of features, and is easy to use. For Mac OS X, get [BSNES](https://www.bannister.org/software/bsnes.htm). Just open your ROM with Snes9x or BSNES and voilà – you can now play EarthBound on your computer.
 
 Now that you have the game data on your computer, you can
 start modifying the game. To do so, you can either manually
@@ -41,20 +41,20 @@ There are a few tools, however; check them out at [STARMEN.NET's PK Hack forum H
 
 ## What do I need to start hacking?
 
-**Operating system**: CoilSnake, CCScript, EarthBound Patcher and EBMusEd are cross-platform programs, and will work on Windows,
-Mac and Linux. EbProjEdit will run on any system with Java installed. PSI Animation Editor and EarthBound Save State Editor are Windows-only programs, but
-using the Mono library on Wine, they could potentially be made to run on Linux and Mac.
+**Operating system**: CoilSnake, CCScript, and EarthBound Patcher are cross-platform programs, and will work on Windows,
+Mac and Linux. EbProjEdit will run on any system with Java installed. EBMusEd, PSI Animation Editor, and EarthBound Save State Editor are Windows-only programs, but
+using the Mono library or Wine, they could potentially be made to run on Linux and Mac.
 
 _Note: If you have problems with CoilSnake in Mac, take a look at this [tutorial](https://forum.starmen.net/forum/Community/PKHack/EarthBound-hacking-for-Mac-OS-X/2174023/)._
 
 **Text editor**: Apart from an appropriate operating system, you'll need various standard utilities to edit
-game files: a text editor to edit .yml files, such as NotePad++ (Windows), TextMate (Mac), or Gedit
+game files: a text editor to edit .yml files, such as Notepad++ (Windows), TextMate (Mac), or Gedit
 (Linux). A word processor (such as Microsoft Word) is unlikely to work.
 
 **Image editor**: Photoshop is the industry standard for image editing, and with good reason, but
 remains an extremely expensive program. If you can't afford it, there are many other programs available,
 such as GraphicsGale (free). Warning: while GIMP is an extremely popular open-source alternative to
-Photoshop, there is currently a bug in recent versions when saving indexed PNGs; it is therefore not
+Photoshop, it saves the transparent background color of sprites in a different way than CoilSnake can read; it is therefore not
 recommended to use GIMP.
 
 **Dependencies**: Individual programs might have third-party dependencies, or might even depend upon
@@ -64,7 +64,7 @@ each other to work. Each tool's documentation will outline what is needed.
 
 ## Acknowledgements
 
-Much of the content of this tutorial was sourced (with permission) from [Lyrositor](https://github.com/lyrositor)'s [EB Hacking 101](http://www.lyros.net/files/EBHack101Latest.pdf) tutorial. However, that tutorial is out of date (since it was written when CoilSnake 1.2 was the latest version) and is no longer being updated, so this tutorial should be consulted instead when working with the newest versions of CoilSnake.
+Much of the content of this tutorial was sourced (with permission) from [Lyrositor](https://github.com/lyrositor)'s [EB Hacking 101](https://www.lyros.net/files/EBHack101Latest.pdf) tutorial. However, that tutorial is out of date (since it was written when CoilSnake 1.2 was the latest version) and is no longer being updated, so this tutorial should be consulted instead when working with the newest versions of CoilSnake.
 
 ## Other Resources
 
@@ -72,4 +72,4 @@ For information of what actions, arguments, and other things to know about, plea
 
 - EarthBound ROM Explorer: https://earthbound-rom-explorerr.herokuapp.com
 - Data Crystal, EarthBound: https://datacrystal.romhacking.net/wiki/EarthBound
-- CCScript Reference: http://starmen.net/pkhack/ccscript/Reference.html
+- CCScript Reference: https://starmen.net/pkhack/ccscript/Reference.html
