@@ -10,7 +10,7 @@ So let's do a twist on that that's a bit more involved, but is hopefully a lot m
 
 A hack without a plan is like a train without a steering wheel: it works just fine. However, you might want some levers and other controls on that train, because unless derailing trains is your weekend hobby, you're not likely to enjoy the trip in the long-run, once you realize you don't know where you're going. So let's think a bit before making this hack.
 
-_Note: There a few good tips here on [an old tutorial for JHack](http://starmen.net/pkhack/tutorials/prototype/section1.php) which, while outdated, still have a few general words of advice like this._
+_Note: There a few good words of advice like this on [this old JHack tutorial](http://starmen.net/pkhack/tutorials/prototype/section1.php). Though JHack is outdated, many of them (especially Rule 3) still ring true._
 
 EarthBound is an RPG, so it would make sense if you made an NPC say "Hello World" instead of just printing it onscreen. So we'll need to make a character say this at some point in the game. That's actually pretty easy, though...you just need to substitute some dialog at one point. And it's boring besides. Maybe the character could be in a place where he's not supposed to be? Say (spoiler alert!) Robot Ness in Ness' house at the beginning of the game? Let's work with that.
 
