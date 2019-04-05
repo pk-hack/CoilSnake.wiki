@@ -114,7 +114,7 @@ This will make our NPC say "Hello World!" to Ness, then stop the conversation. N
 
 Looks like we are good to go. Go into CoilSnake once more. Before getting started, you'll need to copy your EarthBound ROM:
 
-1. Copy your Base ROM and rename it to something like EarthBoundExpanded.smc or EarthBoundExpanded.sfc
+1. Make a copy of your Base ROM (so you don't lose the original!) and rename it
 1. Click on the Compile tab in CoilSnake
 1. Choose your Base ROM
 1. Choose the project folder
