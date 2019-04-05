@@ -88,9 +88,9 @@ You can open up the EB Project Editor through CoilSnake's Tools menu.
 
 When you first open it, you should see a tiny, unassuming initial screen, something like the one pictured to the right. You can't really do anything with it yet, so click on the folder icon to open your project's `Project.snake` file. It might take a while to load everything, but you'll know when it's ready when all three buttons light up. We won't need to modify tilesets or door mechanisms, so open up the Map Editor.
 
-![](tutorial_images/map_editor.png)
-
 Since we want to edit Ness' bedroom, scroll over the map until you find it – it's somewhere around the top-right corner.
+
+![](tutorial_images/map_editor.png)
 
 Once you find it, bring up the Sprite Edit mode – do so by choosing it from the Mode menu at the top, or by hitting F2 if you're fond of keyboard shortcuts.
 
