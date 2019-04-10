@@ -47,7 +47,7 @@ In case the item can be equipped to all members, if the item is equipped to Poo,
     - `Arms & Others:` Defense increase/decrease
   - `3rd entry:` Secondary Stat.
     - `Weapons:` Guts increase
-    - `Body:` Speed increase luck for arms and other armor
+    - `Body:` Speed increase
     - `Arms & Other:` Luck increase
   - `4th entry:` Special argument
     - `Weapons:` Miss Rate. e.g. Having "-3" means the item can miss 3/16 of times (~18% chance of missing the attack).
