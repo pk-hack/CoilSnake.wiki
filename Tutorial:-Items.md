@@ -37,9 +37,9 @@ Again, a great deal of this should seem familiar.
 - `Action` - The ID of the action (from `battle_action_table.yml`) that this item should take.
 - `Argument` - A list of options, the meaning of which varies depending on the effect of the item:
   - `1st entry:` Stat increase. **NOTE:** Offense/Defense can also be decreased with this argument, it's just that the vanilla game doesn't do that
-    - `Weapons:` Offense increase
-    - `Body:` Defense increase
-    - `Arms:` Defense increase
+    - `Weapons:` Offense increase. Values between 1-127 is an increase, 128-255 is a decrease
+    - `Body:` Defense increase. Values between 1-127 is an increase, 128-255 is a decrease
+    - `Arms:` Defense increase. Values between 1-127 is an increase, 128-255 is a decrease
     - `All food and condiments (Type 32, 36, 40, 44):` Subtype that determines what the other three arguments do
       - `0` - Restore HP
       - `1` - Restore PP
@@ -55,17 +55,17 @@ Again, a great deal of this should seem familiar.
     - `Teddy bears:` Entry number on the playable_char_grx_table + 1. They're normally entries 15 and 16 on that table, so they have 16 and 17 for this argument.
   - `2nd entry:` 4th Character Stat increase/decrease. 
 In case the item can be equipped to all members, if the item is equipped to Poo, he gets different stats for said item. This is what "4th Character" means.
-    - `Weapons:` Offense increase/decrease
-    - `Body:` Defense increase/decrease
-    - `Arms & Others:` Defense increase/decrease
+    - `Weapons:` Offense increase/decrease. Values between 1-127 is an increase, 128-255 is a decrease
+    - `Body:` Defense increase/decrease . Values between 1-127 is an increase, 128-255 is a decrease
+    - `Arms & Others:` Defense increase/decrease. Values between 1-127 is an increase, 128-255 is a decrease
     - `Broken items:` IQ value needed to fix the item
-    - `All food and condiments (Type 32, 36, 40, 44):` Amount to increase from previous argument in multiples of 6 (HP, PP, IQ, Guts, etc). Having an argument value of 0 gives full recovery in the case of HP and PP.
+    - `All food and condiments (Type 32, 36, 40, 44):` Amount to increase from previous argument. HP uses multiples of 6 only, while PP and all stats use the listed number. Having an argument value of 0 gives full recovery in the case of HP and PP, however, setting this value to 0 makes the item non-sellable.
   - `3rd entry:` Secondary Stat.
     - `Weapons:` Guts increase
     - `Body:` Speed increase
     - `Arms & Other:` Luck increase
     - `Broken items:` Item number it turns into after the item has been fixed
-    - `All food and condiments (Type 32, 36, 40, 44):` Amount to increase/decrease from argument 1 in multiples of 6 for the 4th party member (HP, PP, IQ, Guts, etc).
+    - `All food and condiments (Type 32, 36, 40, 44):` Amount to increase/decrease from argument 1. HP uses multiples of 6 only, while PP and all stats use the listed number. Having an argument value of 0 gives full recovery in the case of HP and PP, however, setting this value to 0 makes the item non-sellable.
   - `4th entry:` Special argument
     - `Weapons:` Miss Rate. e.g. Having "-3" means the item can miss 3/16 of times (~18% chance of missing the attack).
     - `Body & Others:` Resistance to Paralysis, Flash, Freeze, Fire, etc. Each level of resistance has a separate number, and it adds those together. Fire resistance uses 1, 2 or 3 for level 1-3 of protection, Freeze resistance uses 4, 8, or 12, Flash uses 16, 32, 48, and Paralysis uses 64, 128, 192. e.g. If you want a level 3 protection item for fire and freeze, the value should be 15 (Fire 3 + Freeze 12).
@@ -80,7 +80,7 @@ In bit/byte terms, the resistance is represented by a byte long bitfield. Bits 0
   - `jeff can use`
   - `poo can use`
   - `item can change`
-  - `cannot be given away`
+  - `cannot be given away` - Used when moving an item from one character's inventory to another.
   - `cannot be stored with Escargo Express`
   - `item disappears when used`
 - `Name` - The display name of this item.
