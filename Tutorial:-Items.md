@@ -66,7 +66,7 @@ In bit/byte terms, the resistance is represented by a byte long bitfield. Bits 0
   - `cannot be stored with Escargo Express`
   - `item disappears when used`
 - `Name` - The display name of this item.
-- `Type` - Indicates what kind of item it is. Some possible values are:
+- `Type` - Indicates what kind of item it is. This option also dictates what the "Argument" option does. Some possible values are:
   - `0` - A special type used for the Franklin badge
   - `4` - Teddy bears
   - `8` - Broken objects which Jeff can fix
