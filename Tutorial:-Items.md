@@ -67,24 +67,24 @@ In bit/byte terms, the resistance is represented by a byte long bitfield. Bits 0
   - `item disappears when used`
 - `Name` - The display name of this item.
 - `Type` - Indicates what kind of item it is. Some possible values are:
-  - `0` - a special type used for the Franklin badge
-  - `4` - teddy bears
-  - `8` - broken objects which Jeff can fix
-  - `16` - melee weapons
-  - `17` - ranged weapons (guns, yo-yos, beams...)
-  - `20` - items that can be equipped on the body
-  - `24` - items that can be equipped on the arms
-  - `28` - items that can be equipped in the "Other" section
-  - `32` - food items
-  - `36` - beverages and capsules
-  - `40` - condiments
-  - `44` - the Large pizza
-  - `48` - items with special properties
-  - `52` - one-use items
-  - `53` - items which boost/lower stats in battle
-  - `56` - miscellaneous items which don't fit elsewhere,
-  - `58` - are for items which will only work if a sector property is set,
-  - `59` - game items that aren't directly used.
+  - `0` - A special type used for the Franklin badge
+  - `4` - Teddy bears
+  - `8` - Broken objects which Jeff can fix
+  - `16` - Weapon with "Bash" command (Melee weapon)
+  - `17` - Weapons with "Shoot" command (Ranged weapons like guns, yo-yos, beams...)
+  - `20` - Items that can be equipped in "Body" section
+  - `24` - Items that can be equipped in "Arms" section
+  - `28` - Items that can be equipped in "Other" section
+  - `32` - Food items
+  - `36` - Beverages and capsules
+  - `40` - Condiments
+  - `44` - The Large pizza
+  - `48` - Items with special properties
+  - `52` - One-use items
+  - `53` - Items which boost/lower stats in battle
+  - `56` - Miscellaneous items which don't fit elsewhere,
+  - `58` - Items which will only work if a sector property is set
+  - `59` - Game items that aren't directly used
 
 ## Condiments
 
