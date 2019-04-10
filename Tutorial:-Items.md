@@ -40,7 +40,7 @@ Again, a great deal of this should seem familiar.
     - `Weapons:` Offense increase
     - `Body:` Defense increase
     - `Arms:` Defense increase
-    - `Food:` Subtype that determines what the other three arguments do
+    - `All food and condiments (Type 32, 36, 40, 44):` Subtype that determines what the other three arguments do
       - `0` - Restore HP
       - `1` - Restore PP
       - `2` - Restore HP+PP
@@ -59,19 +59,19 @@ In case the item can be equipped to all members, if the item is equipped to Poo,
     - `Body:` Defense increase/decrease
     - `Arms & Others:` Defense increase/decrease
     - `Broken items:` IQ value needed to fix the item
-    - `Food:` Amount to increase from previous argument in multiples of 6 (HP, PP, IQ, Guts, etc). Having an argument value of 0 gives full recovery in the case of HP and PP.
+    - `All food and condiments (Type 32, 36, 40, 44):` Amount to increase from previous argument in multiples of 6 (HP, PP, IQ, Guts, etc). Having an argument value of 0 gives full recovery in the case of HP and PP.
   - `3rd entry:` Secondary Stat.
     - `Weapons:` Guts increase
     - `Body:` Speed increase
     - `Arms & Other:` Luck increase
     - `Broken items:` Item number it turns into after the item has been fixed
-    - `Food:` Amount to increase/decrease from argument 1 in multiples of 6 for the 4th party member (HP, PP, IQ, Guts, etc).
+    - `All food and condiments (Type 32, 36, 40, 44):` Amount to increase/decrease from argument 1 in multiples of 6 for the 4th party member (HP, PP, IQ, Guts, etc).
   - `4th entry:` Special argument
     - `Weapons:` Miss Rate. e.g. Having "-3" means the item can miss 3/16 of times (~18% chance of missing the attack).
     - `Body & Others:` Resistance to Paralysis, Flash, Freeze, Fire, etc. Each level of resistance has a separate number, and it adds those together. Fire resistance uses 1, 2 or 3 for level 1-3 of protection, Freeze resistance uses 4, 8, or 12, Flash uses 16, 32, 48, and Paralysis uses 64, 128, 192. e.g. If you want a level 3 protection item for fire and freeze, the value should be 15 (Fire 3 + Freeze 12).
 In bit/byte terms, the resistance is represented by a byte long bitfield. Bits 0-1 are fire resistance, 2-3 are freeze resistance, 4-5 are flash resistance and 6-7 are paralysis resistance. These can be combined together.
     - `Arms:` Resistance to Hypnosis. Resistance for Hypnosis uses 0, 1 or 2 for level 1-3 of protection.
-    - `Food:` Skip Sandwich timing
+    - `All food and condiments (Type 32, 36, 40, 44):` Skip Sandwich timing
 - `Cost` - The monetary cost of this item in shops. If you are able to sell the item in a shop, it will sell for half of this amount.
 - `Help Text Pointer` - Accepts either a pointer or a CCScript label for the text to be displayed as an in-game description for the item.
 - `Misc Flags` - Accepts zero, one, or more flags which have self-explanatory properties. The possible options are:
