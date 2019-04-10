@@ -35,7 +35,25 @@ The standard properties for items are all set in `item_configuration_table.yml`.
 Again, a great deal of this should seem familiar.
 
 - `Action` - The ID of the action (from `battle_action_table.yml`) that this item should take.
-- `Argument` - A list of options, the meaning of which varies depending on the effect of the item.
+- `Argument` - A list of options, the meaning of which varies depending on the effect of the item:
+  - `1st entry:` Stat increase. **NOTE:** Offense/Defense can also be decreased with this argument, it's just that the vanilla game doesn't do that
+    - `Weapons:` Offense increase
+    - `Body:` Defense increase
+    - `Arms:` Defense increase
+  - `2nd entry:` 4th Character Stat increase/decrease. 
+In case the item can be equipped to all members, if the item is equipped to Poo, he gets different stats for said item. This is what "4th Character" means.
+    - `Weapons:` Offense increase/decrease
+    - `Body:` Defense increase/decrease
+    - `Arms & Others:` Defense increase/decrease
+  - `3rd entry:` Secondary Stat.
+    - `Weapons:` Guts increase
+    - `Body:` Speed increase luck for arms and other armor
+    - `Arms & Other:` Luck increase
+  - `4th entry:` Special argument
+    - `Weapons:` Miss Rate. e.g. Having "-3" means the item can miss 3/16 of times (~18% chance of missing the attack).
+    - `Body & Others:` Resistance to Paralysis, Flash, Freeze, Fire, etc. Each level of resistance has a separate number, and it adds those together. Fire resistance uses 1, 2 or 3 for level 1-3 of protection, Freeze resistance uses 4, 8, or 12, Flash uses 16, 32, 48, and Paralysis uses 64, 128, 192. e.g. If you want a level 3 protection item for fire and freeze, the value should be 15 (Fire 3 + Freeze 12).
+In bit/byte terms, the resistance is represented by a byte long bitfield. Bits 0-1 are fire resistance, 2-3 are freeze resistance, 4-5 are flash resistance and 6-7 are paralysis resistance. These can be combined together.
+    - `Arms:` Resistance to Hypnosis. Resistance for Hypnosis uses 0, 1 or 2 for level 1-3 of protection.
 - `Cost` - The monetary cost of this item in shops. If you are able to sell the item in a shop, it will sell for half of this amount.
 - `Help Text Pointer` - Accepts either a pointer or a CCScript label for the text to be displayed as an in-game description for the item.
 - `Misc Flags` - Accepts zero, one, or more flags which have self-explanatory properties. The possible options are:
