@@ -40,6 +40,18 @@ Again, a great deal of this should seem familiar.
     - `Weapons:` Offense increase
     - `Body:` Defense increase
     - `Arms:` Defense increase
+    - `Edible food:` Subtype that determines what the other three arguments do
+      - `0` - Restore HP
+      - `1` - Restore PP
+      - `2` - Restore HP+PP
+      - `3` - Increase random stat (rock candy)
+      - `4` - Increase IQ
+      - `5` - Increase guts
+      - `6` - Increase speed
+      - `7` - Increase vitality
+      - `8` - Increase luck
+      - `9` - Healing alpha
+      - `10` - Cure poison
     - `Teddy bears:` Entry number on the playable_char_grx_table + 1. They're normally entries 15 and 16 on that table, so they have 16 and 17 for this argument.
   - `2nd entry:` 4th Character Stat increase/decrease. 
 In case the item can be equipped to all members, if the item is equipped to Poo, he gets different stats for said item. This is what "4th Character" means.
