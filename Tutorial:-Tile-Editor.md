@@ -9,8 +9,6 @@ Here's what it looks like when you look at the Onett tileset:
 
 ![let's go to one-ette](https://i.imgur.com/1imsK7x.png)
 
-Now there's not a lot about this screen I know, and I'm relying on more knowledgeable people to edit this document in the future. But here's everything I've gathered/learned.
-
 The top left part of the window is a collection of every single tile in the tileset. The bottom left is all of the map chunks. Let's make a new chunk (or modify an old chunk).
 
 Select the chunk you want to modify. I'll select a blank one, scrolling to the very end. 
