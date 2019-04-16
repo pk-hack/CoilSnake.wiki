@@ -15,7 +15,9 @@ Select the chunk you want to modify. I'll select a blank one, scrolling to the v
 
 Now, look at the right-hand side of the window. That's a lot to take in, but here's what everything is.
 
-In order from left to right, there are three dropdowns for selecting which tileset you want to edit and palette attributes for it, some simple paint tools, two pixel editors (one for "foreground" and one for "background"...though I've never been able to figure out what the difference is. TODO: Someone clarify. also what are those copy buttons), a palette editor (right click to change colors!), a place to input collision data (TODO: add a whole new page for all the collision values), and the place to edit the chunks themselves.
+In order from left to right, there are three dropdowns for selecting which tileset you want to edit and palette attributes for it, some simple paint tools, two pixel editors (one for "foreground" and one for "background"...though I've never been able to figure out what the difference is. 
+
+**TODO**: Someone clarify. also what are those copy buttons), a palette editor (right click to change colors!), a place to input collision data (**TODO**: add a whole new page for all the collision values), and the place to edit the chunks themselves.
 
 Click a minitile, then click on the editor to add it. Right-click to apply horizontal flip, vertical flip, or both to minitiles in the editor. 
 
