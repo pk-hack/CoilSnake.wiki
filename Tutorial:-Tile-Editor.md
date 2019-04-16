@@ -1,4 +1,3 @@
-## Tile Editing
 EarthBound's maps are arranged in 32x32 chunks, which are in turn made up of four rows of 8x8 mini-tiles.
 
 The Tile Editor lets you arrange those mini-tiles into those chunks, which you then have to piece together like a puzzle in the Map Editor. 
