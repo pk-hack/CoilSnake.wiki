@@ -7,6 +7,8 @@ The map palette information is stored in .fts files, located in `\Tilesets`. For
 1. **Add a reference** to this new palette in `map_palette_settings.yml`. This file also lets you set which event flag you can use to toggle palette changes, like Magicant!
 1. Go into the project editor and **edit the colors** to your heart's content!
 
-TODO: Actually try it out and rephrase the explanation if necessary
-
 You don't need to remove any palettes from other tilesets to make room, either! So, for example, you can have two palettes in Summers and Scaraba and leave eight in the Lost Underworld. In fact, you could have eight palettes for every tileset if you wanted!
+
+One last thing: h.s says "I think the tileset palettes also use a hierarchy system like map music-related event flags, in that a higher-tier palette with its flag set would take precedence. I'm not sure, though, since I haven't used more than one palette change in a single tileset yet."
+
+TODO: Actually try all of this out and rephrase the explanation if necessary
