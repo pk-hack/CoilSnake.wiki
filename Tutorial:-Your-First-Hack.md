@@ -62,7 +62,7 @@ Change these attributes like so:
   Event Flag: 0x0
   Movement: 605
   Show Sprite: always
-  Sprite: 5
+  Sprite: 195
   Text Pointer 1: robot.hello_world
   Text Pointer 2: $0
   Type: person
