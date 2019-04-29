@@ -8,7 +8,7 @@ When you first open up the map, you'll always be greeted at the very top left of
 
 ## Editing the Map
 
-Now that we have the correct tileset for Onett, we will edit this part of Onett to have a pathway:
+Now that we have the correct tileset for Onett, we will edit this part of Onett to have a pathway: (Don't worry, screenshots will be up shortly.)
 
 All we have to do is scroll through the tilesets and find the correct tile we need to use. Once we find it, you can click the tile and then click on the map of where to place the tile. Now we have a new pathway.
 
