@@ -12,6 +12,8 @@ Now that we have the correct tileset for Onett, we will edit this part of Onett 
 
 All we have to do is scroll through the tilesets and find the correct tile we need to use. Once we find it, you can click the tile and then click on the map of where to place the tile. Now we have a new pathway.
 
+You can also hold down the ctrl key and hold left-click to have a preview of your progress. You'll know what I mean when you try it yourself.
+
 ## Conclusion
 
 Now that we know how to edit the map, what will you make with it? Your neighborhood?       
