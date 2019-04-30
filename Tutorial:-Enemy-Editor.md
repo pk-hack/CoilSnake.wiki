@@ -4,7 +4,7 @@ An RPG would not be an RPG without enemies. The game would go by too fast and wo
 
 ## At a Glance
 
-If you've switched to Enemy Mode, you'll notice a whole bunch of big squares on the map's grid with numbers on them, scattered all over the place. These are Map Enemy Groups. They contain groups of enemies and where they spawn on the map. Now here's something to keep in mind, Enemy Groups and Map Enemy Groups are completely different from each other, so don't get them mixed up. Map Enemy Groups contain Enemy groups and tells the game where they spawn on the map. Enemy groups are what actually contain enemies. Let's take a deeper look   
+If you've switched to Enemy Mode, you'll notice a whole bunch of big squares on the map's grid with numbers on them, scattered all over the place. These are Map Enemy Groups. They contain groups of enemies and where they spawn on the map. Now here's something to keep in mind, Enemy Groups and Map Enemy Groups are completely different from each other, so don't get them mixed up. Map Enemy Groups contain Enemy groups and tells the game where they spawn on the map. Enemy groups are what actually contain enemies. Let's take a deeper look:   
 
 ## Map Enemy Groups
 
