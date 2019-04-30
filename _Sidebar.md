@@ -28,6 +28,7 @@
     1. [[Tile Editor | Tutorial: Tile Editor]]
     1. [[Map Editor | Tutorial: Map Editor]]
     1. [[Door Editor | Tutorial: Door Editor]]
+    1. [[Enemy Editor | Tutorial: Enemy Editor]]
     1. [[Adding Palettes | Tutorial: How to Add Palettes]]
 
 **Fan Translation Tutorial**
