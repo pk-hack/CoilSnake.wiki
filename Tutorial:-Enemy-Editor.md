@@ -27,7 +27,7 @@ As mentioned before, Map Enemy Groups contain enemy groups and spawn them in the
 
 ## Enemy Groups
 
-Enemy groups (as I mentioned previously) are what actually contain set enemies. 
+Enemy groups (as I mentioned previously) are what actually contain set enemies. They're located in the `enemy_groups.yml` file. 
 
 ```
 360:
