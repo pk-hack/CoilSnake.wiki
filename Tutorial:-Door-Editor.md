@@ -12,7 +12,7 @@ In most scenarios, you can't add anything in EarthBound without replacing someth
 
 Right-click on the newly placed door and edit it. You will then be greeted by a window.  
 [Image will go here]
-By default, the type of door will always be set to "door" which is what warps the player place to place. Doors are the only type to actually set coordinates to. Ladders and Ropes just let the game know whenever a party member goes over it to display climbing sprites. Signs just apply diologue for something. 
+By default, the type of door will always be set to "door" which is what warps the player place to place. Doors are the only type to actually set coordinates to. Ladders and Ropes just let the game know whenever a party member goes over it to display climbing sprites. Signs just apply dialogue for something. 
 
 Warp types tell the game on what animation and sound will play when the player goes through the door. [Temporary] I believe that the numbers go 1 - 7. The direction setting is what tells the game what direction the player will face when being warped to the new location.
 
