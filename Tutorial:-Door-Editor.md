@@ -6,7 +6,7 @@ Door editing is like connecting two wormholes to each other. You place a door, a
 
 The word "doors" in the door editor can actually be many things besides warping the player to places, it can also be something to hold dialogue, or be used for ladders and ropes. 
 
-In most scenarios, you can't add anything in EarthBound without replacing something, but fortunately or us, we CAN add as many doors as we like. In the map editor, go to "Modes" and select "Door Mode". You'll then see a whole bunch of tiny white boxes on all the doorways, signs, ladders, and ropes on the map. These white squares are the doors. In order to place a new door, right-click an area on the map and select "New door". We have now created a dummy-door. 
+In most scenarios, you can't add anything in EarthBound without replacing something, but fortunately for us, we CAN add as many doors as we like. In the map editor, go to "Modes" and select "Door Mode". You'll then see a whole bunch of tiny white boxes on all the doorways, signs, ladders, and ropes on the map. These white squares are the doors. In order to place a new door, right-click an area on the map and select "New door". We have now created a dummy-door. 
 
 ## Editing the Doors
 
