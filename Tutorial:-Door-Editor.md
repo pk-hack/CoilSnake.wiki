@@ -1,7 +1,11 @@
 Door editing is like connecting two wormholes to each other. You place a door, add coordinates, and BOOM! Ya' got a door! 
 
+![](https://i.imgur.com/qsF7Lly.png)
+
+_Hello, I Love You, Won't You Warp Me to 1012, 237_
+
 ## About Doors
-Doors can actually be used for many things besides warping the player to other bits of the map, they can also be something to hold dialogue, or be used for ladders and ropes. If you want to make a boss battle that the player will initiate by Checking something, it's a good idea to use a Door with a battle command in it instead of a hotspot - the door won't deactivate if the player dies and reloads their save, like a hotspot would.
+Doors can actually be used for many things besides warping the player to other bits of the map, they can also be something to hold dialogue, or be used for ladders and ropes. If you want to make a boss battle that the player will initiate by Checking something, it's a good idea to use a Door with a text string that contains a battle() command instead of a hotspot - the door won't deactivate if the player dies and reloads their save, like a hotspot would.
 
 Please note - **doors will not work properly unless the minitile underneath it is set to `90` in the collision data**. For more information, see the tutorial on the Tile Editor.
 
@@ -23,15 +27,13 @@ Right-click on the newly placed door and edit it. You will then be greeted by a 
 
 The Type dropdown contains all of the different kinds of unique forms this new Door can grow up to be. Let's select "**Door**."
 
-Warp types tell the game on what animation and sound will play when the player goes through the door. [Temporary] I believe that the numbers go 1 - 7. The direction setting is what tells the game what direction the player will face when being warped to the new location.
-
 TODO: Explain what Stair/escalator direction does
 
 TODO: Explain what Event Flag does
 
 Text Pointer contains which text label should run when you interact with the door. For a plain door that's just going to warp the player, you can just leave this at $0, but if you set the Type to object and put a normal ccscript label (think filename.labelname), you'll have a part of the map you can bump into and Check!
 
-TODO: Door Direction
+Door Direction is what tells the game which direction the player will face when being warped to the new location.
 
 Before continuing, go to the **Options** menu and select **Show Coordinates**. Now you'll be able to see the Warp Coordinates at the bottom, which you'll have to put in...
 
@@ -42,7 +44,3 @@ Keep in mind that doors don't link to each other, they just warp the player to a
 TODO: Warp Style
 
 - Someone document what all the valid warp styles are and put them here
-
-![](https://i.imgur.com/ioSCiNz.png)
-
-_Hello, I Love You, Won't You Warp Me to 1012, 237_
