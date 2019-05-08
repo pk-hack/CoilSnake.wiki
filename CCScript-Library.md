@@ -31,6 +31,8 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * The game normally has 52 PSI Abilities, but this script lets you add even more (in addition to editing the existing ones).
 * Please note: This script overwrites the psi_ability_table.yml file in your project folder.
 * Special thanks to **the_kirby** for finding all of this table's ASM addresses.
+### [Extended Naming screen character table](https://gist.github.com/ShadowOne333/6bc2e1c88697a4f3265cc8572ebafee7) by PhoenixBound & ShadowOne333
+* The game normally only uses 4 rows of characters in the Naming screens for both the beginning of the game and the Player's name, and the 5th one for switching between capital and small. With this script, you can now have an additional 5th row, and the CAPITAL/small row will be the 6th one, just above "Don't care".
 ### [Extended Playable Char GFX Table](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
 * The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
