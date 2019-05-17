@@ -46,4 +46,4 @@ In all the data files, you'll notice that it's not just plain text you're lookin
 * **@**: The @ character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound.
 
 > ### A Note on Editing Text
-> To edit text, you'll need a good text editor. In windows, I would recommend using Notepad++ instead of the default notepad program windows comes with. When using Linux, I personally prefer gedit, but any good text editor you prefer will do fine.
+> To edit text, a good text editor is needed. For Windows, Notepad++ is recommended instead of the default Notepad program. For Linux, gedit is recommended, but also any other good text editor can be used.
