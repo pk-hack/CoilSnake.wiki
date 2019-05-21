@@ -70,3 +70,5 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 * asm65816.ccs is needed for this script to work.
 ### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
 * Lets you Use equippable items in the Goods menu to equip them
+### [Reset Routine](https://gist.github.com/D-Programming-Man/d7b7e108000804bb701384afbbcd6d5d)
+* Resets the game by executing the ASM routine.
