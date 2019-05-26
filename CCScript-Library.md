@@ -72,3 +72,5 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 * Lets you Use equippable items in the Goods menu to equip them
 ### [Reset Routine](https://gist.github.com/D-Programming-Man/d7b7e108000804bb701384afbbcd6d5d) by D-Man
 * Resets the game by executing the ASM routine.
+### [Colored Text](https://gist.github.com/PhoenixBound/79acfd7fc77736c8e37cfa22514f0ecc) by PhoenixBound
+* Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
