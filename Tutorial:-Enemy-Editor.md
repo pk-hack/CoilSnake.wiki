@@ -1,10 +1,6 @@
-## Enemy Editor
+## Enemy Placement at a Glance
 
-An RPG would not be an RPG without enemies. The game would go by too fast and would be too easy, bad guys have to be in the story too you know!
-
-## At a Glance
-
-If you've switched to Enemy Mode, you'll notice a whole bunch of big squares on the map's grid with numbers on them, scattered all over the place. These are Map Enemy Groups. They contain groups of enemies and where they spawn on the map. Now here's something to keep in mind, Enemy Groups and Map Enemy Groups are completely different from each other, so don't get them mixed up. Map Enemy Groups contain Enemy groups and tells the game where they spawn on the map. Enemy groups are what actually contain enemies. Let's take a deeper look:   
+If you've switched to Enemy Mode in the map editor, you'll notice a whole bunch of big squares on the map's grid with numbers on them, scattered all over the place. These are _Map Enemy Groups_. They contain groups of enemies and where they spawn on the map. Now here's something to keep in mind, _Enemy Groups_ and _Map Enemy Groups_ are completely different from each other, so don't get them mixed up. _Map Enemy Groups_ contain Enemy groups and tells the game where they spawn on the map. _Enemy Groups_ are what actually contain info about enemy arrangement in battles. Let's take a deeper look:   
 
 ## Map Enemy Groups
 
@@ -47,8 +43,4 @@ Enemy groups (as I mentioned previously) are what actually contain set enemies. 
 - `Enemy:` is what the enemy will be in battle.
 - `Fear event flag:` sets what level the enemy will run away from the party. (Party's level - 0 turns the flag off completely.)
 - `Fear mode` is when the enemy will run away from the party whether the party is a high enough level or not.
-- `Letterbox Size:` (Not sure what this does yet.)
-
-## Conclusion
-
-Now that you have some knowledge of how enemies are spawned, will you show mercy on the player?
+- `Letterbox Size:` controls how big the letterbox is. A value of 3 makes the letterbox _just barely_ overlap with the top of the name cards. 0 disables it.
