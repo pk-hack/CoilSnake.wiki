@@ -76,5 +76,7 @@ _Note: Windows 7, 45 and 52 require the following changes inside window_configur
 * Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
 ### [Item Auto Revive Party](https://gist.github.com/IamRifki/58e112ba0ec7885b80a2e69d85d6a636) by D-Man
 * Makes an item revive one of your party members automatically.
-` ` `
+
+---
+
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
