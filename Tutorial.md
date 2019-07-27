@@ -41,6 +41,8 @@ Much of the content of this tutorial was sourced (with permission) from [Lyrosit
 
 ## Other Resources
 
+- [EarthBound Savestates for Testing](https://legendsoflocalization.com/research-mother2-earthbound/)
+  - Click the download link for "Full Data Set"
 - [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
 - [CCScript Language Reference](https://starmen.net/pkhack/ccscript/CCScript.html)
 - [EarthBound ROM Explorer](https://earthbound-rom-explorerr.herokuapp.com)
