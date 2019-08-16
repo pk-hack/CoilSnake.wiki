@@ -26,6 +26,7 @@
 1. [[CCScript (Text) | Tutorial: CCScript (Text)]]
 1. [[EB Project Editor | Tutorial: EB Project Editor]]
     1. [[Tile Editor | Tutorial: Tile Editor]]
+        1. [[Collision Data | Tutorial: Collision Data]]
     1. [[Map Editor | Tutorial: Map Editor]]
     1. [[Door Editor | Tutorial: Door Editor]]
     1. [[Enemy Editor | Tutorial: Enemy Editor]]
