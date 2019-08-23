@@ -50,4 +50,3 @@
 
 **Resources**
 * [[The CCScript Library | CCScript Library]]
-* [[Movement Codes | Movement Codes]]
