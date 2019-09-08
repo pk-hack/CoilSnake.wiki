@@ -10,7 +10,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * A version of EB++ that compliments the ebpp.ccs file. 
 * Adds more event flags to the game (up to 0x668)
 * Should work on actual Super NES hardware!
-### (TODO: Add ebpp.ccs here)
+### [ebpp.ccs](https://github.com/mrtenda/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem.ccs](https://github.com/mrtenda/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std.ccs](https://github.com/mrtenda/mobile-sprout/blob/master/lib/ebpp_std.ccs)
 * A group of useful commands, created with EB++
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
 * Reference this in your ccs files to do ASM magic
