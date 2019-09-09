@@ -22,7 +22,7 @@ However, the PK Hack board of the STARMEN.NET forums has a [full list of tools](
 
 **Operating system**: CoilSnake and the EarthBound Patcher tool are both cross-platform, and will work on Windows, Mac and Linux. EbProjEdit (the current map editor) will run on any system with Java installed. EBMusEd, PSI Animation Editor, and EarthBound Save State Editor are Windows-only programs, but using the Mono library or Wine, they could potentially be made to run on Linux and Mac.
 
-_Note: If you have problems with CoilSnake in Mac, take a look at this [tutorial](https://forum.starmen.net/forum/Community/PKHack/EarthBound-hacking-for-Mac-OS-X/2174023/)._
+_Note: For instructions on how to run CoilSnake on Mac/Linux, see [DEVELOPMENT.md](https://github.com/mrtenda/CoilSnake/blob/master/DEVELOPMENT.md)_
 
 **Text editor**: Apart from an appropriate operating system, you'll need various standard utilities to edit game files: a text editor to edit .yml files, such as [Notepad++](https://notepad-plus-plus.org/), [VS Code](https://code.visualstudio.com/), [Atom](https://atom.io/), or Gedit (Linux). A traditional word processor like Microsoft Word is unlikely to work.
 
