@@ -4,7 +4,7 @@ Not much will be covered on this page, but battle sprites are a little different
 ### Editing
 It's the same case with overwords sprites. Just open the images up in GraphicsGale and BOOM! You can edit battle sprites.
 
-Battle sprites' maximum size is `128 x 128`. Any bigger or unvalid size will give you a confusing error. 
+Battle sprites' maximum size is `128 x 128`. Any bigger or invalid size will give you a confusing error. 
 
 ### Sizes & Code
 TODO
