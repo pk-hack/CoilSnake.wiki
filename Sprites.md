@@ -65,7 +65,7 @@ Battle sprites are a lot less limited with palettes and size. So, go crazy, just
 
 ### Unused Sprites
 For your convenience, all the unused sprites in SpriteGroups are:
-`408`, `383`, `366`, `338` to `342`, `191`, `032`, `038`, and `445`.
+`408`, `383`, `366`, `338` to `342`, `191`, `032`, `038`, and `445`. There are also duplicate sprites of the teddy bear and demonized party member. (Will add sprite numbers soon.)
 
 ## Palettes
 So, what do we need to know what we can and can't do with palettes? And how do we check to see if our custom sprite is valid? Let's check the `sprite_group_palettes.yml` file. 
