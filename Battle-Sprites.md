@@ -1,5 +1,3 @@
-### Battle Sprites
-
 ### At a Glance
 Not much will be covered on this page, but battle sprites are a little different from regular overworld sprites. Specifically size and palliates. Thanks to CoilSnake, you can use ANY palliate you like. You could take a 1080p photograph, shrink it down to a valid size and turn it into a battle sprite. 
 
