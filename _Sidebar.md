@@ -32,7 +32,7 @@
     1. [[Door Editor | Tutorial: Door Editor]]
     1. [[Enemy Editor | Tutorial: Enemy Editor]]
     1. [[Hotspot Editor | Tutorial: Hotspot Editor]]
-    1. [[Adding Palettes | Tutorial: How to Add Palettes]]
+    1. [[Adding Map Palettes | Tutorial: How to Add Map Palettes]]
 
 **Fan Translation Tutorial**
 
