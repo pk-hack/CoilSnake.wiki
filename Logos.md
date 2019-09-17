@@ -1,0 +1,1 @@
+CoilSnake also allows you to edit various graphics displayed at the beginning of the game, including the Nintendo, HAL, and Ape logos, the text overlays from the Attract Mode, and new to CoilSnake 4, Ness and Jeff's death screens. They are all available in the `Logos` directory.
