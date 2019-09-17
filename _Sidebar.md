@@ -1,4 +1,4 @@
-**CoilSnake Tutorial**
+**Help Topics**
 
 1. [[Introduction | Tutorial]]
 1. [[What is CoilSnake? | Tutorial: What is CoilSnake?]]
