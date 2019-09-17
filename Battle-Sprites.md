@@ -1,10 +1,8 @@
-### At a Glance
-Not much will be covered on this page, but battle sprites are a little different from regular overworld sprites. Specifically size and palliates. Thanks to CoilSnake, you can use ANY palliate you like. You could take a 1080p photograph, shrink it down to a valid size and turn it into a battle sprite. 
+The pallette limitations on battle sprites are a lot less restrictive than overworld sprites - you can use ANY pallete as long as it's **15 colors + 1 transparent color**.
 
-### Editing
-It's the same case with overwords sprites. Just open the images up in GraphicsGale and BOOM! You can edit battle sprites.
+CoilSnake will use the the first color in the pallete as the transparent color, so make sure you don't use it for anything other than transparency! Note the distinctive bright green color in the below example. (TODO: verify that this is correct)
 
-Battle sprites' maximum size is `128 x 128`. Any bigger or invalid size will give you a confusing error. 
+Valid canvas sizes are `(0, 0)`, `(32, 32)`, `(64, 32)`, `(32, 64)`, `(64, 64)`, `(128, 64)`, and `(128, 128)`.
 
-### Sizes & Code
-TODO
+![My palette is blue, blue.](https://i.imgur.com/zgYkK0R.png)
+
