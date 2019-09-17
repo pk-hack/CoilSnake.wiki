@@ -7,7 +7,7 @@
     1. [[The Command Line Interface | Tutorial: The Command Line Interface]]
     1. [[The Project Directory | Tutorial: The Project Directory]]
 1. [[Your First Hack | Tutorial: Your First Hack]]
-1. Sprite Editing
+1. Sprites and Graphics
     1. [[Overworld Sprites]]
     1. [[Battle Sprites]]
     1. [[Title Screen]]
