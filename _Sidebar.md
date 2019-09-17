@@ -11,7 +11,8 @@
     1. [[Overworld Sprites]]
     1. [[Battle Sprites]]
     1. [[Title Screen]]
-    1. [[Window Graphics and Logos]]
+    1. [[Window Graphics]]
+    1. [[Logos]]
     1. [[Fonts]]
     1. [[Compressed Graphics]]
 1. Characters
