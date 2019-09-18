@@ -1,5 +1,3 @@
-# Shops
-
 There are 65 shops in EarthBound, all defined in one file listing the items available for purchase in it.
 
 _List of files used:_
@@ -19,7 +17,3 @@ The syntax for each block explains itself:
 ```
 
 You can provide a total of 7 items defined in `item_configuration_table.yml`. And that's all there is to it.
-
-## Conclusion
-
-That was easy. Let's move on to something a tad more involved now: the User Interface.
