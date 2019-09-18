@@ -2,11 +2,11 @@
 
 1. [[Introduction | Tutorial]]
 1. [[What is CoilSnake? | Tutorial: What is CoilSnake?]]
-1. [[Getting Started | Tutorial: Getting Started]]
+1. Getting Started
     1. [[The Graphical User Interface | Tutorial: The Graphical User Interface]]
     1. [[The Command Line Interface | Tutorial: The Command Line Interface]]
     1. [[The Project Directory | Tutorial: The Project Directory]]
-1. [[Your First Hack | Tutorial: Your First Hack]]
+    1. [[Your First Hack | Tutorial: Your First Hack]]
 1. Sprites and Graphics
     1. [[Overworld Sprites]]
     1. [[Battle Sprites]]
@@ -25,8 +25,9 @@
     1. [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
 1. [[Items | Tutorial: Items]]
     1. [[Shops | Tutorial: Shops]]
-1. [[Music | Tutorial: Music]]
+1. Music
     1. [[EBMusEd | Tutorial: EBMusEd]]
+    1. [[Map Music]]
 1. [[Patches | Tutorial: Patches]]
 1. [[CCScript (Text) | Tutorial: CCScript (Text)]]
 1. [[EB Project Editor | Tutorial: EB Project Editor]]
