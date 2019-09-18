@@ -28,7 +28,7 @@
 1. Music
     1. [[EBMusEd | Tutorial: EBMusEd]]
     1. [[Map Music]]
-1. [[Patches | Tutorial: Patches]]
+1. [[Patches]]
 1. [[CCScript (Text) | Tutorial: CCScript (Text)]]
 1. [[EB Project Editor | Tutorial: EB Project Editor]]
     1. [[Tile Editor | Tutorial: Tile Editor]]
