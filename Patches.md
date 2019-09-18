@@ -1,5 +1,3 @@
-# Patches
-
 The `patches.yml` file has various patches that you can enable.
 
 **TODO: Make sure this documentation is up-to-date with the new release of CoilSnake 4...**
