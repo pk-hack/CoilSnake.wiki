@@ -27,7 +27,3 @@ Music (as listed in the Music Editor); otherwise, go to the next one. The last o
 `Event Flag: 0x0`, so that it is always true if all others are false.
 
 _**Note:**_ 0x8___ flags are the reverse of 0x___ flags; if one is set, the other is unset.
-
-## Conclusion
-
-These musical blocks are useful for re-usability, since several areas might play the same set of songs depending on the current state of the game.
