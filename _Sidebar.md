@@ -1,7 +1,6 @@
 **Help Topics**
 
-1. [[Introduction | Tutorial]]
-1. [[What is CoilSnake? | Tutorial: What is CoilSnake?]]
+1. [[Introduction]]
 1. Getting Started
     1. [[The Graphical User Interface | Tutorial: The Graphical User Interface]]
     1. [[The Command Line Interface | Tutorial: The Command Line Interface]]
