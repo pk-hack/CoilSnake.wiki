@@ -12,7 +12,6 @@
     1. [[Window Graphics]]
     1. [[Logos]]
     1. [[Fonts]]
-    1. [[Compressed Graphics]]
 1. Characters and Dialogue
     1. [[NPCs]]
     1. [[CCScript]]
