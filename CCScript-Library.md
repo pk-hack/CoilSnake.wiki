@@ -1,10 +1,8 @@
-# Welcome to the CCScript Library
-
-Put links to the best CCScript creations here.
+Put links to the best CCScript creations here. 
 
 Please upload them to [Gist](https://gist.github.com) using your GitHub account, and then edit this page and add the link.
 
-# The Library
+# Welcome to the CCScript Library
 
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by various authors
 * A version of EB++ that compliments the ebpp.ccs file. 
