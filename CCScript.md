@@ -1,14 +1,14 @@
-CCScript is an amazing programming language made specifically for EarthBound hacking. 
+CCScript is an amazing programming language made specifically for EarthBound hacking. You can use any text editor you prefer, but many people in the scene have been known to reccomend Notepad++.
 
 You can find a list of all of the commands here: [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
 
 Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCScript Library|CCScript-Library]]!
 
-## Adding Text
-CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Now, take a look how to add EarthBound's original text and modify it, and learn more about the labels and etc. in [here.](#modifying-the-main-text) Even more information in [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html).
-## Adding EarthBound's Text to Your Project
+## Adding new text to the game
+CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Now, take a look how to add EarthBound's original text and modify it, and learn more about the labels and etc. in [here.](#modifying-the-main-text)
 
-If you will want to modify original EB's text, you will need to do this.
+## Modifying existing text
+If you want to modify the game's original script, you will need to do this.
 
 1. Backup the project you just made somewhere - This helps if something goes wrong or you want to look at original files at some point  
 1. Click on the Decompile Script tab in CoilSnake  
@@ -21,14 +21,12 @@ If you will want to modify original EB's text, you will need to do this.
 Watch a video of these steps: https://youtu.be/C6bkgrGB-n8
 
 Another thing you will want to do now is go into your project directory and copy the CCScript folder and back it up somewhere. It contains all of the game text for EarthBound, and having an original copy somewhere will be an invaluable reference in the future.
-
-Congratulations, now you can modify the whole EarthBound text data!
   
 ## Modifying the Main Text
 
 All of the main game text is now located in the **ccscript** folder in your project files. If you haven't backed up a copy of this folder I would recommend doing that before you edit it. Having the original somewhere for reference is a good idea. Just put a copy of it somewhere outside of your project folder.
 
-The ccscript folder now contains .CCS files, most of which are data_xx.ccs. Please don't worry about main.ccs, this is a file that allows the game to know where all your modified text is, which means you don't have to worry how long or short your project's text is compared to the original, it's all handled for you. This may sound standard, but back in the day this wasn't the case, and modifying EarthBound's text back then was a PAIN!
+The ccscript folder now contains `.ccs` files, most of which are data_xx.ccs. Please don't worry about main.ccs, this is a file that helps everything be _repointed_, which means you don't have to worry about ROM space, or how long or short your project's text is compared to the original script data. This may sound unremarkable, but it makes editing text a lot less frustrating compared to older tools!
 
 In all the data files, you'll notice that it's not just plain text you're looking at. Here are some descriptions of what you're seeing:
 
@@ -38,6 +36,3 @@ In all the data files, you'll notice that it's not just plain text you're lookin
 * **CCScript Commands:** These are normal commands that ccscript uses to tell the game what to do. They are usually outside of quotation marks or between curly braces. The most common are _linebreak_, which tells the game to jump to the next line when printing out text, _next_, which waits for the player to press a button before going to the next line while printing out text (this shows the little downward arrow prompt), eob, which means the end of a text block, etc. I would recommend reading about the basic commands [here](https://starmen.net/pkhack/ccscript/Reference.html#2.1).
 * **Comments:** These occur after forward slashes // or between a /\* and a \*/. They are meant to tell you what is going on in the script and can be left exactly as they are.
 * **@**: The @ character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound.
-
-> ### A Note on Editing Text
-> To edit text, a good text editor is needed. For Windows, Notepad++ is recommended instead of the default Notepad program. For Linux, gedit is recommended, but also any other good text editor can be used.
