@@ -1,7 +1,3 @@
-# Items
-
-In our modern, materialistic and consumerist societies, where would we be without our precious items? EagleLand seems to have adopted a similar consumerist philosophy, which is why there is such a variety of items available, in and out of battle. And, wouldn't you know it, CoilSnake allows you to customize them too.
-
 _List of files used:_
 - `condiment_table.yml`
 - `consolation_item_table.yml`
@@ -9,7 +5,7 @@ _List of files used:_
 - `timed_delivery_table.yml`
 - `timed_item_transformation_table.yml`
 
-## Configuring Items
+## Item Configuration
 
 The standard properties for items are all set in `item_configuration_table.yml`. Let's look at the entry for the Super plush bear.
 
@@ -36,7 +32,7 @@ Again, a great deal of this should seem familiar.
 
 - `Action` - The ID of the action (from `battle_action_table.yml`) that this item should take.
 - `Argument` - A list of options, the meaning of which varies depending on the effect of the item:
-  - `1st entry:` Stat increase. **NOTE:** Offense/Defense can also be decreased with this argument, it's just that the vanilla game doesn't do that
+  - `1st entry:` Stat increase. **NOTE:** You can make this actually _decrease_ a character's stats, but the vanilla game never does this.
     - `Weapons:` Offense increase. Values between 1-127 is an increase, 128-255 is a decrease
     - `Body:` Defense increase. Values between 1-127 is an increase, 128-255 is a decrease
     - `Arms:` Defense increase. Values between 1-127 is an increase, 128-255 is a decrease
@@ -184,7 +180,3 @@ completed.
 - `Sprite Group` - The ID of the sprite group of the delivery person.
 - `Timer` - The time it takes for an item to be delivered.
 - `Unknown` and `Unknown2` - (Obviously) unknown properties. Can you figure them out?
-
-## Conclusion
-
-Now that you know how to manage items, it's time to make sure the player can purchase them from shops... keep reading.
