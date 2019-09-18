@@ -51,3 +51,17 @@ The **Settings** menu is used to configure a few non-project specific parameters
 - The **Configure Java** option is used to tell CoilSnake where your computer's installation of Java is. CoilSnake needs to use Java to launch the EB Project Editor.
 - The **Configure CCScript** option is used to tell CoilSnake the location in the ROM to which your CCScript text should be compiled. If you don't think you need this, you can safely leave this option alone.
 - The **Debug Mode** option toggles more verbose messaging from CoilSnake during its operations, which is useful for reporting bugs or troubleshooting problems.
+
+# The Command Line Interface
+
+For advanced users, CoilSnake offers a command line interface, supported in Linux and macOS environments. You can launch it by running the following command from your terminal:
+
+```bash
+coilsnake-cli
+```
+
+For more information about how it works, simply run:
+
+```bash
+coilsnake-cli --help
+```
