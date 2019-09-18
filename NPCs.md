@@ -1,6 +1,4 @@
-# NPCs
-
-Non-Playable Characters are a staple of many (if not all) RPGs, and EarthBound is obviously no exception. Whether they are as simple as a present box or as complex as Pokey Minch, almost all NPCs are handled in the same fashion by CoilSnake. You got a brief glimpse at how they work in the previous chapter, so let's go into more detail in here.
+Non-Playable Characters are a staple of the RPG genre, and EarthBound is obviously no exception. Whether they are as simple as a present box or as complex as Pokey Minch, almost all NPCs are handled in the same fashion by CoilSnake. You got a brief glimpse at how they work in the previous chapter, so let's go into more detail in here.
 
 Before we begin, you have to remember (and this applies in almost every case) that there is no way to add new objects directly. In the case of NPCs, each time you want to add a new one, be it a phone, a character, or
 anything else, you have to edit an existing entry and overwrite it with your new data. So before you start creating new things, make sure your hack can do away with at least one object which the player won't need to enjoy your hack.
