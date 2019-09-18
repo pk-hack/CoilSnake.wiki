@@ -1,16 +1,10 @@
-# CCScript
+CCScript is an amazing programming language made specifically for EarthBound hacking. 
 
-CCScript is an amazing programming language made specifically for EarthBound hacking.
-This contains all CCScript commands - [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
+You can find a list of all of the commands here: [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
 
-Here is a [forum thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques) where EarthBound hackers share custom scripts and other techniques with each other.
-
-An effort is being made to consolidate common techniques and make them easy to release new versions/keep up to date - the [[CCScript Library|CCScript-Library]]!
+Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCScript Library|CCScript-Library]]!
 
 ## Adding Text
-
-Now, you don't need to modify EarthBound's text. You can also ADD it, as you already did when doing your first hack. 
-
 CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Now, take a look how to add EarthBound's original text and modify it, and learn more about the labels and etc. in [here.](#modifying-the-main-text) Even more information in [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html).
 ## Adding EarthBound's Text to Your Project
 
