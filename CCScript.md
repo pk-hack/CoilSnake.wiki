@@ -1,14 +1,14 @@
-CCScript is an amazing programming language made specifically for EarthBound hacking. You can use any text editor you prefer, but many people in the scene have been known to reccomend Notepad++.
+Control Code Script, or CCScript, is an amazing programming language made specifically for EarthBound hacking. You can use any text editor you prefer, but many people in the scene have been known to reccomend Notepad++.
 
-You can find a list of all of the commands here: [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
+You can find a list of all of its commands here: [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
 
-Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCScript Library|CCScript-Library]]!
+Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCScript Library]]!
 
 ## Adding new text to the game
-CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Now, take a look how to add EarthBound's original text and modify it, and learn more about the labels and etc. in [here.](#modifying-the-main-text)
+CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text.
 
 ## Modifying existing text
-If you want to modify the game's original script, you will need to do this.
+If you want to modify the game's original script, you will need to do this:
 
 1. Backup the project you just made somewhere - This helps if something goes wrong or you want to look at original files at some point  
 1. Click on the Decompile Script tab in CoilSnake  
@@ -19,14 +19,16 @@ If you want to modify the game's original script, you will need to do this.
 1. Now click on the big "Decompile Script" button
 
 Watch a video of these steps: https://youtu.be/C6bkgrGB-n8
-
-Another thing you will want to do now is go into your project directory and copy the CCScript folder and back it up somewhere. It contains all of the game text for EarthBound, and having an original copy somewhere will be an invaluable reference in the future.
   
 ## Modifying the Main Text
 
 All of the main game text is now located in the **ccscript** folder in your project files. If you haven't backed up a copy of this folder I would recommend doing that before you edit it. Having the original somewhere for reference is a good idea. Just put a copy of it somewhere outside of your project folder.
 
 The ccscript folder now contains `.ccs` files, most of which are data_xx.ccs. Please don't worry about main.ccs, this is a file that helps everything be _repointed_, which means you don't have to worry about ROM space, or how long or short your project's text is compared to the original script data. This may sound unremarkable, but it makes editing text a lot less frustrating compared to older tools!
+
+Finding a specific line of dialogue can be tricky, but [AstroGrep](http://astrogrep.sourceforge.net) or a similar file-search utility can be used to great effect.
+
+* * *
 
 In all the data files, you'll notice that it's not just plain text you're looking at. Here are some descriptions of what you're seeing:
 
