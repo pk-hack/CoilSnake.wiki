@@ -22,13 +22,11 @@
 * [[Playable Characters | Tutorial: Playable Characters]]
 * [[PSI Abilities | Tutorial: PSI Abilities]]
 
-### Battle Data
-* [[Actions | Tutorial: Actions]]
-* [[Enemies | Tutorial: Enemies]]
-* [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
-[[Items]]
-[[Enemies]]
-[[Shops]]
+### Misc.
+* [[Items]]
+* [[Enemies]]
+* [[Shops]]
+* [[Patches]]
 
 ### Music
 * [[EBMusEd]]
@@ -43,10 +41,13 @@
 * [[Doors | Tutorial: Door Editor]]
 * [[Enemy Placement | Tutorial: Enemy Editor]]
 * [[Hotspots | Tutorial: Hotspot Editor]]
-[[Patches]]
+
+### Battle Data
+* [[Actions | Tutorial: Actions]]
+* [[Enemies | Tutorial: Enemies]]
+* [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
 
 ### Fan Translation Tutorial
-
 * [[Introduction | Tutorial: Translating EarthBound]]
 * [[Translating The Main Text | Tutorial: Translating Main Text]]
 * [[Trying Out Your Translation | Tutorial: Trying Your Translation]]
