@@ -1,10 +1,10 @@
 **Help Topics**
 
-1. [[Introduction]]
 1. Getting Started
-    1. [[The Graphical User Interface | Tutorial: The Graphical User Interface]]
-    1. [[The Command Line Interface | Tutorial: The Command Line Interface]]
-    1. [[The Project Directory | Tutorial: The Project Directory]]
+    1. [[Introduction]]
+    1. [[CoilSnake's Main Window | Tutorial: The Graphical User Interface]]
+    1. [[The CLI | Tutorial: The Command Line Interface]]
+    1. [[Project Directories | Tutorial: The Project Directory]]
     1. [[Your First Hack | Tutorial: Your First Hack]]
 1. Sprites and Graphics
     1. [[Overworld Sprites]]
