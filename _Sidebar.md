@@ -24,8 +24,9 @@
     1. [[Actions | Tutorial: Actions]]
     1. [[Enemies | Tutorial: Enemies]]
     1. [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
-1. [[Items | Tutorial: Items]]
-    1. [[Shops | Tutorial: Shops]]
+1. [[Items]]
+1. [[Enemies]]
+1. [[Shops]]
 1. Music
     1. [[EBMusEd]]
     1. [[Map Music]]
