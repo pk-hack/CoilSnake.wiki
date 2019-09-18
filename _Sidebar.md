@@ -1,4 +1,4 @@
-**Help Topics**
+## Help Topics
 
 1. Getting Started
     1. [[Introduction]]
