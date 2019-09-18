@@ -18,6 +18,7 @@
 1. Characters and Dialogue
     1. [[NPCs]]
     1. [[CCScript]]
+    1. [[Event Flags]]
     1. [[Playable Characters | Tutorial: Playable Characters]]
     1. [[PSI Abilities | Tutorial: PSI Abilities]]
 1. Battle Data
@@ -29,17 +30,16 @@
 1. Music
     1. [[EBMusEd]]
     1. [[Map Music]]
-1. [[Patches]]
 1. Map Editing
-    1. [[EBProjEd | Tutorial: EB Project Editor]]
-    1. [[Tile Editor | Tutorial: Tile Editor]]
-        1. [[Collision Data | Tutorial: Collision Data]]
+    1. [[EB Project Editor]]
+    1. [[Tile Editor]]
+        1. [[Collision Data]]
         1. [[Adding Map Palettes]]
     1. [[Map Editor | Tutorial: Map Editor]]
     1. [[Doors | Tutorial: Door Editor]]
     1. [[Enemy Placement | Tutorial: Enemy Editor]]
     1. [[Hotspots | Tutorial: Hotspot Editor]]
-
+1. [[Patches]]
 
 **Fan Translation Tutorial**
 
