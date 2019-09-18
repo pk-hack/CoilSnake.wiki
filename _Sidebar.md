@@ -2,7 +2,7 @@
 
 1. Getting Started
     1. [[Introduction]]
-    1. [[The Main Window | Tutorial: The Graphical User Interface]]
+    1. [[CoilSnake's Main Window | Tutorial: The Graphical User Interface]]
     1. [[The CLI | Tutorial: The Command Line Interface]]
     1. [[Project Directories | Tutorial: The Project Directory]]
     1. [[Your First Hack | Tutorial: Your First Hack]]
