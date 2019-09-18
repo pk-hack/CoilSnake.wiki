@@ -30,14 +30,16 @@
     1. [[Map Music]]
 1. [[Patches]]
 1. [[CCScript (Text) | Tutorial: CCScript (Text)]]
-1. [[EB Project Editor | Tutorial: EB Project Editor]]
+1. Map Editing
+    1. [[EBProjEd | Tutorial: EB Project Editor]]
     1. [[Tile Editor | Tutorial: Tile Editor]]
         1. [[Collision Data | Tutorial: Collision Data]]
+        1. [[Adding Map Palettes]]
     1. [[Map Editor | Tutorial: Map Editor]]
-    1. [[Door Editor | Tutorial: Door Editor]]
-    1. [[Enemy Editor | Tutorial: Enemy Editor]]
-    1. [[Hotspot Editor | Tutorial: Hotspot Editor]]
-    1. [[Adding Map Palettes | Tutorial: How to Add Map Palettes]]
+    1. [[Doors | Tutorial: Door Editor]]
+    1. [[Enemy Placement | Tutorial: Enemy Editor]]
+    1. [[Hotspots | Tutorial: Hotspot Editor]]
+
 
 **Fan Translation Tutorial**
 
