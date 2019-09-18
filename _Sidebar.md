@@ -1,7 +1,6 @@
-## Resources
+### Useful Resources
 * [[The CCScript Library | CCScript Library]]
 
-## Help Topics
 ### Getting Started
 * [[Introduction]]
 * [[CoilSnake's Main Window | Tutorial: The Graphical User Interface]]
@@ -46,7 +45,7 @@
 * [[Hotspots | Tutorial: Hotspot Editor]]
 [[Patches]]
 
-**Fan Translation Tutorial**
+### Fan Translation Tutorial
 
 * [[Introduction | Tutorial: Translating EarthBound]]
 * [[Translating The Main Text | Tutorial: Translating Main Text]]
