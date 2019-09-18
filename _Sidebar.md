@@ -16,7 +16,7 @@
     1. [[Fonts]]
     1. [[Compressed Graphics]]
 1. Characters
-    1. [[NPCs | Tutorial: NPCs]]
+    1. [[NPCs]]
     1. [[Playable Characters | Tutorial: Playable Characters]]
     1. [[PSI Abilities | Tutorial: PSI Abilities]]
 1. Battle Data
@@ -26,7 +26,7 @@
 1. [[Items | Tutorial: Items]]
     1. [[Shops | Tutorial: Shops]]
 1. Music
-    1. [[EBMusEd | Tutorial: EBMusEd]]
+    1. [[EBMusEd]]
     1. [[Map Music]]
 1. [[Patches]]
 1. [[CCScript (Text) | Tutorial: CCScript (Text)]]
