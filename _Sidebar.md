@@ -1,58 +1,62 @@
-## Help Topics
+## Resources
+* [[The CCScript Library | CCScript Library]]
 
-1. Getting Started
-    1. [[Introduction]]
-    1. [[CoilSnake's Main Window | Tutorial: The Graphical User Interface]]
-    1. [[Project Directories]]
-    1. [[Your First Hack | Tutorial: Your First Hack]]
-1. Sprites and Graphics
-    1. [[Overworld Sprites]]
-    1. [[Battle Sprites]]
-    1. [[Title Screen]]
-    1. [[Window Graphics]]
-    1. [[Logos]]
-    1. [[Fonts]]
-1. Characters and Dialogue
-    1. [[NPCs]]
-    1. [[CCScript]]
-    1. [[Event Flags]]
-    1. [[Playable Characters | Tutorial: Playable Characters]]
-    1. [[PSI Abilities | Tutorial: PSI Abilities]]
-1. Battle Data
-    1. [[Actions | Tutorial: Actions]]
-    1. [[Enemies | Tutorial: Enemies]]
-    1. [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
-1. [[Items]]
-1. [[Enemies]]
-1. [[Shops]]
-1. Music
-    1. [[EBMusEd]]
-    1. [[Map Music]]
-1. Map Editing
-    1. [[EB Project Editor]]
-    1. [[Tile Editor]]
-        1. [[Collision Data]]
-        1. [[Adding Map Palettes]]
-    1. [[Map Editor | Tutorial: Map Editor]]
-    1. [[Doors | Tutorial: Door Editor]]
-    1. [[Enemy Placement | Tutorial: Enemy Editor]]
-    1. [[Hotspots | Tutorial: Hotspot Editor]]
-1. [[Patches]]
+## Help Topics
+### Getting Started
+* [[Introduction]]
+* [[CoilSnake's Main Window | Tutorial: The Graphical User Interface]]
+* [[Project Directories]]
+* [[Your First Hack | Tutorial: Your First Hack]]
+
+### Sprites and Graphics
+* [[Overworld Sprites]]
+* [[Battle Sprites]]
+* [[Title Screen]]
+* [[Window Graphics]]
+* [[Logos]]
+* [[Fonts]]
+
+### Characters and Dialogue
+* [[NPCs]]
+* [[CCScript]]
+* [[Event Flags]]
+* [[Playable Characters | Tutorial: Playable Characters]]
+* [[PSI Abilities | Tutorial: PSI Abilities]]
+
+### Battle Data
+* [[Actions | Tutorial: Actions]]
+* [[Enemies | Tutorial: Enemies]]
+* [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
+[[Items]]
+[[Enemies]]
+[[Shops]]
+
+### Music
+* [[EBMusEd]]
+* [[Map Music]]
+
+### Map Editing
+* [[EB Project Editor]]
+* [[Tile Editor]]
+   * [[Collision Data]]
+   * [[Adding Map Palettes]]
+* [[Map Editor | Tutorial: Map Editor]]
+* [[Doors | Tutorial: Door Editor]]
+* [[Enemy Placement | Tutorial: Enemy Editor]]
+* [[Hotspots | Tutorial: Hotspot Editor]]
+[[Patches]]
 
 **Fan Translation Tutorial**
 
-1. [[Introduction | Tutorial: Translating EarthBound]]
-1. [[Translating The Main Text | Tutorial: Translating Main Text]]
-1. [[Trying Out Your Translation | Tutorial: Trying Your Translation]]
-1. [[Translating Enemies and Items | Tutorial: Translating Items and Enemies]]
-1. [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
-1. [[Translating Misc Text | Tutorial: Translating Misc Text]]
-1. [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
-1. [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
-1. [[Translating "THE END... ?" text | Tutorial: Translating "THE END... ?" text]]
-1. [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
-1. [[Staff credits text | Tutorial: Staff credits text]]
-1. [[Cast Sequence credits text | Tutorial: Cast Sequence credits text]]
-
-**Resources**
-* [[The CCScript Library | CCScript Library]]
+* [[Introduction | Tutorial: Translating EarthBound]]
+* [[Translating The Main Text | Tutorial: Translating Main Text]]
+* [[Trying Out Your Translation | Tutorial: Trying Your Translation]]
+* [[Translating Enemies and Items | Tutorial: Translating Items and Enemies]]
+* [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
+* [[Translating Misc Text | Tutorial: Translating Misc Text]]
+* [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
+* [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
+* [[Translating "THE END... ?" text | Tutorial: Translating "THE END... ?" text]]
+* [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
+* [[Staff credits text | Tutorial: Staff credits text]]
+* [[Cast Sequence credits text | Tutorial: Cast Sequence credits text]]
