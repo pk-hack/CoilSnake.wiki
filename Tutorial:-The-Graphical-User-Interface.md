@@ -1,3 +1,5 @@
+TODO: Take updated screenshots, rephrase
+
 # The Graphical User Interface
 Even though it's not much to look at, CoilSnake's graphical user interface gets the job done, and it does it well. And while much of the interface appears self-explanatory, it never hurts to give more explanations. Each tab has its own purpose, so we'll go through them one by one.
 
@@ -6,12 +8,12 @@ To start up CoilSnake's graphical user interface on Windows, simply run the prov
 ## Decompile
 ![](tutorial_images/decompile.png)
 
-The **Decompile** tab is used to take an existing, vanilla ROM of Earthbound (modified/hacked ROMs will probably not work as well) and to decompile it to a directory on your hard drive. You specify the source ROM, the directory where CoilSnake will place its files, and you hit Decompile. The progress of the operation will appear in the white textbox below.
+The **Decompile** tab is used to take a vanilla ROM of Earthbound and decompile it to a directory on your hard drive. You specify the source ROM and the directory where CoilSnake will place its files. 
 
 ## Compile
 ![](tutorial_images/compile.png)
 
-The **Compile** tab does the exact opposite: it takes a modified project directory (such as one exported using the **Decompile** tab) and compiles it into a new ROM, which you can then play to enjoy your hacks and modifications. You'll need to select a base ROM for this task. Hit Compile and let CoilSnake do its magic – it shouldn't take too long.
+The **Compile** tab does the exact opposite: it takes a project directory and compiles it into a new ROM, which you can then playtest in an emulator or a development cartridge. You'll need to select a base ROM for this task. Hit Compile and let CoilSnake do its magic – it shouldn't take too long.
 
 ### The "Run" Button
 
@@ -21,18 +23,19 @@ You probably noticed the **Run** buttons in this tab. Clicking one of those butt
 
 You'll also notice the **Edit** button in this tab, next to where you've selected your Project. Clicking that button will launch **EB Project Editor** for editing your project. How to use the EB Project Editor will be covered in a separate section, but for now it's enough to know that you'll be clicking this button when you want to edit map-related data. To allow the EB Project Editor to start properly, you'll have to tell CoilSnake where your installation of Java is located, which can be configured in the **Settings** menu, under **Configure Java**.
 
+**TODO: Find the common javaw.exe install location and put it here**
+
 ## Upgrade
 ![](tutorial_images/upgrade.png)
 
-The **Upgrade** tab is used to convert a CoilSnake project created with a previous version of CoilSnake to the latest CoilSnake project format, while preserving existing data. You need to provide a clean, unmodified ROM to serve as a reference, and the Project Directory to be upgraded by CoilSnake.
+The **Upgrade** tab is used to convert a CoilSnake project created with a previous version of CoilSnake to the latest CoilSnake project format, while preserving existing data. You need to provide a clean, unmodified ROM to serve as a reference, and the Project Directory to be upgraded by CoilSnake. Make a backup first!
 
 ## Decompile Script
 ![](tutorial_images/decompile_script.png)
 
-The **Decompile Script** tab is used to decompile the game script into a project directory (such as one exported using the **Decompile** tab). The game script will be decompiled into a series of CCScript files, all placed inside the project's `ccscript` directory. In addition, the project's YAML files will be modified to link to the new decompiled script files. You'll want to use this feature if you're making an extensive modification of EarthBound's script, such as a translation into another language.
+The **Decompile Script** tab is used to decompile the game script into a project's `ccscript` directory. In addition, the project's YAML files will be modified to link to the new decompiled script files. You'll want to use this feature if you're making an extensive modification of EarthBound's script, such as a translation into another language.
 
 ## Tools
-
 The **Tools** menu is used to perform a few smaller, miscellaneous functions other than the main functions of CoilSnake described above:
 
 - The **EB Project Editor** option in the Tools menu allows your to launch the EB Project Editor directly. Don't worry about what this is for now, we'll get into it later.
@@ -42,7 +45,6 @@ The **Tools** menu is used to perform a few smaller, miscellaneous functions oth
 - The **Remove Header from ROM** option does the opposite of the above option and removes the header from a ROM.
 
 ## Settings
-
 The **Settings** menu is used to configure a few non-project specific parameters of operation.
 
 - The **Configure Emulator** option is used to tell CoilSnake which emulator program to launch when you click the any of the "Run" buttons in any of the tabs.
