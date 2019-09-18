@@ -15,8 +15,9 @@
     1. [[Logos]]
     1. [[Fonts]]
     1. [[Compressed Graphics]]
-1. Characters
+1. Characters and Dialogue
     1. [[NPCs]]
+    1. [[CCScript]]
     1. [[Playable Characters | Tutorial: Playable Characters]]
     1. [[PSI Abilities | Tutorial: PSI Abilities]]
 1. Battle Data
@@ -29,7 +30,6 @@
     1. [[EBMusEd]]
     1. [[Map Music]]
 1. [[Patches]]
-1. [[CCScript (Text) | Tutorial: CCScript (Text)]]
 1. Map Editing
     1. [[EBProjEd | Tutorial: EB Project Editor]]
     1. [[Tile Editor | Tutorial: Tile Editor]]
