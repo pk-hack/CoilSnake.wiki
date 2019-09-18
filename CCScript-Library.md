@@ -24,11 +24,11 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * [general.ccs](https://gist.github.com/mrtenda/8f2a01792defac742040db516eeed664#file-general-ccs) of this contains a bunch of other miscellaneous useful commands too
 ### [Extended Battle Action Table](https://gist.github.com/D-Programming-Man/57f4ba1d3f8a8ff84d2bd19871afe869) by D-Man
 * The game normally has 317 battle actions, but this script lets you add even more (in addition to editing the existing ones).
-* Please note: This script overwrites the battle_action_table.yml file in your project folder.
+* Please note: This script overwrites the `battle_action_table.yml` file in your project folder.
 * Special thanks to **the_kirby** for finding all of this table's ASM addresses.
 ### [Extended PSI Ability Table](https://gist.github.com/D-Programming-Man/0cefeecebe037ed1d440c73bad1c4df2) by D-Man
 * The game normally has 52 PSI Abilities, but this script lets you add even more (in addition to editing the existing ones).
-* Please note: This script overwrites the psi_ability_table.yml file in your project folder.
+* Please note: This script overwrites the `psi_ability_table.yml` file in your project folder.
 * Special thanks to **the_kirby** for finding all of this table's ASM addresses.
 ### [Extended Naming Screen Character Table](https://gist.github.com/ShadowOne333/6bc2e1c88697a4f3265cc8572ebafee7) by PhoenixBound & ShadowOne333
 * The game normally only uses 4 rows of characters in the Naming screens for both the beginning of the game and the Player's name, and the 5th one for switching between capital and small. With this script, you can now have an additional 5th row, and the CAPITAL/small row will be the 6th one, just above "Don't care".
@@ -47,7 +47,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Shows changes to all Status when equipping a new item.
 * Adds a new window showing the Resistances and which ones are modified when equipping a new item.
 
-_Note: Windows 7, 45 and 52 require the following changes inside window_configuration_table.yml:_
+_Note: Windows 7, 45 and 52 require the following changes inside `window_configuration_table.yml`:_
 
 | 7:  | 45: | 52: |
 | --- | --- | --- |
