@@ -1,6 +1,6 @@
 # Sprites
 
-What would a game do without sprites? It wouldn't be a good game. Editing sprites are one of the simplest things to hack in EarthBound. (In any 2D game really.) Luckily for us, CoilSnake supports sprite changes. (Before we begin, there is no way to add new sprites. So don't be surprised when CoilSnake gives you an error.) Let's go over on how it's done. 
+What would a game do without sprites? It wouldn't be a good game... for an RPG at least! Editing sprites are one of the simplest things to hack in EarthBound. (In any 2D game really.) Luckily for us, CoilSnake supports sprite changes. (Before we begin, there is no way to add new sprites. So don't be surprised when CoilSnake gives you an error.) Let's go over on how it's done. 
 
 _List of files and folders used:_
 - `SpriteGroups`
