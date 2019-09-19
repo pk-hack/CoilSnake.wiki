@@ -1,5 +1,5 @@
 ## Map Editing
-
+(There are some things that aren't accurate, please change anything that isn't right.)
 Map editing is simple, easy, and you can learn it in less than ten seconds! Well, maybe not that quick, but it's pretty quick!
 
 ## At a Glance
