@@ -1,4 +1,4 @@
-### Aw man! a Dumb Error
+### Aw man! A Dumb Error
 
 Did somebody say... error? 
 
