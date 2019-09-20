@@ -1,0 +1,2 @@
+Hi and welcome to the most tedious part of EarthBound hacking that relates to graphics! Okay, okay it's not extremely tedious, but it's very time consuming and might take a day or two to finish if you're gonna be making a completely custom one for an original hack. Don't worry though! It's very well worth the effort!
+(WIP not done yet)
