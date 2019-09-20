@@ -56,10 +56,10 @@
 * [[Translating Misc Text | Tutorial: Translating Misc Text]]
 * [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
 * [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
-* [[Translating "THE END... ?" text | Tutorial: Translating "THE END... ?" text]]
 * [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
 * [[Staff credits text | Tutorial: Staff credits text]]
 * [[Cast Sequence credits text | Tutorial: Cast Sequence credits text]]
 ### CoilSnake Tech Support
+* [[Translating "THE END... ?" text | Tutorial: Translating "THE END... ?" Animation]]
 * [[Error Library & Definitions]] 
 * [[Troubleshooting]]
