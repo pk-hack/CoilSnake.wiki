@@ -100,9 +100,9 @@ We will focusing our attention into the `staff_text.md` file.
 Right as you open it, you will notice some symbols alongside the text and numbers.
 Let's explain what each symbol does:
 
-* > (Number): The `>` symbol always goes alongside a number. This will represent the amount of blank space (or blank rows) that the game will print.
-* # (Text): The `#` will specify what type of font to use. In this case, using # will mean all of the subsequent text will use the `small` font (purple letters).
-* - (Text): The `-` specifies that all of the subsequent text will use the `big` font (white large letters).
+* `>` (Number): The `>` symbol always goes alongside a number. This will represent the amount of blank space (or blank rows) that the game will print.
+* `#` (Text): The `#` will specify what type of font to use. In this case, using # will mean all of the subsequent text will use the `small` font (purple letters).
+* `-` (Text): The `-` specifies that all of the subsequent text will use the `big` font (white large letters).
 
 As long as you understand what each symbol does, you can start adding your own Staff text right away!
 The only limitation is that you cannot have more than 32 characters in the same row, or else the remaining characters will start being printed at the far left of the next row.
