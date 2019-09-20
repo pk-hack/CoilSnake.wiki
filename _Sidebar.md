@@ -59,7 +59,8 @@
 * [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
 * [[Staff credits text | Tutorial: Staff credits text]]
 * [[Cast Sequence credits text | Tutorial: Cast Sequence credits text]]
-### CoilSnake Tech Support
 * [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
+
+### CoilSnake Tech Support
 * [[Error Library & Definitions]] 
 * [[Troubleshooting]]
