@@ -60,6 +60,6 @@
 * [[Staff credits text | Tutorial: Staff credits text]]
 * [[Cast Sequence credits text | Tutorial: Cast Sequence credits text]]
 ### CoilSnake Tech Support
-* [[Translating "THE END... ?" text | Tutorial: Translating "THE END... ?" Animation]]
+* [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
 * [[Error Library & Definitions]] 
 * [[Troubleshooting]]
