@@ -5,7 +5,7 @@ Put links to the best CCScript creations here.
 
 Please upload them to [Gist](https://gist.github.com) using your GitHub account, and then edit this page and add the link.
 
-### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by various authors
+### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * A version of EB++ that compliments the ebpp.ccs file. 
 * Adds more event flags to the game (up to 0x668)
 * Should work on actual Super NES hardware!
