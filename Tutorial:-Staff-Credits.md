@@ -9,7 +9,15 @@ Let's start then.
 
 --------------
 
-**1. Knowing the files.**
+### Quick access:
+
+1. [**Knowing the files**](#1-knowing-the-files)
+2. [**Configuring your custom letters**](#2-configuring-your-custom-letters)
+3. [**Editing and adding your own Staff text**](#3-editing-and-adding-your-own-staff-text)
+
+--------------
+
+## 1. Knowing the files
 
 As soon as you open up the "Staff" folder, you will notice two files in there:
 
@@ -22,7 +30,7 @@ Also, don't forget that all of this depends on what you have on the `credits.png
 
 --------------
 
-**2. Configuring your custom letters.**
+## 2. Configuring your custom letters
 
 The Staff/staff_chars.yml file contains the mapping from characters to codes. 
 It allows you to add additional entries past 98 and their format is:
@@ -92,7 +100,7 @@ And with that, we have successfully made a new character entry for our Staff seq
 
 --------------
 
-**3. Editing and adding your own Staff text.**
+## 3. Editing and adding your own Staff text
 
 Now that we have our characters configured, it's time to put them to good use.
 We will focusing our attention into the `staff_text.md` file.
