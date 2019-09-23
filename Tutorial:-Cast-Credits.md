@@ -10,7 +10,15 @@ Well, let's start!
 
 -------------------------------------
 
-**1. Editing the Dynamic Names.**
+Quick access:
+
+1. [**Editing the Dynamic Names**](#1-editing-the-dynamic-names)
+2. [**Miscellaneous & Name Graphics**](#2-miscellaneous--name-graphics)
+3. [**Editing the Graphic Entries**](#3-editing-the-graphic-entries)
+
+-------------------------------------
+
+## 1. Editing the Dynamic Names.
 
 The Dynamic Names (as they were labelled) are the three particular instances in the Cast Credits where the names themselves are not taken from a compressed graphic, but rather as direct text from the game's data.
 
@@ -86,14 +94,82 @@ Paula's dad:
 
 --------------------
 
-**2. Miscellaneous Graphics.**
+## 2. Miscellaneous & Name Graphics.
 
-The Miscellaneous graphics for the Cast sequence can be found inside the `MiscGraphic.png` image inside the `Cast` folder.
+The Miscellaneous and Main Name graphics for the Cast sequence can be found inside the `MiscGraphic.png` and `NameGraphic.png` images inside the `Cast` folder.
 
-In this image, you will find the `CAST` text, the CAST text underline and also the special `mr. saturn` letters with the Saturn font. These two are the only special graphics that are used for the Cast sequence, everything else uses the main NameGraphic.png.
+For the Miscellaneous grapgics image, you will find the `CAST` text, the CAST text underline and also the special `mr. saturn` letters with the Saturn font. These two are the only special graphics that are used for the Cast sequence, everything else uses the main `NameGraphic.png`.
 
-Both Misc and Name graphic images have the names as sprite text.
-These are segmented into 16x16 tiles.
+Both Misc and Name graphic images have the names as sprite text, and these are segmented into 16x16 tiles as shown below:
+
+![CastTiles](https://i.imgur.com/pn7xrCm.png)
+
+The size of each tile is _**really important**_, as this is what will give us the correct value to input once we are modifying the graphic entries YML. It's recommended to use a software like "Graphics Gale", choosing it's 16x16 tile grid viewer to visualize this easily.
+
+As long as you keep this in mind, you can edit the .png images at will. Add whatever text you want to, and you can expand or shorten the original images in horizontal size as you wish as well. 
+Just make sure that you have a good way to see the 16x16 tiles and where each name starts (at which tile too).
+Also, keep in mind that at the moment you can't add new entries to the Cast sequence, at least not that we know of (yet).
+
+With all that in mind, we can jump to the important part:
+
+--------------------
+
+## 3. Editing the Graphic Entries.
+
+Now that you know how to modify the Dynamic names, and you also know how to add your custom names to the .png images, it's time to learn how to add them so they display in-game properly.
+
+Inside the `graphics_entries.yml`, we have all of the Cast entries in the following format:
+
+```
+number:
+  begin: #
+  misc: false/true
+  size: #
+```
+
+Let's explain what each one does:
+
+* `number:` Numbered entry of the Cast text, following the `NameGraphics.png` image order from left to right.
+* `begin:` Numerical value. Determines the tile in which the sprite/text for the corresponding entry will begin. The very first 16x16 tile numbering begins with 0.
+* `misc:` `false` or `true`. This setting determines whether the image used will be the one from the _NameGraphics.png_ (false) or the _MiscGraphics.png_ (true).
+* `size:` Numerical value. Determines the size in 16x16 tiles of the current entry. 
+
+We'll take the previously posted image as a reference for the example:
+
+![CastTiles](https://i.imgur.com/pn7xrCm.png)
+
+Using Graphics Gale 16x16 grid options, we can visualize exactly how many tiles in space each entry takes.
+In this image, we have the "CAST" and its underline taking two 16x16 tiles each, while the name "Picky Minch" takes exactly four 16x16 tiles.
+
+For "Picky Minch", we know that:
+1. "Picky Minch" is Entry #0, since it's the first name in the _NameGraphics.png_ image.
+2. Begins at the starting tile of the image, which is tile #0
+3. Located inside the NameGraphics.png (false)
+4. Takes **four** 16x16 tiles wide inside _NameGraphics.png_
+
+With that, we can easily changed its entry inside the YML file:
+
+```
+0:
+  begin: 0
+  misc: false
+  size: 4
+```
+
+With that, we just setup Picky Minch's name in our game properly!
+Just take into consideration that, for the next numbered entry, the "begin" value will be the sum of `begin+size` of the current one. For example, for Lardna Minch, her entry will use a `begin` value of 4, since Picky Minch's size was 4 tiles. Next entry's beginning will depend on the size of its previous entry, and so on.
+
+Now for the Cast image, which uses _MiscGraphics.png_, the setup is fairly similar to the previous once, except for the miscellaneous graphics, those are limited to entries 44 (CAST), 45 (____) and 46 (mr. saturn).
+For the word CAST, we know it's begins in the starting tile of the image, takes two 16x16 tiles of space, and it's inside the _MiscGraphics.png_ image, so it's entry will be:
+
+```
+44:
+  begin: 0
+  misc: true
+  size: 2
+```
+
+The key setting here is changing the `misc` flag from `false` to `true`, so CoilSnake knows to use the _MiscGraphics_ instead of the _NameGraphics_ for this entry. 
 
 ---------------------------
 
