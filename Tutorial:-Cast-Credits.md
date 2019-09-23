@@ -10,7 +10,7 @@ Well, let's start!
 
 -------------------------------------
 
-Quick access:
+### Quick access:
 
 1. [**Editing the Dynamic Names**](#1-editing-the-dynamic-names)
 2. [**Miscellaneous & Name Graphics**](#2-miscellaneous--name-graphics)
