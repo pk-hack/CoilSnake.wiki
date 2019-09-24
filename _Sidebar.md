@@ -14,6 +14,7 @@
 * [[Window Graphics]]
 * [[Logos]]
 * [[Fonts]]
+* [[Animations]]
 
 ### Characters and Dialogue
 * [[NPCs]]
