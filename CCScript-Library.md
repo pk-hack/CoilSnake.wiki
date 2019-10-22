@@ -47,7 +47,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Shows changes to all Status when equipping a new item.
 * Adds a new window showing the Resistances and which ones are modified when equipping a new item.
 
-_Note - The following changes are required in order for this script to work properly:
+_Note - The following changes are required in order for this script to work properly:_
 1. Windows 7, 45 and 52 require the following changes inside `window_configuration_table.yml`:_
 
 | 7:  | 45: | 52: |
