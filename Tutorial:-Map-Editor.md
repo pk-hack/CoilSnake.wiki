@@ -14,6 +14,8 @@ All we have to do is scroll through the tilesets and find the correct tile we ne
 
 You can also hold down the ctrl key and hold left-click to have a preview of your progress. You'll know what I mean when you try it yourself.
 
+If there's a tile you want but don't know where; you can shift+click the tile on the map and it'll show it at the bottom row of tiles.
+
 ## Conclusion
 
 Now that we know how to edit the map, what will you make with it? Your neighborhood?       
