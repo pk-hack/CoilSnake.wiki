@@ -61,7 +61,7 @@ _Note - The following changes are required in order for this script to work prop
 
 3. Download the following image, rename it to `0.png` and place it inside the "Fonts" folder.
 
-![0.png](https://i.imgur.com/xevz3nS.png)
+![0.png](https://ssl-forum-files.fobby.net/forum_attachments/0047/1768/0.png)
 
 ### [Editable Misc Battle Text](https://gist.github.com/Ari3s220/c7c770ec092f098bfe30f0412b661a2a) by Ari3s
 * Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
