@@ -1,4 +1,5 @@
 ### Useful Resources
+* [[Community Showcase | Community Showcase]]
 * [[The CCScript Library | CCScript Library]]
 
 ### Getting Started
