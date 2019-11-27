@@ -9,7 +9,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * A version of EB++ that compliments the ebpp.ccs file. 
 * Adds more event flags to the game (up to 0x668)
 * Should work on actual Super NES hardware!
-### [ebpp.ccs](https://github.com/mrtenda/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem.ccs](https://github.com/mrtenda/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std.ccs](https://github.com/mrtenda/mobile-sprout/blob/master/lib/ebpp_std.ccs)
+### [ebpp.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_std.ccs)
 * A group of useful commands, created with EB++
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
 * Reference this in your ccs files to do ASM magic
@@ -19,9 +19,9 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
 * Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
-### [Branching Dialogue System](https://gist.github.com/mrtenda/8f2a01792defac742040db516eeed664) by mrtenda
+### [Branching Dialogue System](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984)
 * An implementation of branching dialogue via EB++
-* [general.ccs](https://gist.github.com/mrtenda/8f2a01792defac742040db516eeed664#file-general-ccs) of this contains a bunch of other miscellaneous useful commands too
+* [general.ccs](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984#file-general-ccs) of this contains a bunch of other miscellaneous useful commands too
 ### [Extended Battle Action Table](https://gist.github.com/D-Programming-Man/57f4ba1d3f8a8ff84d2bd19871afe869) by D-Man
 * The game normally has 317 battle actions, but this script lets you add even more (in addition to editing the existing ones).
 * Please note: This script overwrites the `battle_action_table.yml` file in your project folder.
@@ -67,7 +67,7 @@ _Note - The following changes are required in order for this script to work prop
 * Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
 ### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
 * Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
-### [Blue Magic with Level Ups](https://gist.github.com/mrtenda/2b67fbe836c59af8d861) by mrtenda
+### [Blue Magic with Level Ups](https://gist.github.com/ShadowOne333/38c184c39014ec19843805996f84acff)
 * Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
 ### [Name-Printing Commands](https://gist.github.com/PhoenixBound/30b90b46d155076aebb47773932dc4ca) by PhoenixBound
 * A collection of commands to deal with the names of playable character names and other strings character-by-character.
