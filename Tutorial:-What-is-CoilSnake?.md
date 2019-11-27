@@ -9,4 +9,4 @@ means that the chance that the ROM will get corrupted is a lot less. It also giv
 freedom over your hacking, letting you choose your own image editors, text editors, and so on, while
 preserving its text data in human-readable YAML files.
 
-The latest version of CoilSnake is available for download at the CoilSnake website: https://mrtenda.github.io/CoilSnake
+The latest version of CoilSnake is available for download at the CoilSnake website: https://pk-hack.github.io/CoilSnake
