@@ -1,6 +1,6 @@
 The EarthBound Music Editor is a weird relic of a program, with a pretty bad learning curve. However, it can be used to turn EarthBound into a versatile musical instrument, and this tutorial will help you practice! (wip, incomplete, far too silly by seven eights)
 
-(Here is a [link](https://ssl-forum-files.fobby.net/forum_attachments/0040/5149/ebmused22.zip) to download the latest version of EBMusEd.)
+(Here is a [link](https://github.com/PKHackers/ebmused/releases/latest) to download the latest version of EBMusEd.)
 
 ## Loading a ROM
 To load a copy of the game into EBMusEd properly, you'll need an identical copy of it, named something like Reference.smc. This is required to let you save your changes.
@@ -20,7 +20,7 @@ After you click on a song, look at this part of the screen:
 So there's a lot to unpack here.
 The group of textboxes on the right show which packs will be used if you play back the song in EBMusEd itself. When you're making a song from scratch, use this to experiment and listen to various instrument packs to decide which one would sound cool/be appropriate for your song.
 
-The group of textboxes on the left show what's currently saved in the ROM. If you want to listen to your song in an emulator and you want to use a different instrument pack, type it in and hit save. This is seperate from File → Save, which saves the note data you edit in the Edit Song tab.
+The group of textboxes on the left show what's currently saved in the ROM. If you want to listen to your song in an emulator and you want to use a different instrument pack, type it in and hit save. This is separate from File → Save, which saves the note data you edit in the Edit Song tab.
 
 The Song Address dropdown controls which song is currently loaded into EBMusEd/displayed in the Edit Song tab, and ready to play (and save). It corresponds with information on the SPC Packs tab, which is going to be a massive pain to explain. heck. more on that later??
 
