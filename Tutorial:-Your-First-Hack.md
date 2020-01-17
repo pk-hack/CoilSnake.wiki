@@ -82,7 +82,7 @@ Now that we have our NPC ready, let's place it on the map!
 
 You'll need the EB Project Editor for this step, although for the purpose of this first hack, you won't need to be fully knowledgeable with it yet (it's covered in more detail later in this guide). 
 
-You can open up the EB Project Editor through CoilSnake's Tools menu.
+You can open up the EB Project Editor through CoilSnake's Tools menu, even though sometimes, it doesn't work.
 
 <img align="right" src="tutorial_images/eb_project_editor.png" />
 
