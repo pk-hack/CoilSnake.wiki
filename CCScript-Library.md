@@ -78,6 +78,8 @@ _Note - The following changes are required in order for this script to work prop
 ### [Edit the Time Spent on the Three Logos](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s
 * As the title entails, this script makes changing the time spent on each of the three logos much more accessible via ROM overwrite commands and simple ASM.
 * asm65816.ccs is needed for this script to work.
+### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
+* This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
 ### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
 * Lets you Use equippable items in the Goods menu to equip them
 ### [Reset Routine](https://gist.github.com/D-Programming-Man/d7b7e108000804bb701384afbbcd6d5d) by D-Man
