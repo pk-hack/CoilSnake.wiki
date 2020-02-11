@@ -41,6 +41,9 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
 * NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
+### [Edit EarthBound's Introduction](https://ssl-forum-files.fobby.net/forum_attachments/0035/5575/intro.ccs) by H.S
+* Allows easy access to editing EarthBound's introduction. 
+
 ### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man
 * [Original/Old script](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/2040050) made by The Kirby
 * Adds the rest of the Status (Speed, Guts, Luck) to the Equip menu.
