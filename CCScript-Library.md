@@ -70,6 +70,8 @@ _Note - The following changes are required in order for this script to work prop
 * Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
 ### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
 * Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
+### [Edit EarthBound's Death Text](https://ssl-forum-files.fobby.net/forum_attachments/0045/1051/deathtext.ccs) by LittleCube
+* Allows easy access to editing EarthBound's death text.
 ### [Blue Magic with Level Ups](https://gist.github.com/ShadowOne333/38c184c39014ec19843805996f84acff)
 * Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
 ### [Name-Printing Commands](https://gist.github.com/PhoenixBound/30b90b46d155076aebb47773932dc4ca) by PhoenixBound
