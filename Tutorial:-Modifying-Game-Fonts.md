@@ -1,7 +1,5 @@
 # Modifying Game Fonts
-Just a reminder: Make sure you are using at least CoilSnake 2.1 for the following to work.
-
-First off, you are going to need to get a graphics editing program. Photoshop works perfectly, but you can also use the free version of [GraphicsGale](http://www.humanbalance.net/gale/us/) or [Aseprite](http://www.aseprite.org/) (the older versions are free).
+First off, you are going to need to get a graphics editor. Photoshop works perfectly fine, but you can also use [GraphicsGale](https://graphicsgale.com/us/) or [Aseprite](http://www.aseprite.org/), which were made with editing pixel graphics in mind.
 
 ## Preparing Your Font Images
 The first step to expanding your font is making more space for fonts in your images. Luckily, CoilSnake does this for you! Here are some things to keep in mind:
@@ -21,10 +19,12 @@ This can be done in Photoshop by going to Edit > Preferences > Guides, Grides & 
 * For fonts 3 and 4, I used every 8 pixels, just remember that font 3 the characters are 16 pixels tall, so two 8 pixel boxes represent a single character
 * Set the color to something easy to see. I usually use red
 
-In GraphicsGale, you can do this by selecting the "Custom Grid" (looks like a grid made up of little white squares) and choosing which grid you want to use.
+In GraphicsGale, you can do this with the Custom Grid menu.
 * For fonts 0, 1, and 2 I use the 16x16 custom grid
 * For fonts 3 and 4 I use the 8x8 custom grid
 * Remember that font 3 is 8x16, so each character will be 2 8x8 blocks tall, and 1 block wide
+
+![GraphicsGale's grid menu](https://i.imgur.com/31ICEPx.png)
 
 Now that you can see where each tile is, edit the tiles with your language's characters. If you plan on using the original 96 characters in EarthBound, simply leave them as they are and draw your new characters in the 32 new font tiles.
 
