@@ -24,7 +24,7 @@ In GraphicsGale, you can do this with the Custom Grid menu.
 * For fonts 3 and 4 I use the 8x8 custom grid
 * Remember that font 3 is 8x16, so each character will be 2 8x8 blocks tall, and 1 block wide
 
-![GraphicsGale's grid menu](https://i.imgur.com/31ICEPx.png)
+![GraphicsGale's grid menu](https://i.imgur.com/k7W2640.png)
 
 Now that you can see where each tile is, edit the tiles with your language's characters. If you plan on using the original 96 characters in EarthBound, simply leave them as they are and draw your new characters in the 32 new font tiles.
 
