@@ -19,4 +19,4 @@ These tiles are all put together into actual windows by the game, using the dime
 - `X Offset` and `Y Offset` define the window's position from the top left corner of the screen
 - All four of these numbers represent units of 8 pixels.
 
-The numbers in this file correspond to [the numbers you can use in CCScript's window-related commands](http://starmen.net/pkhack/ccscript/Reference.html#2.2)! (This link also contains a list of what each window is used for in the game, and which ones are unused.)
+For a list of window numbers and what they do, please see [this part](http://starmen.net/pkhack/ccscript/Reference.html#2.2) of the CCScript reference page.
