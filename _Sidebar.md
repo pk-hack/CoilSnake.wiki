@@ -28,6 +28,7 @@
 * [[Items]]
 * [[Enemies]]
 * [[Shops]]
+* [[Windows]]
 * [[Patches]]
 
 ### Music
