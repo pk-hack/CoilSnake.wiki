@@ -82,6 +82,8 @@ _Note - The following changes are required in order for this script to work prop
 * asm65816.ccs is needed for this script to work.
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
+### [Naming Screen Character Animation Changr](https://gist.github.com/Rickisthe1/6149123489c962a897b96224bc77b40e) by PhoenixBound
+* Let's you change the animations of the naming screen characters and sprites.
 ### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
 * Lets you Use equippable items in the Goods menu to equip them
 ### [Reset Routine](https://gist.github.com/D-Programming-Man/d7b7e108000804bb701384afbbcd6d5d) by D-Man
