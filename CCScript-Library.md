@@ -92,6 +92,8 @@ _Note - The following changes are required in order for this script to work prop
 * Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
 ### [Item Auto Revive Party](https://gist.github.com/IamRifki/58e112ba0ec7885b80a2e69d85d6a636) by D-Man
 * Makes an item revive one of your party members automatically.
+### [Animate Enemy](https://gist.github.com/D-Programming-Man/a8c9207057793c41d84e60f2b85d5894)
+* Allows the animation of an enemy (one enemy only). Could be possible for two, but you would need to modify this code.
 
 ---
 
