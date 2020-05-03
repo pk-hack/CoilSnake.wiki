@@ -19,6 +19,14 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
 * Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
+### [Font Changer](https://gist.github.com/ShadowOne333/d081d29731f421c9fd24be532bd9b91a) by D-Man
+* Modifies the CC_1F control code tree
+* This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder so that:
+	```[1F 30] = Normal Font
+	[1F 31] = Saturn Font
+	[1F 32] = Big Font
+	[1F 33] = Battle Font
+	[1F 34] = Small Font
 ### [Branching Dialogue System](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984)
 * An implementation of branching dialogue via EB++
 * [general.ccs](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984#file-general-ccs) of this contains a bunch of other miscellaneous useful commands too
