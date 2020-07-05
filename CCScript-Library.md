@@ -40,8 +40,8 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Special thanks to **the_kirby** for finding all of this table's ASM addresses.
 ### [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) by PhoenixBound & ShadowOne333
 * The game normally only uses 4 rows of characters in the Naming screens for both the beginning of the game and the Player's name, and the 5th one for switching between capital and small. With this script, you can now have an additional 5th row, and the CAPITAL/small row will be the 6th one, just above "Don't care".
-* By default, the script will take values from B0-B9 and C0-C9 for the new row (BX for CAPITAL, CX for small).
-* If you want to add your own custom letters/characters, be sure to edit all instances of BX and CX in there, as those will grab characters from the very last two rows of the 0.png font.
+* The script explains in detail, under the LAYOUTS comment, how to add a 5th row of characters to both the small and capital boxes in comments. Usually, the 5th row will take values from B0-B9 and C0-C9 from the font layout image (0.png).
+* If you want to add your own custom letters/characters, be sure to read properly the CHARACTER CONVERSION TABLE comment detailed also in the script.
 ### [Extended Playable Char GFX Table](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
 * The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
