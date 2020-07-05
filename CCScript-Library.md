@@ -38,7 +38,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * The game normally has 52 PSI Abilities, but this script lets you add even more (in addition to editing the existing ones).
 * Please note: This script overwrites the `psi_ability_table.yml` file in your project folder.
 * Special thanks to **the_kirby** for finding all of this table's ASM addresses.
-### [Extended Naming Screen Character Table](https://gist.github.com/ShadowOne333/6bc2e1c88697a4f3265cc8572ebafee7) by PhoenixBound & ShadowOne333
+### [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) by PhoenixBound & ShadowOne333
 * The game normally only uses 4 rows of characters in the Naming screens for both the beginning of the game and the Player's name, and the 5th one for switching between capital and small. With this script, you can now have an additional 5th row, and the CAPITAL/small row will be the 6th one, just above "Don't care".
 * By default, the script will take values from B0-B9 and C0-C9 for the new row (BX for CAPITAL, CX for small).
 * If you want to add your own custom letters/characters, be sure to edit all instances of BX and CX in there, as those will grab characters from the very last two rows of the 0.png font.
