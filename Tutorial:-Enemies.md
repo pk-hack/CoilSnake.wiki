@@ -69,7 +69,7 @@ It stands to reason that enemies should have some of the most detailed property 
 Ye gods above! Let's examine that methodically.
 - ```'"The" Flag'``` - Sets whether the game should display a "the" before the enemy's name (`true`) or not
 (`false`) when appropriate.
-- `Action 1`, `Action 2`, `Action 3`, `Action 4` - Indicate the action in `battle_action_table.yml` to execute; note that when an enemy is executing this action, the party in the battle action entries means the enemy group, whereas enemy indicates the player characters. The associated `Argument` specifies an option to be passed to the action, which has a different meaning depending on the action (it could be an item number, or an enemy number if the enemy is calling for help).
+- `Action 1`, `Action 2`, `Action 3`, `Action 4` - Indicate the action in `battle_action_table.yml` to execute; note that when an enemy is executing this action, the party in the battle action entries means the enemy group, whereas enemy indicates the player characters. A list of action IDs can be found [here] (https://docs.google.com/spreadsheets/d/1u-JlpHtXhpqqxhhndyrDMf-fWKO1QOByc6DhNekXtGk/edit#gid=0). Please note that the list is incomplete. The associated `Argument` specifies an option to be passed to the action, which has a different meaning depending on the action (it could be an item number, or an enemy number if the enemy is calling for help).
 - `Final Action` - Indicates an action to be executed by the enemy once it has been defeated, `Final Action Argument` being its argument.
 - `Action Order` - Provides the order used by the enemy to run through each action:
   - `0` - random order,
