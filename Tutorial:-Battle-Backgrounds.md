@@ -27,3 +27,9 @@ Each entry describes the effects which should be applied to the image of the sam
 Every property in this file, and the corresponding files, are pretty self-explanatory. A later edition of this guide might cover these in more detail, but for now know that the IDs specified in the Distortion fields reference the entries in `bg_distortion_table.yml` and that the IDs in the Scrolling Movement fields reference the entries in bg_scrolling_table.yml.
 
 In conclusion, this page has a few things that could use some more research/specific explanation, but this should be a good enough guide to get you experimenting.
+
+## CAST SCREEN
+
+- It has been discovered (by Messianic) that battle background 279 is the black background connected to the Cast Screen at the end of the game. Modifying its data in the bg_data_table.yml has shown to cause the game to show a black screen at the Cast Screen and basically play the music with no graphics and then hang there. It is unable to progress beyond this. It is likely that modifying the battle background itself could also cause issues.
+
+- It is not currently know if other backgrounds and their data that are used for particular things like the Tea and Coffee scenes would cause the same error, but it is likely.
