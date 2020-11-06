@@ -26,7 +26,6 @@
 
 ### Misc.
 * [[Items]]
-* [[Enemies]]
 * [[Shops]]
 * [[Windows]]
 * [[Patches]]
