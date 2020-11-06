@@ -134,7 +134,7 @@ either be `run away if flag is unset` or `run away if flag is set`.
 - `Letterbox Size` - Indicates the size of the black bars at the top and bottom of the screen when
 entering battle mode; it can go from 0 to 3.
 
-_**Note:**_ The ID of the enemy group determines whether or not the party's sprites will flash and briefly become invincible after the conclusion of the battle. If the ID is less than `448` then the party will flash, otherwise they won't. (Enemies more than 448 will trigger boss swirls.)
+_**Note:**_ The ID of the enemy group determines whether or not the party's sprites will flash and briefly become invincible after the conclusion of the battle. If the ID is less than `448` then the party will flash, otherwise they won't. (Enemies more than `448` will trigger boss swirls.)
 
 However, defining the enemy groups is insufficient for them to be used; you also need to specify how they should be handled on the map in `map_enemy_groups.yml`; you can later use these definitions in the EB Project Editor. Each map group is divided into two sub-groups, the first to be used before the flag is set, the
 second used after the flag is set. Each sub-group randomly selects an enemy group to present to the
