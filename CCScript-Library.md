@@ -92,8 +92,11 @@ _Note - The following changes are required in order for this script to work prop
 * Let's you change the animations of the naming screen characters and sprites.
 ### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
 * Lets you Use equippable items in the Goods menu to equip them
+### Y Button Spawn Control Patch by Chaz
+* This tiny patch puts control of all enemy spawn plates on your Y Button. When the Y Button is not held, all spawn plates are treated as 0%. If the Y Button _is_ held, all plates are treated as 100%. 
+* Include this single line in any CCS file: `ROM[0xc0282E] = "[AD 65 00 29 00 40 D0 03]"`
 ### [Reset Routine](https://gist.github.com/D-Programming-Man/d7b7e108000804bb701384afbbcd6d5d) by D-Man
-* Resets the game by executing the ASM routine.
+* An ASM routine that resets the game when executed.
 ### [Colored Text](https://gist.github.com/PhoenixBound/79acfd7fc77736c8e37cfa22514f0ecc) by PhoenixBound
 * Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
 ### [Item Auto Revive Party](https://gist.github.com/IamRifki/58e112ba0ec7885b80a2e69d85d6a636) by D-Man
