@@ -105,6 +105,8 @@ _Note - The following changes are required in order for this script to work prop
 * Makes an item revive one of your party members automatically.
 ### [Animate Enemy](https://gist.github.com/D-Programming-Man/a8c9207057793c41d84e60f2b85d5894) by D-Man
 * Allows the animation of an enemy (one enemy only). Could be possible for two, but you would need to modify this code.
+### [Debug Menu Enabler](https://gist.github.com/ShadowOne333/51d0a1a1e6c61d594fce4fd876fba389) by Catador
+* Allows the player to enable the Debug Menu in-game with a simple button combo (L+R)
 
 ---
 
