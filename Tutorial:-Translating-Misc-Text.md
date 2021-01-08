@@ -19,7 +19,7 @@ Modifying pointers can be pretty complicated, but luckily CCScript makes it pret
 ## Misc Text
 Here is a list of all the different text_misc.yml values. This is a list of links, and each link leads to a downloadable file you can put in your ccscript folder to be able to use a string longer than in the English version of the game. If the translated string for any of these is the same size or smaller than the original English value, then you don't need to use the file for that text. BUT, if your translation is bigger at all, you should put the file for that string in your ccscript folder. If any of these do not currently have a link, it's because I haven't looked into how to make a fix for that text. Send me a message and I'll look into getting a file for it!
 
-Also, for all of these files to work, grab my copy of [asm65816.ccs](https://dl.dropboxusercontent.com/u/8482/MiscText/asm65816.ccs) and put it in your ccscript folder. It has some extra commands I added for pointers.
+Also, for all of these files to work, grab my copy of [asm65816.ccs](https://gist.githubusercontent.com/ShadowOne333/a1220d9d864420194f50598380653a3e/raw/0802c0f5313d782debfdad0754c6152c90cee9a9/asm65816.ccs) and put it in your ccscript folder. It has some extra commands I added for pointers.
 
 **Ailments**  
   * Ailment 01  
@@ -35,7 +35,7 @@ Also, for all of these files to work, grab my copy of [asm65816.ccs](https://dl.
 
 **Battle Menu**  
   * Auto Fight  
-  * [Bash](https://dl.dropboxusercontent.com/u/8482/MiscText/bash.ccs)  
+  * [Bash](https://gist.githubusercontent.com/ShadowOne333/a1220d9d864420194f50598380653a3e/raw/bb10471f91519af34ccb583ee7e0ecd254d00141/bash.ccs)  
   * Defend  
   * Do Nothing  
   * Goods  
@@ -89,7 +89,7 @@ Also, for all of these files to work, grab my copy of [asm65816.ccs](https://dl.
 **PSI Menu**  
   * PP Cost  
   * Row Back  
-  * [Row Front](https://dl.dropboxusercontent.com/u/8482/MiscText/Row_Front.ccs)  
+  * [Row Front](https://gist.githubusercontent.com/ShadowOne333/a1220d9d864420194f50598380653a3e/raw/bb10471f91519af34ccb583ee7e0ecd254d00141/Row_Front.ccs)  
   * Row To  
   * To all enemies  
   * To all of us  
