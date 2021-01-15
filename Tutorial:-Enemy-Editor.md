@@ -16,10 +16,11 @@ As mentioned before, Map Enemy Groups contain enemy groups and spawn them in the
   Sub-Group 2 Rate: 0
 ```
 
-- `Event Flag` what flag will be activated when enemies are encountered.
-- `Sub-Group 1:` (Unknown to me, someone else with more knowledge can edit here.)
+- `Event Flag:` Which flag to use to determine which sub-group to spawn. Usually used for turning off spawns in an area, but also used for things like changing what spawns in Onett.
+- `Sub-Group 1:` This sub-group is used when the flag is not set.
 - `0:` and `1:` are the set enemy groups that will be spawned. (I'm not too sure on how many enemy groups can be in a Map Enemy Group.)
 - `Probability:` sets the chance of the groups being spawned.
+- `Sub-Group 2:` This sub-group is used when the flag is set. The rest is the same.
 (The rest below is unknown to me. For now, it's best we don't mess with them yet.)
 
 ## Enemy Groups
