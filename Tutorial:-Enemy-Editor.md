@@ -52,13 +52,16 @@ Completely unused:
 - 9 (Unused Winters invasion plate)
 - 31 (Unused Insane Cultist plate)
 - 38 (Unused New Age Retro Hippie plate)
-- 52
-- 149
+- 52 (Unused and empty)
+- 149 (Unused and empty)
 - 195
-- 196
+- 196 (Unused and empty)
 
-Empty: (Should remove the original plates before using)
+On map but empty: (Should remove the original plates before using)
 - 131 - Two of them under Dept. Store Spook
+- 151 - Many plates near bathroom on first floor of Dungeon Man
+- 158 - Many plates on third floor of Dungeon Man
+- 159 - Many plates on top floor of Dungeon Man, near exit holes
 - 194 - Two of them in a Fourside tunnel
 
 Other: (Should remove the original plate before using)
