@@ -45,3 +45,21 @@ Enemy groups (as I mentioned previously) are what actually contain set enemies. 
 - `Fear event flag:` sets what level the enemy will run away from the party. (Party's level - 0 turns the flag off completely.)
 - `Fear mode` is when the enemy will run away from the party whether the party is a high enough level or not.
 - `Letterbox Size:` controls how big the letterbox is. A value of 3 makes the letterbox _just barely_ overlap with the top of the name cards. 0 disables it.
+
+## Unused entries in map_enemy_groups.yml
+
+Completely unused:
+- 9 (Unused Winters invasion plate)
+- 31 (Unused Insane Cultist plate)
+- 38 (Unused New Age Retro Hippie plate)
+- 52
+- 149
+- 195
+- 196
+
+Empty: (Should remove the original plates before using)
+- 131 - Two of them under Dept. Store Spook
+- 194 - Two of them in a Fourside tunnel
+
+Other: (Should remove the original plate before using)
+- 97 - A Giant Step plate that's only used in an invalid spot off to the side of Titanic Ant's room
