@@ -38,7 +38,7 @@ For example, `[1F 66 01 04 4F 9B C8 00]` uses slot 1 and hotspot 4, and when tri
 ## List of the game's hotspots
 
 1.  Mu Training
-2.  ??UNUSED?? near Star Master at Mu Training
+2.  **UNUSED** (Near Star Master at Mu Training)
 3.  Take the Runaway Tour Bus from Twoson to Threed
 4.  Take the Runaway Tour Bus from Fourside to Threed ("heh, there's no reason to wait")
 5.  Tony goes to the Boarding School gate to boost Jeff
@@ -53,13 +53,14 @@ For example, `[1F 66 01 04 4F 9B C8 00]` uses slot 1 and hotspot 4, and when tri
 14.  Pokey appears at Devil's Machine
 15.  Buzz Buzz rises from the Meteorite
 16.  Star Master takes Poo away at the Pyramid
-17.  !!UNUSED!! Photograph with Frank. Actually unlocks photo from the "Onett scam house"
-18.  ??UNUSED?? In front of Paula's house
-19.  ??UNUSED?? In front of Paula's house
+17.  **UNUSED** Photograph with Frank, never set up and actually unlocks photo from the "Onett scam house." Although unused in the actual game,
+it can be activated by selecting event #46 in the debug menu.
+18.  **UNUSED** In front of Paula's house
+19.  **UNUSED** In front of Paula's house
 20.  Ness escorts Paula home
-21.  ??UNUSED?? Twoson landing strip
+21.  **UNUSED** Twoson PSI Teleport landing strip
 22.  Ness takes Paula to his house
-23.  ??UNUSED?? Onett landing strip
+23.  **UNUSED** Onett PSI Teleport landing strip
 24.  Giant Step sanctuary melody
 25.  Lilliput Steps sanctuary melody
 26.  Rainy Circle sanctuary melody
@@ -80,20 +81,15 @@ For example, `[1F 66 01 04 4F 9B C8 00]` uses slot 1 and hotspot 4, and when tri
 41.  Star Master teaches Starstorm Omega
 42.  Buzz Buzz's final words
 43.  Starman Junior appears
-44.  !!UNUSED!! Tiny spot in the middle of the Magicant spiral
-45.  ??UNUSED?? In front of Giant Step
-46.  ??UNUSED?? In front of Lilliput Steps
-47.  ??UNUSED?? Near Carpainter
+44.  **UNUSED** Tiny spot in the sea in the Magicant spiral
+45.  **UNUSED** In front of Giant Step's actual hotspot
+46.  **UNUSED** In front of Lilliput Steps's actual hotspot
+47.  **UNUSED** As you approach Carpainter
 48.  Bubble Monkey chews gum and Tessie emerges
 49.  Cultural Museum guy gives you the Hieroglyph Copy
 50.  Trying to enter the Cultural Museum without paying
 51.  Apple Kid calls about inventing a Phase Distorter
 52.  Orange Kid calls about changing boiled eggs into raw eggs
-53.  ??UNUSED?? Tony phone call door in Summers
+53.  **UNUSED** Overlapping Tony's phone call door in Summers
 54.  Apple Kid calls about the delivery of the Zombie Paper
-55.  !!UNUSED!! Top left corner of the map
-
-NOTE: 17 is marked as UNUSED, but it actually can be activated by selecting event #46 in the debug menu
-
-
-
+55.  **UNUSED** Top left corner of the map
