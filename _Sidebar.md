@@ -63,6 +63,10 @@
 * [[Staff Credits | Tutorial: Staff Credits]]
 * [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
 
+### Advanced
+
+* [[Assembly hacking]]
+
 ### CoilSnake Tech Support
 * [[Error Library & Definitions]] 
 * [[Troubleshooting]]
