@@ -56,7 +56,7 @@ Any opcode reference is going to be slightly different from the syntax in asm658
 
 * ADC adds a value to A and stores it in A. It'll add one more if the carry flag is set. CLC clears the carry flag, you should use it before ADC if you don't know what the carry is set to. ADC sets the carry flag if the number overflows (the idea is that you could chain multiple ADCs together to add a big number, but this is rarely actually used).
 
-* SBC substracts a value from A and stores it in A. It'll subtract one more if the carry flag is set. SBC is interesting in that it sets a lot of useful flags - Z if the numbers were the same, C if A was the same or bigger than the number, and N if the number was bigger than A.
+* SBC subtracts a value from A and stores it in A. It'll subtract one more if the carry flag is clear. SEC sets the carry flag, you should use it before SBC if you don't know what the carry is set to. SBC is interesting in that it sets a lot of useful flags - Z if the numbers were the same, C if A was the same or bigger than the number, and N if the number was bigger than A.
 
 * CMP sets the flags the same way SBC does, but doesn't modify A.
 
