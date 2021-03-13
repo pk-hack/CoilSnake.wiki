@@ -107,6 +107,8 @@ _Note - The following changes are required in order for this script to work prop
 * Allows the animation of an enemy (one enemy only). Could be possible for two, but you would need to modify this code.
 ### [Debug Menu Enabler](https://gist.github.com/ShadowOne333/51d0a1a1e6c61d594fce4fd876fba389) by Catador
 * Allows the player to enable the Debug Menu in-game with a simple button combo (L+R)
+### [Fast Overworld Movement](https://gist.github.com/tolmar/e4dddab489033215a134695103f53311) by jtolmar
+* Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
 
 ---
 
