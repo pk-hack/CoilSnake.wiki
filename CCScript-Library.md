@@ -111,6 +111,16 @@ _Note - The following changes are required in order for this script to work prop
 * Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
 ### [File Menu Rewrite & Difficulty Selection](https://gist.github.com/tolmar/6153e507d3ef521d6de524fdc9cead2c) by jtolmar
 * Rewrites the file setup menus with enough macros that it should be relatively easy to edit them without a great grasp of assembly. The example adds a difficulty selection menu.
+### ["Attacker's guts" bugfix](https://gist.github.com/tolmar/2ef52b967123ad607724ada307fe3545) by jtolmar
+* Fixes a bug in the game where the chances of a guts save are based on the attacker's guts rather than the defender's.
+### [Lumine Hall simplifier](https://gist.github.com/tolmar/a7cc4cf5a6d48e67516266a5e5238c2b) by jtolmar
+* Removes the hard-coded length and Ness's name from the Lumine Hall text scroll. With this patch, you can use text_misc.yml to edit the text normally (but it doesn't support ccscript)
+### [Repel sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
+* Makes it so the skip sandwich flag also turns off spawns. Because everyone and their Mother 2 uses a run patch these days, why not make the sandwich useful again.
+### [Toggle-able run button](https://gist.github.com/tolmar/5ba0d264c4e4f9fbdf89f9957e584d9c) by jtolmar
+* Makes "Y" the run button, and adds an event flag that controls whether you run when the button is pressed, or run when it's not pressed. Unlike the standard run button patch, this one also leaves the skip sandwich flag alone. Useful if you're using the "repel sandwiches" patch above.
+### [Stunlock nerf](https://gist.github.com/tolmar/a96f14a0419af9825a9e738fccc35d34) by jtolmar
+* Makes it so bosses have a 50% chance of escaping the "solidified" status and still acting on their turn.
 
 ---
 
