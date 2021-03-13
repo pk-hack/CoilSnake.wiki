@@ -109,6 +109,8 @@ _Note - The following changes are required in order for this script to work prop
 * Allows the player to enable the Debug Menu in-game with a simple button combo (L+R)
 ### [Fast Overworld Movement](https://gist.github.com/tolmar/e4dddab489033215a134695103f53311) by jtolmar
 * Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
+### [File Menu Rewrite & Difficulty Selection](https://gist.github.com/tolmar/6153e507d3ef521d6de524fdc9cead2c) by jtolmar
+* Rewrites the file setup menus with enough macros that it should be relatively easy to edit them without a great grasp of assembly. The example adds a difficulty selection menu.
 
 ---
 
