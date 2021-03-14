@@ -18,8 +18,9 @@ TODO: Talk about making a flags.ccs file to reduce confusion
 
 TODO: Example usage in dialog
 
+## Noteworthy flags
 
-These flags have inherent meanings:
+### Flags with hard-coded engine-level effects
 
 * flag 1 (0x1) through flag 10 (0xA) are temp flags, which are reset whenever you enter a door.
 * flag 11 (0xB) is "peaceful mode" and prevents enemies from appearing
@@ -29,14 +30,32 @@ These flags have inherent meanings:
 * flag 754 (0x2F2) prevents you from teleporting
 * flag 775 (0x307) prevents Dad from calling you
 
-While exactly not hard coded into the engine, some flags are referenced in unusual places:
+### Flags that are referenced in unusual places
 
-* flag 18 (0x12) is "Buzz Buzz in party" is referenced in the global "door refresh" script. (You can change this with the [on_refresh](https://starmen.net/pkhack/ccscript/Reference.html#c_on_refresh) command in ccscript.
+* flag 18 (0x12) is "Buzz Buzz in party" is referenced in the global "door refresh" script. (You can change this with the [on_refresh](https://starmen.net/pkhack/ccscript/Reference.html#c_on_refresh) command in ccscript.)
 * Many movement scripts check and set flags, which can be surprising since movement scripts are rather opaque. For example, Lier X. Aggerate in his basement has a bunch of movement scripts that set flags 0x20, 0x21, 0x132, and 0x133 as he runs around.
 * flag 73 is "beat Giygas" and referenced just about everywhere (changes music and lots of NPC scripts)
 * flag 146, "Runaway Five free from Topolla" is also referenced in the Clumsy Robot's death action
 
+### Flags needed to get out of the game's intro
 
+If you're not doing a total conversion, trying to get Onett working without the meteor sequence can be a big headache. These are the flags that you need:
 
-
+```
+set (flag 0x68) // Pokey/Picky punished, first day events cleaned up
+set (flag 0x1A6) // Onett daytime palette
+set (flag 0x205) // Ness's house's lights are on
+unset (flag 0x6B ) // When on, primes sunrise transition exiting Pokey's house
+unset(flag 749) // No pajamas?
+set (flag 0x1D5) // Suppresses the day 1 townsfolk
+set (flag 0x14) // Picky joined your party. Never unset
+set (flag 0x22) // Post Starman Jr / Picky left party. Never unset
+set (flag 0x64) // King doesn't want to go outside
+set (flag 0x177) // Most Onett townsfolk
+set (flag 0x5E) // Seems to fix your mom
+unset (flag 0x5F ) // Makes phones work (might already be unset)
+set (flag 0x62) // Makes Ness's phone specifically work
+set (flag 0xC7) // Know how to call Ness's dad
+set (flag 0xC8) // Know how to call Ness's mom
+```
 
