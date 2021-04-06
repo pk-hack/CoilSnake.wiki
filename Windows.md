@@ -48,8 +48,8 @@ CoilSnake can adjust window sizes using the values in window_configuration_table
 35	13 x 6	(15, 13)	Confirmation box: Favorite thing  
 36	24 x 4	(4, 21)		Confirmation box: "Are you sure?"  
 37	13 x 8	(18, 6)		Healer/Mach Pizza window (Contains enough room for 3 choices)
-38	12 x 4	(12, 1)		???  
-39	26 x 6	(3, 3)		???  
+38	12 x 4	(12, 1)		Displays selected PSI name when selecting a target for single enemy or single row  
+39	26 x 6	(3, 3)		"Register your name, please" window above Player's name input window used in Scarabi
 40	7 x 4	(1, 1)		Menu helper window (At top left of screen, displays "Who?", "Where?", etc)  
 41	15 x 4	(16, 8)		Character select window with 2 characters  
 42	21 x 4	(10, 8)		Character select window with 3 characters  
