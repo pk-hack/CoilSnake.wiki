@@ -23,7 +23,7 @@ CoilSnake can adjust window sizes using the values in window_configuration_table
 10	8 x 4	(1, 10)		Cash on hand window  
 11	11 x 4	(1, 15)		???  
 12	19 x 16	(12, 1)		Store window/Debug menu status effect window  
-13	24 x 16	(7, 1)		???  
+13	24 x 16	(7, 1)		Escargo Express Inventory (Taking items back)
 14	24 x 6	(4, 1)		Battle message window  
 15	21 x 6	(1, 1)		Standard-width battle menu  
 16	8 x 8	(4, 1)		Offense/Defense/Assist PSI selection menu (used during battle) 
