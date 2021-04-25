@@ -42,7 +42,7 @@ Any opcode reference is going to be slightly different from the syntax in asm658
 
 * There are three useful processor flags, which are automatically set by certain commands. The important ones are C (carry, means the last math operation overflowed (roughly)) and Z (zero, means the last math or load operation resulted in 0) and N (negative, means the last load/math operation had a result that could be interpreted as negative). There are other ones that are occasionally useful.
 
-* The SNES has a stack. This is a place where you can save values and get them back out in the order you saved them (and only that order). For the sake of this beginner tutorial, don't mess with the stack except where told to. Due to the way EB is structured, you only need it for one thing.
+* The SNES has a stack. This is a place where you can save values and get them back out in the opposite of the order you saved them (and only that order). For the sake of this beginner tutorial, don't mess with the stack except where told to. Due to the way EB is structured, you only need it for one thing.
 
 ### The usual commands ###
 
