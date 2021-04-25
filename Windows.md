@@ -15,7 +15,7 @@ CoilSnake can adjust window sizes using the values in window_configuration_table
 2	24 x 16	(7, 1)		Inventory window  
 3	6 x 10	(1, 1)		The Use/Give/Drop/Help item menu  
 4	11 x 6	(1, 3)		PSI description window  
-5	11 x 16	(20, 1)		Telephone menu  
+5	11 x 16	(20, 1)		Telephone menu and teleport destinations menu
 6	20 x 10	(8, 1)		Equip menu  
 7	13 x 16	(18, 1)		List of equippable items  
 8	30 x 18	(1, 1)		The status window  
