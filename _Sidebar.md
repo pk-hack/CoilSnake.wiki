@@ -66,6 +66,7 @@
 ### Advanced
 
 * [[Assembly hacking]]
+* [[ebasm]]
 
 ### CoilSnake Tech Support
 * [[Error Library & Definitions]] 
