@@ -11,6 +11,10 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Should work on actual Super NES hardware!
 ### [ebpp.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_std.ccs)
 * A group of useful commands, created with EB++
+### [ccexpand.ccs](https://github.com/charasyn/CCExtend/blob/main/ccexpand.ccs) by cooprocks123e
+* Use this to write your own control codes in ASM
+### [expand_flags.ccs](https://gist.github.com/charasyn/629e9fa8ed7d6bbb6fa90b2e7745530a) by cooprocks123e
+* Add more event flags (up to 0x8e8) to the game without including EB++
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
 * Reference this in your ccs files to do ASM magic
 ### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
