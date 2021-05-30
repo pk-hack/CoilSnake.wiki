@@ -1,1 +1,26 @@
-Welcome to the CoilSnake wiki!
+## Welcome to the CoilSnake wiki!
+
+This is where the PK Hack community gathers its collective knowledge about hacking our favorite game, EarthBound!
+
+Written guides on many different topics are in the sidebar to the right -->
+
+## Useful resources
+[ebsrc](https://github.com/Herringway/ebsrc/)
+
+[DataCrystal notes](http://datacrystal.romhacking.net/wiki/EarthBound)
+
+[EarthBound ROM Explorer](http://earthbound-rom-explorerr.herokuapp.com/)
+
+[DataCrystal notes for EarthBound Beginnings](https://datacrystal.romhacking.net/wiki/Mother)
+
+
+## Video tutorials
+
+In addition to the written tutorials, Gabbi aka Rickisthe1 has created a few videos if that's more your thing!
+
+[Set Up & Getting Started](https://www.youtube.com/watch?v=Cg_j-MJvt2U)
+
+[Sprite Editing](https://www.youtube.com/watch?v=1TnXc4Y3no0)
+
+[Map Editing](https://www.youtube.com/watch?v=9_miFW20pA0)
+
