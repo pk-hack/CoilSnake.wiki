@@ -7,11 +7,13 @@ Written guides on many different topics are in the sidebar to the right -->
 ## Useful resources
 [ebsrc](https://github.com/Herringway/ebsrc/)
 
-[DataCrystal notes](http://datacrystal.romhacking.net/wiki/EarthBound)
-
 [EarthBound ROM Explorer](http://earthbound-rom-explorerr.herokuapp.com/)
 
+[DataCrystal notes](http://datacrystal.romhacking.net/wiki/EarthBound)
+
 [DataCrystal notes for EarthBound Beginnings](https://datacrystal.romhacking.net/wiki/Mother)
+
+[SpriteGroup Palette Manipulator](https://forum.starmen.net/forum/Community/PKHack/SpriteGroup-Palette-Manipulator/first)
 
 
 ## Video tutorials
