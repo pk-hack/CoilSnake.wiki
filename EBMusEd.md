@@ -1,4 +1,4 @@
-The EarthBound Music Editor is a weird relic of a program, with a pretty bad learning curve. However, it can be used to turn EarthBound into a versatile musical instrument, and this tutorial will help you practice! (wip, incomplete, far too silly by seven eights)
+The EarthBound Music Editor is a weird relic of a program, with a pretty bad learning curve. However, it can be used to turn EarthBound into a versatile musical instrument, and this tutorial will help you practice! (wip, incomplete)
 
 (Here is a [link](https://github.com/PKHackers/ebmused/releases/latest) to download the latest version of EBMusEd.)
 
@@ -79,9 +79,26 @@ If you abuse the pitch bend commands, weird stuff happens like in the [undergrou
 
 Set echo information!
 
-You might not necessarily want echo in the song you're making, though... If you don't turn it off at the beginning (TODO: put that code here) and don't include any commands to _set_ it either, it'll inherit the previously-playing song's echo settings, which can make for some weird-sounding glitches.
+You might not necessarily want echo in the song you're making, though... If you don't turn it off at the beginning (`[F6]` is the Echo Off command) and don't include any commands to _set_ it either, it'll inherit the previously-playing song's echo settings, which can make for some weird-sounding glitches.
 
 Experimenting with the feedback parameter is fun
+
+Catador posted these tips about echo:
+
+>For the echo buffer size, each 16 milliseconds of delay uses 0x800 (2048) bytes of ARAM, growing downwards from $FF00
+>So if you use echo delay of 5, $FF00-(0x800*5) = $D700
+
+Echo filter values and what they do:
+
+00 - [the echo is unfiltered]
+
+01 - high pass filter
+
+02 - low pass filter
+
+03 - band pass filter
+
+
 
 ## Saving your changes
 TODO: explain the SPC Packs tab and how all of that works
