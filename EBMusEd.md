@@ -90,15 +90,10 @@ Catador posted these tips about echo:
 
 Echo filter values and what they do:
 
-00 - [the echo is unfiltered]
-
-01 - high pass filter
-
-02 - low pass filter
-
-03 - band pass filter
-
-
+- 00 - [the echo is unfiltered]
+- 01 - high pass filter
+- 02 - low pass filter
+- 03 - band pass filter
 
 ## Saving your changes
 TODO: explain the SPC Packs tab and how all of that works
