@@ -88,6 +88,11 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [Fast Overworld Movement](https://gist.github.com/tolmar/e4dddab489033215a134695103f53311) by jtolmar
 * Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
 
+### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
+* This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
+
+### [Naming Screen Character Animation Changer](https://gist.github.com/Rickisthe1/6149123489c962a897b96224bc77b40e) by PhoenixBound
+* Let's you change the animations of the naming screen characters and sprites.
 
 ### Added features
 * Scripts that bring something new that weren't originally in vanilla EarthBound.
@@ -117,8 +122,6 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
 * NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
-### [Edit EarthBound's Introduction](https://ssl-forum-files.fobby.net/forum_attachments/0035/5575/intro.ccs) by H.S
-* Allows easy access to editing EarthBound's introduction. 
 
 ### [Animate Enemy](https://gist.github.com/D-Programming-Man/a8c9207057793c41d84e60f2b85d5894) by D-Man
 * Allows the animation of an enemy (one enemy only). Could be possible for two, but you would need to modify this code.
