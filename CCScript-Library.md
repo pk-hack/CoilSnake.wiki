@@ -14,7 +14,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * A collection of labels/shortcuts to various ASM functions in the ROM
 
 ## Expansion scripts
-* These will overwrite their `.yml` cousins and will allow you to add entries of whatever the table is for.
+* These will overwrite their `.yml` cousins and will allow you to add entries of whatever the table is for. (Exeptions are eb++ scripts.)
 
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * A version of EB++ that compliments the ebpp.ccs file. 
