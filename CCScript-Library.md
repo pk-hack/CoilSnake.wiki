@@ -5,26 +5,67 @@ Put links to the best CCScript creations here.
 
 Please upload them to [Gist](https://gist.github.com) using your GitHub account, and then edit this page and add the link.
 
+### Essentials
+* Here are scripts you'll need for your hack.
+
+### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
+* Reference this in your ccs files to do ASM magic
+### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
+* A collection of labels/shortcuts to various ASM functions in the ROM
+
+### Expansion scripts
+* These will overwrite their `.yml` cousins and will allow you to add entries of whatever the table is for.
+
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * A version of EB++ that compliments the ebpp.ccs file. 
 * Adds more event flags to the game (up to 0x668)
 * Should work on actual Super NES hardware!
+
 ### [ebpp.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_std.ccs)
 * A group of useful commands, created with EB++
 ### [CCExpand](https://github.com/charasyn/CCExtend/) by cooprocks123e
 * Use this to write your own control codes in ASM
 ### [expand_flags.ccs](https://gist.github.com/charasyn/629e9fa8ed7d6bbb6fa90b2e7745530a) by cooprocks123e
 * Add more event flags (up to 0x8e8) to the game without including EB++
-### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
-* Reference this in your ccs files to do ASM magic
-### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
-* A collection of labels/shortcuts to various ASM functions in the ROM
-### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
-* Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
-* [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
-* Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
-### [Run Button script](https://github.com/ShadowOne333/MaternalBound-Redux/raw/master/ccscript/asm_run.ccs) by ShadowOne333
-* Reworks the Y button to work like a Run Button in-game, similar to the Run Button in Mother 1/Mother 3.
+
+### [Extended Battle Action Table](https://gist.github.com/D-Programming-Man/57f4ba1d3f8a8ff84d2bd19871afe869) by D-Man
+* The game normally has 317 battle actions, but this script lets you add even more (in addition to editing the existing ones).
+* Please note: This script overwrites the `battle_action_table.yml` file in your project folder.
+* Special thanks to **the_kirby** for finding all of this table's ASM addresses.
+
+### [Extended PSI Ability Table](https://gist.github.com/D-Programming-Man/0cefeecebe037ed1d440c73bad1c4df2) by D-Man
+* The game normally has 52 PSI Abilities, but this script lets you add even more (in addition to editing the existing ones).
+* Please note: This script overwrites the `psi_ability_table.yml` file in your project folder.
+* Special thanks to **the_kirby** for finding all of this table's ASM addresses.
+
+### [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) by PhoenixBound & ShadowOne333
+* The game normally only uses 4 rows of characters in the Naming screens for both the beginning of the game and the Player's name, and the 5th one for switching between capital and small. With this script, you can now have an additional 5th row, and the CAPITAL/small row will be the 6th one, just above "Don't care".
+* The script explains in detail, under the LAYOUTS comment, how to add a 5th row of characters to both the small and capital boxes in comments. Usually, the 5th row will take values from B0-B9 and C0-C9 from the font layout image (0.png).
+* If you want to add your own custom letters/characters, be sure to read properly the CHARACTER CONVERSION TABLE comment detailed also in the script.
+
+### [Extended Playable Char GFX Table](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
+* The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
+* This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
+
+### Convenience
+* Scripts to make editing properties more convenient.
+
+### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
+* This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
+
+### [Naming Screen Character Animation Changer](https://gist.github.com/Rickisthe1/6149123489c962a897b96224bc77b40e) by PhoenixBound
+* Let's you change the animations of the naming screen characters and sprites.
+
+### [Edit the Time Spent on the Three Logos](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s
+* As the title entails, this script makes changing the time spent on each of the three logos much more accessible via ROM overwrite commands and simple ASM.
+* asm65816.ccs is needed for this script to work.
+
+### [Editable Misc Battle Text](https://gist.github.com/Ari3s220/c7c770ec092f098bfe30f0412b661a2a) by Ari3s
+* Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
+
+### [File Menu Rewrite & Difficulty Selection](https://gist.github.com/tolmar/6153e507d3ef521d6de524fdc9cead2c) by jtolmar
+* Rewrites the file setup menus with enough macros that it should be relatively easy to edit them without a great grasp of assembly. The example adds a difficulty selection menu.
+
 ### [Font Changer](https://gist.github.com/ShadowOne333/d081d29731f421c9fd24be532bd9b91a) by D-Man
 * Modifies the CC_1F control code tree
 * This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder so that:
@@ -32,31 +73,55 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 	[1F 31] = Saturn Font
 	[1F 32] = Big Font
 	[1F 33] = Battle Font
-	[1F 34] = Small Font
+	[1F 34] = Small Font```
+
 ### [Branching Dialogue System](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984)
 * An implementation of branching dialogue via EB++
 * [general.ccs](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984#file-general-ccs) of this contains a bunch of other miscellaneous useful commands too
-### [Extended Battle Action Table](https://gist.github.com/D-Programming-Man/57f4ba1d3f8a8ff84d2bd19871afe869) by D-Man
-* The game normally has 317 battle actions, but this script lets you add even more (in addition to editing the existing ones).
-* Please note: This script overwrites the `battle_action_table.yml` file in your project folder.
-* Special thanks to **the_kirby** for finding all of this table's ASM addresses.
-### [Extended PSI Ability Table](https://gist.github.com/D-Programming-Man/0cefeecebe037ed1d440c73bad1c4df2) by D-Man
-* The game normally has 52 PSI Abilities, but this script lets you add even more (in addition to editing the existing ones).
-* Please note: This script overwrites the `psi_ability_table.yml` file in your project folder.
-* Special thanks to **the_kirby** for finding all of this table's ASM addresses.
-### [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) by PhoenixBound & ShadowOne333
-* The game normally only uses 4 rows of characters in the Naming screens for both the beginning of the game and the Player's name, and the 5th one for switching between capital and small. With this script, you can now have an additional 5th row, and the CAPITAL/small row will be the 6th one, just above "Don't care".
-* The script explains in detail, under the LAYOUTS comment, how to add a 5th row of characters to both the small and capital boxes in comments. Usually, the 5th row will take values from B0-B9 and C0-C9 from the font layout image (0.png).
-* If you want to add your own custom letters/characters, be sure to read properly the CHARACTER CONVERSION TABLE comment detailed also in the script.
-### [Extended Playable Char GFX Table](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
-* The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
-* This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
+
+### [Reset Routine](https://gist.github.com/D-Programming-Man/d7b7e108000804bb701384afbbcd6d5d) by D-Man
+* An ASM routine that resets the game when executed.
+
+### [Item Auto Revive Party](https://gist.github.com/IamRifki/58e112ba0ec7885b80a2e69d85d6a636) by D-Man
+* Makes an item revive one of your party members automatically.
+
+### [Fast Overworld Movement](https://gist.github.com/tolmar/e4dddab489033215a134695103f53311) by jtolmar
+* Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
+
+
+### Added features
+* Scripts that bring something new that weren't originally in vanilla EarthBound.
+
+### [Repel sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
+* Makes it so the skip sandwich flag also turns off spawns. Because everyone and their Mother 2 uses a run patch these days, why not make the sandwich useful again.
+
+### [Toggle-able run button](https://gist.github.com/tolmar/5ba0d264c4e4f9fbdf89f9957e584d9c) by jtolmar
+* Makes "Y" the run button, and adds an event flag that controls whether you run when the button is pressed, or run when it's not pressed. Unlike the standard run button patch, this one also leaves the skip sandwich flag alone. Useful if you're using the "repel sandwiches" patch above.
+
+### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
+* Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
+
+### [Blue Magic with Level Ups](https://gist.github.com/ShadowOne333/38c184c39014ec19843805996f84acff)
+* Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
+
+### [Run Button script](https://github.com/ShadowOne333/MaternalBound-Redux/raw/master/ccscript/asm_run.ccs) by ShadowOne333
+* Reworks the Y button to work like a Run Button in-game, similar to the Run Button in Mother 1/Mother 3.
+
+### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
+* Lets you Use equippable items in the Goods menu to equip them
+
+### [Colored Text](https://gist.github.com/PhoenixBound/79acfd7fc77736c8e37cfa22514f0ecc) by PhoenixBound
+* Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
+
 ### [4 Digit HP/PP Window](https://gist.github.com/D-Programming-Man/cf3995628253b430d30cd920f98abf6d) by D-Man
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
 * NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
 ### [Edit EarthBound's Introduction](https://ssl-forum-files.fobby.net/forum_attachments/0035/5575/intro.ccs) by H.S
 * Allows easy access to editing EarthBound's introduction. 
+
+### [Animate Enemy](https://gist.github.com/D-Programming-Man/a8c9207057793c41d84e60f2b85d5894) by D-Man
+* Allows the animation of an enemy (one enemy only). Could be possible for two, but you would need to modify this code.
 
 ### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man
 * [Original/Old script](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/2040050) made by The Kirby
@@ -80,49 +145,33 @@ _Note - The following changes are required in order for this script to work prop
 
 ![0.png](https://ssl-forum-files.fobby.net/forum_attachments/0047/1768/0.png)
 
-### [Editable Misc Battle Text](https://gist.github.com/Ari3s220/c7c770ec092f098bfe30f0412b661a2a) by Ari3s
-* Allows for easy editing of text pertaining to the Mirror command, for when a party member goes down, when you or an enemy is/are ambushed, etc.
-### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
-* Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
-### [Blue Magic with Level Ups](https://gist.github.com/ShadowOne333/38c184c39014ec19843805996f84acff)
-* Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
 ### [Name-Printing Commands](https://gist.github.com/PhoenixBound/30b90b46d155076aebb47773932dc4ca) by PhoenixBound
 * A collection of commands to deal with the names of playable character names and other strings character-by-character.
 * Effects include printing names slowly, making them randomly "corrupt" like in the final boss fight with the player name, and finding how long they are.
-### [Edit the Time Spent on the Three Logos](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s
-* As the title entails, this script makes changing the time spent on each of the three logos much more accessible via ROM overwrite commands and simple ASM.
-* asm65816.ccs is needed for this script to work.
-### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
-* This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
-### [Naming Screen Character Animation Changer](https://gist.github.com/Rickisthe1/6149123489c962a897b96224bc77b40e) by PhoenixBound
-* Let's you change the animations of the naming screen characters and sprites.
-### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
-* Lets you Use equippable items in the Goods menu to equip them
+
+### Experimental
+* These scripts are cool to experiment with!
+
+### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
+* Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
+* [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
+* Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
+
+### Debugging and bug fixes
+* Scripts for debugging and fixing bugs.
+
 ### Y Button Spawn Control Patch by Chaz
 * This tiny patch puts control of all enemy spawn plates on your Y Button. When the Y Button is not held, all spawn plates are treated as 0%. If the Y Button _is_ held, all plates are treated as 100%. 
 * Include this single line in any CCS file: `ROM[0xc0282E] = "[AD 65 00 29 00 40 D0 03]"`
-### [Reset Routine](https://gist.github.com/D-Programming-Man/d7b7e108000804bb701384afbbcd6d5d) by D-Man
-* An ASM routine that resets the game when executed.
-### [Colored Text](https://gist.github.com/PhoenixBound/79acfd7fc77736c8e37cfa22514f0ecc) by PhoenixBound
-* Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
-### [Item Auto Revive Party](https://gist.github.com/IamRifki/58e112ba0ec7885b80a2e69d85d6a636) by D-Man
-* Makes an item revive one of your party members automatically.
-### [Animate Enemy](https://gist.github.com/D-Programming-Man/a8c9207057793c41d84e60f2b85d5894) by D-Man
-* Allows the animation of an enemy (one enemy only). Could be possible for two, but you would need to modify this code.
+
 ### [Debug Menu Enabler](https://gist.github.com/ShadowOne333/51d0a1a1e6c61d594fce4fd876fba389) by Catador
 * Allows the player to enable the Debug Menu in-game with a simple button combo (L+R)
-### [Fast Overworld Movement](https://gist.github.com/tolmar/e4dddab489033215a134695103f53311) by jtolmar
-* Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
-### [File Menu Rewrite & Difficulty Selection](https://gist.github.com/tolmar/6153e507d3ef521d6de524fdc9cead2c) by jtolmar
-* Rewrites the file setup menus with enough macros that it should be relatively easy to edit them without a great grasp of assembly. The example adds a difficulty selection menu.
+
 ### ["Attacker's guts" bugfix](https://gist.github.com/tolmar/2ef52b967123ad607724ada307fe3545) by jtolmar
 * Fixes a bug in the game where the chances of a guts save are based on the attacker's guts rather than the defender's.
 ### [Lumine Hall simplifier](https://gist.github.com/tolmar/a7cc4cf5a6d48e67516266a5e5238c2b) by jtolmar
 * Removes the hard-coded length and Ness's name from the Lumine Hall text scroll. With this patch, you can use text_misc.yml to edit the text normally (but it doesn't support ccscript)
-### [Repel sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
-* Makes it so the skip sandwich flag also turns off spawns. Because everyone and their Mother 2 uses a run patch these days, why not make the sandwich useful again.
-### [Toggle-able run button](https://gist.github.com/tolmar/5ba0d264c4e4f9fbdf89f9957e584d9c) by jtolmar
-* Makes "Y" the run button, and adds an event flag that controls whether you run when the button is pressed, or run when it's not pressed. Unlike the standard run button patch, this one also leaves the skip sandwich flag alone. Useful if you're using the "repel sandwiches" patch above.
+
 ### [Stunlock nerf](https://gist.github.com/tolmar/a96f14a0419af9825a9e738fccc35d34) by jtolmar
 * Makes it so bosses have a 50% chance of escaping the "solidified" status and still acting on their turn.
 
