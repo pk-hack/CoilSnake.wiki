@@ -5,7 +5,7 @@ Put links to the best CCScript creations here.
 
 Please upload them to [Gist](https://gist.github.com) using your GitHub account, and then edit this page and add the link.
 
-### Essentials
+## Essentials
 * Here are scripts you'll need for your hack.
 
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
@@ -13,7 +13,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
 * A collection of labels/shortcuts to various ASM functions in the ROM
 
-### Expansion scripts
+## Expansion scripts
 * These will overwrite their `.yml` cousins and will allow you to add entries of whatever the table is for.
 
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
@@ -47,7 +47,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
 
-### Convenience
+## Convenience
 * Scripts to make editing properties more convenient.
 
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
@@ -94,7 +94,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [Naming Screen Character Animation Changer](https://gist.github.com/Rickisthe1/6149123489c962a897b96224bc77b40e) by PhoenixBound
 * Let's you change the animations of the naming screen characters and sprites.
 
-### Added features
+## Added features
 * Scripts that bring something new that weren't originally in vanilla EarthBound.
 
 ### [Repel sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
@@ -152,7 +152,7 @@ _Note - The following changes are required in order for this script to work prop
 * A collection of commands to deal with the names of playable character names and other strings character-by-character.
 * Effects include printing names slowly, making them randomly "corrupt" like in the final boss fight with the player name, and finding how long they are.
 
-### Experimental
+## Experimental
 * These scripts are cool to experiment with!
 
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
@@ -160,7 +160,7 @@ _Note - The following changes are required in order for this script to work prop
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
 * Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
 
-### Debugging and bug fixes
+## Debugging and bug fixes
 * Scripts for debugging and fixing bugs.
 
 ### Y Button Spawn Control Patch by Chaz
