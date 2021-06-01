@@ -1,5 +1,4 @@
 ### Useful Resources
-* [[List of Tools, Programs, and Miscellaneous Usefulness]]
 * [[Community Showcase | Community Showcase]]
 * [[The CCScript Library | CCScript Library]]
 
