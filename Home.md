@@ -3,6 +3,7 @@
 This is where the PK Hack community gathers its collective knowledge about hacking our favorite game, EarthBound!
 
 Written guides on many different topics are in the sidebar to the right -->
+(Or at the very bottom of the page if you're on mobile for some reason.)
 
 ## Useful resources
 - [ebsrc](https://github.com/Herringway/ebsrc/)
