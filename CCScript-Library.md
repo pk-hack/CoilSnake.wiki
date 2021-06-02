@@ -53,8 +53,8 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
 
-### [Naming Screen Character Animation Changer](https://gist.github.com/Rickisthe1/6149123489c962a897b96224bc77b40e) by PhoenixBound
-* Let's you change the animations of the naming screen characters and sprites.
+### [Naming Screen Character Animation Changer](https://gist.github.com/PhoenixBound/7ec3362ac8e6465b35330d59f885243d) by PhoenixBound and Tzepish
+* Changes the sprites that show up on the naming screen, the sprites on the summary for the naming screen, and the movements the sprites all execute.
 
 ### [Edit the Time Spent on the Three Logos](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s
 * As the title entails, this script makes changing the time spent on each of the three logos much more accessible via ROM overwrite commands and simple ASM.
