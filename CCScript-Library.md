@@ -91,9 +91,6 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
 
-### [Naming Screen Character Animation Changer](https://gist.github.com/Rickisthe1/6149123489c962a897b96224bc77b40e) by PhoenixBound
-* Let's you change the animations of the naming screen characters and sprites.
-
 ## Added features
 * Scripts that bring something new that weren't originally in vanilla EarthBound.
 
