@@ -24,6 +24,7 @@ TODO: Example usage in dialog
 
 * flag 1 (0x1) through flag 10 (0xA) are temp flags, which are reset whenever you enter a door.
 * flag 11 (0xB) is "peaceful mode" and prevents enemies from appearing
+* flag 73 (0x49) is "beat Giygas" and changes what regions you're allowed to use the bike in. (It's also referenced just about everywhere, and changes music and lots of NPC scripts.)
 * flag 74 (0x4A) is set when you beat Ness's Nightmare, and in addition to its plot affects, also doubles Ness's PP
 * flag 475 (0x1DB) sends you to the title screen after death, when you don't want to continue the game
 * flag 749 (0x2ED) puts Ness in his pajamas (except in Magicant and the past)
@@ -34,7 +35,6 @@ TODO: Example usage in dialog
 
 * flag 18 (0x12) is "Buzz Buzz in party" is referenced in the global "door refresh" script. (You can change this with the [on_refresh](https://starmen.net/pkhack/ccscript/Reference.html#c_on_refresh) command in ccscript.)
 * Many movement scripts check and set flags, which can be surprising since movement scripts are rather opaque. For example, Lier X. Aggerate in his basement has a bunch of movement scripts that set flags 0x20, 0x21, 0x132, and 0x133 as he runs around.
-* flag 73 is "beat Giygas" and referenced just about everywhere (changes music and lots of NPC scripts)
 * flag 146, "Runaway Five free from Topolla" is also referenced in the Clumsy Robot's death action
 
 ### Flags needed to get out of the game's intro
