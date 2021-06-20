@@ -4,24 +4,30 @@ When you first open up the map, you'll always be greeted by Tenda Village, as it
 
 At the bottom of the screen, you can choose from a bunch of tiles, 4x4 arrangements of minitiles. You can edit these arrangements or make new ones in the [Tile Editor](https://github.com/pk-hack/CoilSnake/wiki/Tile-Editor).
 
+Once you've selected one, you can place it on the map by left-clicking.
+
 ![The tile box](https://i.imgur.com/rltib9R.png)
 
 ## Useful shortcuts
 
+### Undo (Ctrl-Z)
+
+That's right, the map editor has undo support, an uncommon thing in hacking tools! It works just like you'd expect.
+
 ### Right-click
 
-Select a sector of the map. Once you've selected one, you can use the controls at the top to change which tileset it uses, the palette, and the [map_music.yml configuration](https://github.com/pk-hack/CoilSnake/wiki/Map-Music) that should be active for this part of the map.
+Use this to select a sector of the map. Once you've selected one, you can use the controls at the top to change which tileset it uses, the palette, and the [map_music.yml configuration](https://github.com/pk-hack/CoilSnake/wiki/Map-Music) that should be active for this part of the map.
 
 ![The sector controls](https://i.imgur.com/iaLvZyD.png)
 
-### Copy and Paste
-Use Ctrl-C and Ctrl-V to copy and paste these large sectors.
+### Copy and Paste (Ctrl-C and Ctrl-V
+This lets you copy and paste these large rectangular sectors.
 
 ### Preview
-Hold down the Control key and click on the map to see a preview of how things will look in-game.
+Hold down the **Control** key and click on the map to see a preview of how things will look in-game.
 
 ### Tile Eyedropper
-Hold down the Shift key and click on a tile in the map, and it'll be selected in the big box of tiles at the bottom of the screen. This behaves like an eyedropper tool in various art programs!
+Hold down the **Shift** key and click on a tile in the map, and it'll be selected in the big box of tiles at the bottom of the screen. This behaves like an eyedropper tool in various art programs!
 
 ## Coordinates
 At the bottom of the map editor, you can see coordinates for wherever your mouse is hovering.
