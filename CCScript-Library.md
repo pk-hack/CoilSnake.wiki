@@ -100,6 +100,10 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [Toggle-able run button](https://gist.github.com/tolmar/5ba0d264c4e4f9fbdf89f9957e584d9c) by jtolmar
 * Makes "Y" the run button, and adds an event flag that controls whether you run when the button is pressed, or run when it's not pressed. Unlike the standard run button patch, this one also leaves the skip sandwich flag alone. Useful if you're using the "repel sandwiches" patch above.
 
+### [Mute music flag](https://gist.github.com/tolmar/6e4b02ceba64d983451d290a17728cf1) by jtolmar
+* Adds an event flag to the game that mutes all music, but allows sound effects to play normally.
+* Unlike music_stop, this persists across doors, screen reloads, cutscene music playing, and battles.
+
 ### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
 * Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
 
