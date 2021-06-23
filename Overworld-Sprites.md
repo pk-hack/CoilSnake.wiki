@@ -7,7 +7,7 @@ _List of files and folders used:_
 
 ## Editing Sprites
 
-CoilSnake conveniently dumps all of the sprites in the game to PNGs that you can edit with any proper pixel art tool! (read: not MS Paint) The community reccomends [GraphicsGale](https://graphicsgale.com/us/) or [Aseprite](https://www.aseprite.org/).
+CoilSnake conveniently dumps all of the sprites in the game to PNGs that you can edit with any proper pixel art tool! The community reccomends [GraphicsGale](https://graphicsgale.com/us/) or [Aseprite](https://www.aseprite.org/).
 
 Photoshop supports indexed palettes and should work, people in the community have reported GIMP messing up sprite files in the past.
 
