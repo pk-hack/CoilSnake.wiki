@@ -1,4 +1,4 @@
-The pallette limitations on battle sprites are a lot less restrictive than overworld sprites - you can use ANY pallete as long as it's **15 colors + 1 transparent color**.
+The pallette limitations on battle sprites are a lot less restrictive than overworld sprites - you can use ANY pallete as long as it's **15 colors + 1 transparent color**. CoilSnake actually grabs the data from the PNG file this time!
 
 CoilSnake will use the the first color in the pallete as the transparent color, so make sure you don't use it for anything other than transparency! Note the distinctive bright green color in the below example.
 
