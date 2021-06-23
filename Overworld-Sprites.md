@@ -15,7 +15,7 @@ Let's take a look at Ness's sprite, `001.png`. This is what your screen should l
 
 Edit this sprite any way you like! If you're working on a playable character, be sure to add diagonal sprites! Note: NPCs don't have diagonal sprites.
 
-You just need to stick to the main palettes - you can't add any new colors because CoilSnake doesn't actually use the palette information in the PNG files themselves! Palette colors are defined in `sprite_group_palettes.yml`. Changing the color values in this file is a pain because if you do it, you have to modify _all_ the PNG files because it checks to see if there are any mismatches when you compile. (TODO: talk about how to more easily do this)
+You just need to stick to the main palettes - you can't add any new colors because CoilSnake doesn't actually use the palette information in the PNG files themselves! Palette colors are defined in `sprite_group_palettes.yml`. Changing the color values in this file is a pain because if you do it, you have to modify _all_ the PNG files because it checks to see if there are any mismatches when you compile. (TODO: talk about how to more easily do this. it probably deserves its own page tbh)
 
 ## Changing sprite dimensions
 TODO: document all the valid sizes
