@@ -7,9 +7,7 @@ _List of files and folders used:_
 
 ## Editing Sprites
 
-CoilSnake conveniently dumps all of the sprites in the game to PNGs that you can edit with any proper pixel art tool! The community reccomends [GraphicsGale](https://graphicsgale.com/us/) or [Aseprite](https://www.aseprite.org/).
-
-Photoshop supports indexed palettes and should work. People in the community have reported GIMP messing up sprite files in the past.
+CoilSnake conveniently dumps all of the sprites in the game to PNGs that you can edit with any proper pixel art tool! The community reccomends [GraphicsGale](https://graphicsgale.com/us/) or [Aseprite](https://www.aseprite.org/). If you have it, Photoshop supports indexed palettes and should work. People in the community have reported GIMP messing up sprite files in the past.
 
 Let's take a look at Ness's sprite, `001.png`. This is what your screen should look like:
 
