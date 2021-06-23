@@ -16,6 +16,7 @@
 * [[Logos]]
 * [[Fonts]]
 * [[Animations]]
+* [[Swirls]]
 
 ### Characters and Dialogue
 * [[NPCs]]
