@@ -12,7 +12,7 @@ Written guides on many different topics are in the sidebar to the right -->
 - [DataCrystal notes](http://datacrystal.romhacking.net/wiki/EarthBound)
 - [DataCrystal notes for EarthBound Beginnings](https://datacrystal.romhacking.net/wiki/Mother)
 - [SpriteGroup Palette Manipulator](https://forum.starmen.net/forum/Community/PKHack/SpriteGroup-Palette-Manipulator/first)
-
+- [Pixel Patterns (Useful for battle backgrounds.)](https://covorsorin.github.io/pixel-patterns/)
 ## Video tutorials
 In addition to the written tutorials, Gabbi aka Rickisthe1 has created a few videos if that's more your thing!
 
