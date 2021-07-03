@@ -25,7 +25,7 @@ Right-click on the newly placed door and edit it. You will then be greeted by a 
 
 ![Only Five Can Ladder](https://i.imgur.com/VDJhH8O.png)
 
-The Type dropdown contains all of the different kinds of unique forms this new Door can grow up to be. Let's select "**Door**."
+The Type dropdown contains all of the different kinds of unique forms this new Door can grow up to be. Let's select "Door."
 
 TODO: Explain what Stair/escalator direction does
 
@@ -41,6 +41,12 @@ Destination X and Destination Y indicate where the game will warp the player.
 
 Keep in mind that doors don't link to each other, they just warp the player to a location. If you're going to place a door, make sure to set the coordinates a few pixels in front of the map tile door, not directly on the map tile door. Otherwise, the player will be warped on the door which doesn't look right.
 
-TODO: Warp Style
+Warp Style
+- `0` - Cut to black, then fade in
+- `1` - Fade to black, then fade in
+- `2` - Fade to white, then fade in
+- `5` - Drop down
+- `7` - Same as 1, but play whatever sound is loaded in instrument slot `1C` at a high pitch, then a lower pitch. Usually this is the door sound.
+- `8` - Same as 7?
 
-- Someone document what all the valid warp styles are and put them here
+TODO: finish documenting this
