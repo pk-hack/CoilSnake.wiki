@@ -75,7 +75,7 @@ To keep track of syntax for all of these commands, use EBMusEd's Help menu, PK P
 
 Things like pitch bend last until you explicitly turn them OFF
 
-If you abuse the pitch bend commands, weird stuff happens like in the [underground/cave theme](https://youtu.be/Kwv5BFM5NqI).
+If you abuse the pitch bend commands, weird stuff happens like in the [underground/cave theme](https://youtu.be/C-TIZlhvcSw).
 
 Set echo information!
 
