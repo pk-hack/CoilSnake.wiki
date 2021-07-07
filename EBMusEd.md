@@ -30,7 +30,7 @@ The noise generator-based instruments don't work properly in the program itself,
 
 **Entering notes**
 
-The main way of entering notes is through the keyboard... The keys are divvied out like a piano, with white keys and black keys. When you press a key, it'll insert the corresponding note, but it won't give any auditory feedback. If you're used to doing things by ear and this infuriates you, try using [PK Piano](https://github.com/vince94/pkpiano), a program I made with this sort of thing in mind.
+The main way of entering notes is through the keyboard. The keys are divvied out like a piano, with white keys and black keys. When you press a key, it'll insert the corresponding note, but it won't give any auditory feedback. If you're used to doing things by ear and this infuriates you, try using [PK Piano](https://github.com/vince94/pkpiano), a program I made to solve this specific problem.
 
 **Note lengths**
 
