@@ -20,7 +20,7 @@ In addition to the written tutorials, Gabbi aka Rickisthe1 has created a few vid
 - [Sprite Editing](https://www.youtube.com/watch?v=1TnXc4Y3no0)
 - [Map Editing](https://www.youtube.com/watch?v=9_miFW20pA0)
 
-## Reccomneded emulators
+## Reccomended emulators
 - [snes9x](https://www.snes9x.com/downloads.php) (Tried & true)
 - [Mesen-S](https://www.mesen.ca/snes/download.php) (Has useful debugging features)
 - [bsnes-plus](http://bsnes.revenant1.net/) (Also has some debugging features)
