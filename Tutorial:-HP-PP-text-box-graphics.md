@@ -72,6 +72,7 @@ After that, you should go ahead and modify the letters to whatever it is you nee
 For example, in Spanish it would be "PV" for HP and "PP" stays the same.
 So we end up with something like this:
 
+(TODO: Replace the first two images, since tinypic has been shutdown)
 ![white_space](http://i58.tinypic.com/v6p892.jpg)![white_space](http://i58.tinypic.com/v6p892.jpg)![Window Graphics Arrangement](https://ssl-forum-files.fobby.net/forum_attachments/0040/1810/windowgraphics_hp-pp-fix.png)
 
 --------------------
