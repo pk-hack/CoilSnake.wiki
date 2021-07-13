@@ -62,6 +62,8 @@ The first digit (7) sets staccato, and the second digit (F) sets volume. If you'
 
 When using control codes in this program, **DO NOT USE** `00` as it will crash.
 
+You cannot have two note length codes in a row, or it will cause issues. Ex. `[18 7C][60]` will not work, it _needs_ to be combined into `[60 7C]`.
+
 This part isn't a technical explanation, but you might want to brush up on music theory, or practice making arrangements of things in other music programs to get _the feel_ for it. I've been through piano lessons in elementary school and choir in high school, but all anyone needs is practice! [OpenMPT](https://openmpt.org/) is pretty similar to EBMusEd in terms of layout, but it's much less obtuse, and a lot easier to have fun with, though the learning curve is still there.
 
 With enough practice, you too can be a ＳＯＵＮＤ   ＰＲＯＧＲＡＭ just like those folks in end credits sequences! 
