@@ -22,9 +22,9 @@ TODO: Screenshots and blurbs?
 - [Debug Menu Localization](http://www.romhacking.net/hacks/2644)
 
 ## Translations
-- Spanish
-- Brazillian Portugese
-- Italian
+- [Spanish](https://forum.starmen.net/forum/Community/PKHack/EarthBound-Spanish-translation/first)
+- [Brazillian Portugese](https://forum.starmen.net/forum/Community/PKHack/EarthBound-in-Brazilian-Portuguese/first)
+- [Italian](https://forum.starmen.net/forum/Games/Mother3FanTranslation/EarthBound-Italian-Translation-COMPLETED/first)
 
 ## Re-Localizations
 - [MaternalBound](https://forum.starmen.net/forum/Community/PKHack/WIP-MaternalBound-Uncensoring-Other-junk-hack/first)
