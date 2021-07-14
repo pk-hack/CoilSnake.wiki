@@ -6,15 +6,13 @@ Put links to the best CCScript creations here.
 Please upload them to [Gist](https://gist.github.com) using your GitHub account, and then edit this page and add the link.
 
 ## Essentials
-* Here are scripts you'll need for your hack.
-
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
 * Reference this in your ccs files to do ASM magic
 ### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
 * A collection of labels/shortcuts to various ASM functions in the ROM
 
 ## Expansion scripts
-* These will overwrite their `.yml` cousins and will allow you to add entries of whatever the table is for. (Exceptions are eb++ scripts.)
+These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
 
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * A version of EB++ that compliments the ebpp.ccs file. 
@@ -23,8 +21,10 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 
 ### [ebpp.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_std.ccs)
 * A group of useful commands, created with EB++
+
 ### [CCExpand](https://github.com/charasyn/CCExtend/) by cooprocks123e
 * Use this to write your own control codes in ASM
+
 ### [expand_flags.ccs](https://gist.github.com/charasyn/629e9fa8ed7d6bbb6fa90b2e7745530a) by cooprocks123e
 * Add more event flags (up to 0x8e8) to the game without including EB++
 
@@ -48,7 +48,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
 
 ## Convenience
-* Scripts to make editing properties more convenient.
+Scripts to make editing properties more convenient.
 
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
@@ -68,12 +68,15 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 
 ### [Font Changer](https://gist.github.com/ShadowOne333/d081d29731f421c9fd24be532bd9b91a) by D-Man
 * Modifies the CC_1F control code tree
-* This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder so that:
-	```[1F 30] = Normal Font
-	[1F 31] = Saturn Font
-	[1F 32] = Big Font
-	[1F 33] = Battle Font
-	[1F 34] = Small Font```
+* This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder.
+
+- Usage:
+  - `[1F 30] = Normal Font`
+  - `[1F 31] = Saturn Font`
+  - `[1F 32] = Big Font`
+  - `[1F 33] = Battle Font`
+  - `[1F 34] = Small Font`
+
 
 ### [Branching Dialogue System](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984)
 * An implementation of branching dialogue via EB++
@@ -91,11 +94,11 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
 
-## Added features
+## New Features
 * Scripts that bring something new that weren't originally in vanilla EarthBound.
 
-### [Repel sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
-* Makes it so the skip sandwich flag also turns off spawns. Because everyone and their Mother 2 uses a run patch these days, why not make the sandwich useful again.
+### [Repel Sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
+* Makes it so the Skip Sandwich flag also turns off spawns. Because everyone and their Mother 2 uses a run patch these days, why not make the sandwich useful?
 
 ### [Toggle-able run button](https://gist.github.com/tolmar/5ba0d264c4e4f9fbdf89f9957e584d9c) by jtolmar
 * Makes "Y" the run button, and adds an event flag that controls whether you run when the button is pressed, or run when it's not pressed. Unlike the standard run button patch, this one also leaves the skip sandwich flag alone. Useful if you're using the "repel sandwiches" patch above.
