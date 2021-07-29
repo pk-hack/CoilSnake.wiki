@@ -156,6 +156,10 @@ _Note - The following changes are required in order for this script to work prop
 * A collection of commands to deal with the names of playable character names and other strings character-by-character.
 * Effects include printing names slowly, making them randomly "corrupt" like in the final boss fight with the player name, and finding how long they are.
 
+### [Enable/Disable all NPCs](https://gist.github.com/charasyn/07cefcbea5827995a8b21828553095f3) by cooprocks123e
+* This is actually in the vanilla game but is not easily usable. This corrects that!
+* Requires asm65816, CCExpand and cc_asmcall. [Quick link to dependencies](https://github.com/charasyn/CCExtend/tree/main/quick-start).
+
 ## Experimental
 * These scripts are cool to experiment with!
 
