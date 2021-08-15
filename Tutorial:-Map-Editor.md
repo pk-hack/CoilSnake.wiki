@@ -20,14 +20,14 @@ Use this to select a sector of the map. Once you've selected one, you can use th
 
 ![The sector controls](https://i.imgur.com/iaLvZyD.png)
 
-### Copy and Paste (Ctrl-C and Ctrl-V
+### Shift-Click
+Hold down the **Shift** key and click on a tile in the map, and it'll be selected in the tile selector at the bottom of the screen. Think of it as the eyedropper tool in various art programs!
+
+### Copy and Paste (Ctrl-C and Ctrl-V)
 This lets you copy and paste these large rectangular sectors.
 
 ### Preview
 Hold down the **Control** key and click on the map to see a preview of how things will look in-game.
-
-### Tile Eyedropper
-Hold down the **Shift** key and click on a tile in the map, and it'll be selected in the big box of tiles at the bottom of the screen. This behaves like an eyedropper tool in various art programs!
 
 ## Coordinates
 At the bottom of the map editor, you can see coordinates for wherever your mouse is hovering.
