@@ -23,6 +23,8 @@ Use this to select a sector of the map. Once you've selected one, you can use th
 ### Shift-Click
 Hold down the **Shift** key and click on a tile in the map, and it'll be selected in the tile selector at the bottom of the screen. Think of it as the eyedropper tool in various art programs!
 
+Shift-Click is useful in quite a few parts of the map editor.
+
 ### Copy and Paste (Ctrl-C and Ctrl-V)
 This lets you copy and paste these large rectangular sectors.
 
