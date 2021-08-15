@@ -17,7 +17,9 @@ Now, look at the right-hand side of the window. That's a lot to take in, but her
 
 In order from left to right, there are three dropdowns for selecting which tileset you want to edit and palette attributes for it, some simple paint tools, two pixel editors (one for "foreground" and one for "background" -- pixels on the "foreground" layer will appear above sprites when the right collision value is applied, while pixels on the "background" layer will always appear behind sprites; the "copy" buttons allow you to copy the contents to and from either of the pixel editors), a palette editor (right click to change colors!), a place to input collision data (**TODO**: add a whole new page for all the collision values), and the place to edit the chunks themselves.
 
-Click a minitile, then click on the editor to add it. Right-click to apply horizontal flip, vertical flip, or both to minitiles in the editor. 
+**Click** a minitile, then click on the editor to add it. Right-click to apply horizontal flip, vertical flip, or both to minitiles in the editor. 
+
+**Shift-Click** on a minitile in the editor to select it in the tileset.
 
 You can go about this by either assembling the existing tiles in the tileset to make new chunks or by creating a mockup in a program like GraphicsGale and re-creating the palette and all of the tiles in the map editor. Drawing on graph paper to get ideas helps a lot too!
 ```
