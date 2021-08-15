@@ -11,9 +11,7 @@ EarthBound's game engine represents colission data with something called a _bitf
   00000001 = Layer 2 transparency
 ```
 
-Think of these bitflags like checkboxes. You can flip them on and off to mix and match different map properties!
-
-However, it's a bit of a pain to convert the binary number to hex. So here's a list of common numbers you'll see if you examine tiles in the Tile Editor:
+Think of these bitflags like checkboxes or switches. You can flip them on and off to mix and match different settings! It's a bit of a pain to convert the binary number to hex, though. Here's a handy list of hex numbers that you'll see if you examine tiles in the Tile Editor:
 
 ```
   00 = a walkable space
