@@ -1,6 +1,4 @@
-EarthBound's game engine represents colission data with something called a _bitflag_. This means that the data is stored as a binary 1 or 0, and the different bits that make up a single number _mean different things_.
-
-Here's what each bit does. (The first number here is the binary number, and the second one is the hex number that goes in the box.)
+EarthBound's game engine represents colission data with something called a _bitflag_. This means that the different bits that make up a single number _mean different things!_ Here's what each bit does. 
 
 ```
   10000000 = Solid
