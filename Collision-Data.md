@@ -11,7 +11,7 @@ EarthBound's game engine represents colission data with something called a _bitf
   00000001 = Layer 2 transparency
 ```
 
-Think of this number like a bunch of checkboxes, or a big collection of switches that make satisfying clicking sounds when you flip them. You can flip them on and off to mix and match different map settings. 
+Think of this number like a bunch of checkboxes, or a big box of switches that make satisfying clicking sounds when you flip them. You can flip them on and off to mix and match different map settings!
 
 However, it's a bit of a pain to convert the binary number to hex. Here's a handy list of hex numbers that you'll see if you examine tiles in the Tile Editor:
 
@@ -27,7 +27,9 @@ However, it's a bit of a pain to convert the binary number to hex. Here's a hand
   0d = same function as 01, only in the deep water context (deep water with foreground)
   0f = same as 03, only in the Deep Water context
   10 = ladder/stairs/rope. (Same deal as 90 I think when it comes to this.)
-  80 = non-walkable tile (Usually walls and structures. Messianic describes it as "solid and impassible")
-  82 = non-walkable tile a solid space you can interact with and talk to the sprite on the other side of it (used in desks and bars)
+  80 = non-walkable tile (Walls and structures. Messianic describes it as "solid and impassible")
+  82 = non-walkable tile (used in desks and bars - a solid space you can interact with and talk to the sprite on the other side of it)
   90 = door (a door won't work unless the minitile it's on has this collision value!)
 ```
+
+TODO: do some experimenting and word these in a better way
