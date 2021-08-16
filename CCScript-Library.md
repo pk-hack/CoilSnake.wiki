@@ -48,7 +48,6 @@ These scripts make it so you can add new entries to several tables! Please note 
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
 
 ## Convenience
-Scripts to make editing properties more convenient.
 
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
@@ -94,8 +93,7 @@ Scripts to make editing properties more convenient.
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
 
-## New Features
-* Scripts that bring something new that weren't originally in vanilla EarthBound.
+## New Gameplay Features
 
 ### [Repel Sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
 * Makes it so the Skip Sandwich flag also turns off spawns. Because everyone and their Mother 2 uses a run patch these days, why not make the sandwich useful?
@@ -117,7 +115,7 @@ Scripts to make editing properties more convenient.
 * Reworks the Y button to work like a Run Button in-game, similar to the Run Button in Mother 1/Mother 3.
 
 ### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
-* Lets you Use equippable items in the Goods menu to equip them
+* Lets you Use equippable items in the Goods menu to equip them, a la EarthBound Zero!
 
 ### [Colored Text](https://gist.github.com/PhoenixBound/79acfd7fc77736c8e37cfa22514f0ecc) by PhoenixBound
 * Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
@@ -161,7 +159,6 @@ _Note - The following changes are required in order for this script to work prop
 * Requires asm65816, CCExpand and cc_asmcall. [Quick link to dependencies](https://github.com/charasyn/CCExtend/tree/main/quick-start).
 
 ## Experimental
-* These scripts are cool to experiment with!
 
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
