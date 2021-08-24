@@ -151,3 +151,6 @@ EBMusEd displays the number you'll need to put into the Debug Menu in hex format
 Do you like how the echo sounds?
 
 Do you hear any signs of low Audio RAM? (instruments cutting out, unholy screeching, the SPC700 having a heart attack) If so, you probably used too much echo. This can also happen if too many samples are loaded at once, ~~but unless custom instrument packs become more commonplace, that probably won't ever be an issue~~ Now that custom instrument packs are indeed a reality, this is something to watch out for if you're messing with them.
+
+## Inaccessible Music
+It is now possible to edit inaccessible music normally thanks to Gabbi (Rickisthe1.) You can donwload the patch here: [EB_Inaccessible_Music_Patch](https://github.com/Rickisthe1/EB_Inaccessible_Music_Patch/releases/tag/v1.0)
