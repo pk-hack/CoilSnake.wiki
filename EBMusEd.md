@@ -97,6 +97,8 @@ Echo filter values and what they do:
 - 02 - low pass filter
 - 03 - band pass filter
 
+[Here's](https://github.com/loveemu/vgm-disasm/blob/master/snes/Nintendo/Earthbound.s#L1304) these four values in the loveemu disassembly.
+
 ## Saving your changes
 TODO: explain the SPC Packs tab and how all of that works
 
