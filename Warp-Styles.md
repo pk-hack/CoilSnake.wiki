@@ -37,4 +37,4 @@ You can use warp styles in [Doors](https://github.com/pk-hack/CoilSnake/wiki/Tut
 - `32` - Ghost Tunnel 2
 - `33` - Hole 2
 
-TODO: document which instrument pack slot the sounds are - I bet there are so many alternates to account for the door sound effect being in different indexes in the Sample Directory.
+TODO: document which patch the sound effects play from - I bet there are so many alternates to account for the door sound effect being in different indexes in the Sample Directory, depending on which song is playing.
