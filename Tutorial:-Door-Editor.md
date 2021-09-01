@@ -41,4 +41,4 @@ Destination X and Destination Y indicate where the game will warp the player.
 
 Keep in mind that doors don't link to each other, they just warp the player to a location. If you're going to place a door, make sure to set the coordinates a few pixels in front of the map tile door, not directly on the map tile door. Otherwise, the player will be warped on the door which doesn't look right.
 
-Warp Styles - Check this page for a complete list (link)
+Warp Styles - [Check this page](https://github.com/pk-hack/CoilSnake/wiki/Warp-Styles) for a complete list!
