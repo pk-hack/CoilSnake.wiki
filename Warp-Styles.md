@@ -34,7 +34,7 @@ You can use warp styles in [Doors](https://github.com/pk-hack/CoilSnake/wiki/Tut
 - `29` - Standard Door (White, slow)
 - `30` - Standard Door (White, slow, with sound)
 - `31` - Ghost Tunnel
-- `32` - Ghost Tunnel2
+- `32` - Ghost Tunnel 2
 - `33` - Hole 2
 
 TODO: document which instrument pack slot the sounds are - I bet there are so many alternates to account for the door sound effect being in different indexes in the Sample Directory.
