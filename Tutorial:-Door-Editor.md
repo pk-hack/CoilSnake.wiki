@@ -41,12 +41,4 @@ Destination X and Destination Y indicate where the game will warp the player.
 
 Keep in mind that doors don't link to each other, they just warp the player to a location. If you're going to place a door, make sure to set the coordinates a few pixels in front of the map tile door, not directly on the map tile door. Otherwise, the player will be warped on the door which doesn't look right.
 
-Warp Style
-- `0` - Cut to black, then fade in
-- `1` - Fade to black, then fade in
-- `2` - Fade to white, then fade in
-- `5` - Drop down
-- `7` - Same as 1, but play whatever sound is loaded in instrument slot `1C` at a high pitch, then a lower pitch. Usually this is the door sound.
-- `8` - Same as 7?
-
-TODO: finish documenting this
+Warp Styles - Check this page for a complete list (link)
