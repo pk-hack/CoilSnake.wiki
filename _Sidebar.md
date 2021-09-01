@@ -42,6 +42,7 @@
    * [[Adding Map Palettes]]
 * [[Map Editor | Tutorial: Map Editor]]
 * [[Doors | Tutorial: Door Editor]]
+* [[Warp Styles]]
 * [[Enemy Placement | Tutorial: Enemy Editor]]
 * [[Hotspots | Tutorial: Hotspot Editor]]
 
