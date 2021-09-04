@@ -14,20 +14,6 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
 
-### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
-* EB++ does various things:
-  - adds more event flags to the game
-  - create sprite with movement script pointer, and similar commands
-  - a "window title" command that might erase your save
-  - a whole bunch of pseudo-registers for doing basically ASM programming but it's actually CCScript
-  - asmcall
-* This file compliments the `ebpp.ccs` file below. It contains all the commands that make it work.
-
-### [ebpp](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_std.ccs)
-* `ebpp` _defines_ all the commands that are in EB++ (the disassembly above) so you can actually use them. It might be a good idea for the community to merge these two files in the future.
-* `ebpp_mem` creates a system for storing data using a heap data structure using those pseudo-registers, for if you want to start trying to write C++ code for fake ASM but it's actually CCScript
-* `ebpp_std` creates more functions that would be useful for trying to write C++ code for fake ASM but it's actually CCScript, and a random number generator for that system
-
 ### [CCExpand](https://github.com/charasyn/CCExtend/) by cooprocks123e
 * Use this to write your own control codes in ASM
 
@@ -52,6 +38,20 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Extended Playable Char GFX Table](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
 * The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
+
+### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
+* EB++ does various things:
+  - adds more event flags to the game
+  - create sprite with movement script pointer, and similar commands
+  - a "window title" command that might erase your save
+  - a whole bunch of pseudo-registers for doing basically ASM programming but it's actually CCScript
+  - asmcall
+* This file compliments the `ebpp.ccs` file below. It contains all the commands that make it work.
+
+### [ebpp](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_std.ccs)
+* `ebpp` _defines_ all the commands that are in EB++ (the disassembly above) so you can actually use them. It might be a good idea for the community to merge these two files in the future.
+* `ebpp_mem` creates a system for storing data using a heap data structure using those pseudo-registers, for if you want to start trying to write C++ code for fake ASM but it's actually CCScript
+* `ebpp_std` creates more functions that would be useful for trying to write C++ code for fake ASM but it's actually CCScript, and a random number generator for that system
 
 ## Convenience
 
