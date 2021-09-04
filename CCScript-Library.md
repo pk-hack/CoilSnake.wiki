@@ -22,11 +22,11 @@ These scripts make it so you can add new entries to several tables! Please note 
   - a whole bunch of pseudo-registers for doing basically ASM programming but it's actually CCScript
   - asmcall
 * This file compliments the `ebpp.ccs` file below. It contains all the commands that make it work.
-* ebpp_mem creates a system for storing data using a heap data structure using those pseudo-registers, for if you want to start trying to write C++ code for fake ASM but it's actually CCScript
-* ebpp_std creates more functions that would be useful for trying to write C++ code for fake ASM but it's actually CCScript, and a random number generator for that system
 
 ### [ebpp.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp.ccs), [ebpp_mem.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_mem.ccs), and [ebpp_std.ccs](https://github.com/pk-hack/mobile-sprout/blob/master/lib/ebpp_std.ccs)
-* This file _defines_ all the commands that are in EB++ so you can actually use them. It might be a good idea for the community to merge these two files in the future.
+* `ebpp` _defines_ all the commands that are in EB++ (the disassembly above) so you can actually use them. It might be a good idea for the community to merge these two files in the future.
+* `ebpp_mem` creates a system for storing data using a heap data structure using those pseudo-registers, for if you want to start trying to write C++ code for fake ASM but it's actually CCScript
+* `ebpp_std` creates more functions that would be useful for trying to write C++ code for fake ASM but it's actually CCScript, and a random number generator for that system
 
 ### [CCExpand](https://github.com/charasyn/CCExtend/) by cooprocks123e
 * Use this to write your own control codes in ASM
