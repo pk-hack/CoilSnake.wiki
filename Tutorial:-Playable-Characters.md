@@ -34,8 +34,3 @@ There are four distinct files which control the way characters level up.
 property of unknown purpose (appropriately enough, labeled `Unknown`). The numbers specified in `Items Posessed` are defined in `item_configuration_table.yml`.
 
 Finally, `playable_char_gfx_table.yml` is in various ways analogous in purpose to `npc_config_table.yml` in that it ties the characters with their sprite groups. `Dead Sprite Group` specifies the sprite group to use when one of the characters dies, and so on with all the other properties (once again, there is an `Unknown` property).
-
-## Conclusion
-With the ability to completely customize the main playable characters, you can potentially completely
-remake the game, each character coming from a different place, having a different personality and even a
-different appearance! It's all up to you.
