@@ -1,5 +1,3 @@
-# PSI Abilities
-
 What would our heroes do without PSI abilities? Ness, Paula, <s>Jeff</s>, Poo... each has their own distinct
 set of PSI powers. And wouldn't you know it, CoilSnake lets you customize them... to some extent. For
 one thing, there is, as of this writing, no support for PSI animations.
@@ -105,8 +103,3 @@ Now the attack will say "MXN" instead of "PSI".
 * 0x7E = N
 
 Refer to the [Modifying Game Fonts](https://github.com/mrtenda/CoilSnake/wiki/Tutorial%3A-Modifying-Game-Fonts) section for further details!
-
-## Conclusion
-
-You can now configure PSI abilities for each character, but how can you actually set the action it will
-have on your party or its enemies? Read the next chapter for information on... battle actions!
