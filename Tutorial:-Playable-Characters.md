@@ -2,7 +2,7 @@
 
 What is an RPG without a character to control?
 
-Probably either a very terrible or a very innovative game. But we digress.
+Probably either a very terrible or a very innovative game. Or both. But we digress.
 
 Playable characters are handled differently from NPCs, and have different, more fleshed-out
 properties assigned to them. Customizing them can produce highly interesting results. However, like
