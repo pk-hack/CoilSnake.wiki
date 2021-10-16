@@ -18,7 +18,8 @@ Edit this sprite any way you like! If you're working on a playable character, be
 You just need to stick to the main palettes - you can't add any new colors because CoilSnake doesn't actually use the palette information in the PNG files themselves! Palette colors are defined in `sprite_group_palettes.yml`. Changing the color values in this file is a pain because if you do it, you have to modify _all_ the PNG files because it checks to see if there are any mismatches when you compile. (TODO: talk about how to more easily do this. it probably deserves its own page tbh)
 
 ## Changing sprite dimensions
-TODO: document all the valid sizes
+
+Valid canvas sizes are `(16x16)`, `(24x16)`, `(32x16)`, `(48x16)`, `(16x24)`, `(16x32)`, `(24x24)`, `(16x32)`, `(32x32)`, `(48x32)`, `(24x40)`, `(16x48)`, `(32x48)`, `(48x48)`, `(64x48)`, `(64x64)`, and `(64x80)`.
 
 Let's try making Ness's sprite taller! To save some time, we'll use a different sprite that already exists, like this tree in a pot!
 
