@@ -39,6 +39,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
 
+### [Extended Window Table](https://gist.github.com/charasyn/26027b350fd9dd84c0420f7de469c616) by cooprocks123e
+* Normally, there are 53 different window types in the game, with different locations and sizes on screen.
+* This expands it so that there can now be 106 different window types.
+* No longer will you have to overwrite a pre-existing window type!
+
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * EB++ does various things:
   - adds more event flags to the game
