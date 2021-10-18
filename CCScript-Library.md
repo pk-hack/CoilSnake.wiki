@@ -107,6 +107,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
 
+### [Custom Text Windows](https://gist.github.com/charasyn/994cd5a5ea4f0f90c7880288514027fe) by cooprocks123e
+* This script allows you to set the window size and position from CCScript when creating a window.
+* Requires the [extended window table](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#extended-window-table-by-cooprocks123e) from above.
+
 ## New Gameplay Features
 
 ### [Repel Sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
