@@ -110,6 +110,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Custom Text Windows](https://gist.github.com/charasyn/994cd5a5ea4f0f90c7880288514027fe) by cooprocks123e
 * This script allows you to set the window size and position from CCScript when creating a window.
 * Requires the [extended window table](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#extended-window-table-by-cooprocks123e) from above.
+* If you don't want to expand the text window table, you can use [this version](https://gist.github.com/charasyn/64cecb2634c6420d14eabca4a7da6b09).
 
 ## New Gameplay Features
 
