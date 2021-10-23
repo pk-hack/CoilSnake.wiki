@@ -25,10 +25,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Please note: This script overwrites the `battle_action_table.yml` file in your project folder.
 * Special thanks to **the_kirby** for finding all of this table's ASM addresses.
 
-### [Extended PSI Ability Table](https://gist.github.com/D-Programming-Man/0cefeecebe037ed1d440c73bad1c4df2) by D-Man
-* The game normally has 52 PSI Abilities, but this script lets you add even more (in addition to editing the existing ones).
-* Please note: This script overwrites the `psi_ability_table.yml` file in your project folder.
-* Special thanks to **the_kirby** for finding all of this table's ASM addresses.
+### [Extended Movement Script Table](https://gist.github.com/CataLatas/76700c2781bcfade26953ef4cc827862) by Catador
+* The game normally has 895 movement scripts, but this script lets you add even more.
+* This script defines commands for creating custom movement scripts from scratch, with a syntax _vaguely_ resembling ASM.
+* This includes a big documentation detailing every "instruction", along with useful concepts like callbacks, tasks, variables and the "result" register. It also includes 3 fairly simple example movement scripts that you can use as a starting point to build more complex, custom ones.
+* Please note: Movement scripts are very different from CCScript and ASM (even though their syntax is _vaguely_ similar to ASM). For this reason, it might take time until you get used to writing custom scripts without causing a catastrophe (i.e., a crash).
 
 ### [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) by PhoenixBound & ShadowOne333
 * The game normally only uses 4 rows of characters in the Naming screens for both the beginning of the game and the Player's name, and the 5th one for switching between capital and small. With this script, you can now have an additional 5th row, and the CAPITAL/small row will be the 6th one, just above "Don't care".
@@ -38,6 +39,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Extended Playable Char GFX Table](https://gist.github.com/D-Programming-Man/9d0561fb438d8279e8e3bec1b1a6ecae) by D-Man
 * The game normally only supports 17 sprites for playable characters, but this extends that table to allow for more!
 * This script was created to implement having alternate sprites that give all four party members new costumes, enabled and disabled via event flags.
+
+### [Extended PSI Ability Table](https://gist.github.com/D-Programming-Man/0cefeecebe037ed1d440c73bad1c4df2) by D-Man
+* The game normally has 52 PSI Abilities, but this script lets you add even more (in addition to editing the existing ones).
+* Please note: This script overwrites the `psi_ability_table.yml` file in your project folder.
+* Special thanks to **the_kirby** for finding all of this table's ASM addresses.
 
 ### [Extended Window Table](https://gist.github.com/charasyn/26027b350fd9dd84c0420f7de469c616) by cooprocks123e
 * Normally, there are 53 different window types in the game, with different locations and sizes on screen.
