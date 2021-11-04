@@ -191,7 +191,6 @@ _Note - The following changes are required in order for this script to work prop
 * Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
 
 ## Debugging and bug fixes
-* Scripts for debugging and fixing bugs.
 
 ### Y Button Spawn Control Patch by Chaz
 * This tiny patch puts control of all enemy spawn plates on your Y Button. When the Y Button is not held, all spawn plates are treated as 0%. If the Y Button _is_ held, all plates are treated as 100%. 
