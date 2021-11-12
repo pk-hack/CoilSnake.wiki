@@ -118,6 +118,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Requires the [extended window table](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#extended-window-table-by-cooprocks123e) from above.
 * If you don't want to expand the text window table, you can use [this version](https://gist.github.com/charasyn/64cecb2634c6420d14eabca4a7da6b09).
 
+### [Lucky Sandwich Revamp](https://gist.github.com/Messianic/6be11a574e30989874b0fcd24d935674)
+* This script frees up 5 items slots that were formerly taken up by Lucky Sandwiches.
+* When buying a Lucky Sandwich in shop, the game would randomly give you one of 6 identically named Lucky Sandwiches, each one having a different effect! This script allows you to have ONE Lucky Sandwich item with the same 6 effects randomly chosen AFTER you use it!
+
 ## New Gameplay Features
 
 ### [Repel Sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
