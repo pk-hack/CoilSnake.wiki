@@ -10,6 +10,7 @@ TODO: Screenshots and blurbs?
 - [Shaw is Missing](https://forum.starmen.net/forum/Community/PKHack/Shaw-is-Missing-A-Mother-Tensei-side-hack/first)
 - [Holiday Hex](https://www.romhacking.net/hacks/1879/)
 - [Hallow's End](https://www.romhacking.net/hacks/1876/)
+- [The Mysterious Mine](https://forum.starmen.net/forum/Community/PKHack/The-Mysterious-Mine-Bouncin-Back-Edition/first)
 - [Radiation's Halloween Hack - Bad Fur Day Edition](https://www.romhacking.net/hacks/1882)
 - [Arn's Winter Quest](http://www.romhacking.net/hacks/37)
 - [Hat Quest](https://www.romhacking.net/hacks/1875/)
