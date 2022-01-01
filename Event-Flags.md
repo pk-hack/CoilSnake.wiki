@@ -2,7 +2,7 @@ Flags are a collection of on-off switches the game stores to your save file to m
 
 Most flags don't have any inherent meaning in the game's engine (see below for exceptions), they just mean however the script uses them. A collection of how the original game uses flags is [listed on Data Crystal](https://datacrystal.romhacking.net/wiki/EarthBound:Flags). These are in little-endian format, so when it says "2B 01 = Eraser Statue in Stonehenge Base," that's flag 0x012B = 299 (you can convert hex to decimal by searching "0x12B to decimal" in most search engines).
 
-Several of the yml files that Coil Snake produces use flag controls:
+Several of the yml files that CoilSnake produces use flag controls:
 * enemy_groups.yml has "Fear Event Flag" which controls when enemies run away from you
 * map_changes.yml has an Event Flag that controls when the map change happens. You can add 0x8000 to instead have the change apply when the flag is unset.
 * map_doors.yml has an Event Flag that controls when the door is impassible. If the specified flag is set, you can't use the door. You can add 0x8000 to instead make the door impassible when unset. Unfortunately, Coil Snake dumps these flags in decimal, so they instead have added 32768, which is a lot harder to read.
@@ -14,11 +14,97 @@ Several of the yml files that Coil Snake produces use flag controls:
 * psi_teleport_dest_table.yml has an Event Flag that controls whether that teleport destination is available
 * telephone_contacts_table.yml has an Event Flag that controls whether that contact appears when you use a phone. (Ness's phone unsets some of these flags, and his door sets them back.)
 
-TODO: Talk about making a flags.ccs file to reduce confusion
+## Organizing your flags
+If you're making a hack, you'll definitely need to use event flags to keep track of what happens in your story. As Plok will tell you, it's always good to keep track of your flags! It can be tough to use them solely as hex numbers, but thankfully, there's a way to define helpful, descriptive names for each and every one you need!
 
-TODO: Example usage in dialog
+In any ccscript file, you can do the following:
+```define saturnIsInYourParty = flag 0x1D```
 
-## Noteworthy flags
+This means that in that ccscript file, you can say `set(saturnIsInYourParty)` instead of `set(0x1D)`! This is extremely helpful...but what if I told you we can do _even better?_
+
+Create a file in your ccscript folder called `flags.ccs`. In this file, define a bunch of flags like this:
+```
+define disable_enemies =        flag 11 //This is from the vanilla game, use it to turn encounters on and off
+define normal_winters_music =   flag 544 //this is also from the vanilla game
+define jeff_visible =           flag 0x15d //turn on and off the new NPC in Snow Wood
+define maxwellConvo_1 =         flag 0x1F //set after you've heard his first message
+define maxwellConvo_2 =         flag 0x20 //set after you've heard his second message
+define jeff_in_party =          flag 0x1D //Use this for dialogue differences depending on if you decide to rescue him later in the story or not
+define photo1_viewed =          flag 0x19
+define photo2_viewed =          flag 0x1A
+define photo3_viewed =          flag 0x1B
+define darkroom =               flag 0x1C //TODO: use this to determine if you can leave the chem lab while you're developing film
+define saturnIsInYourParty =    flag 0x1D
+define bossFight1Finished =     flag 0x1E //Use this to prevent the player from beating the first boss, walk away, walk back, and trigger the fight again
+//Put more flags here as needed!
+
+command initialize //run this when the game initializes!
+  set(flags.jeff_visible)
+  unset(flags.jeff_in_party)
+  unset(flags.maxwellConvo_1)
+  unset(flags.maxwellConvo_2)
+  unset(flags.photo1_viewed)
+  unset(flags.photo2_viewed)
+  unset(flags.photo3_viewed)
+  unset(flags.bossFight1Finished)
+  unset(flags.saturnIsInYourParty)
+  set(flags.normal_winters_music)
+  //Put more flags here as needed!
+  eob
+```
+
+Notice how I include helpful comments to remind myself what each of these are for. The `initialize` command sets each flag to what it's supposed to be set to at the start of the game, and is meant to be called during my new `newgame_startup()` block! **(TODO: Link to a part of this tutorial that covers what this command does)**
+
+When you define a flag, it only works within the context of the ccscript file it's in. But if you do it like _this_, you can use all of your flags in every ccscript file! All you have to do is refer to it as `flags.[insert what you named the flag here]`. 
+
+Here's an example from a single dialogue tree:
+
+```
+Maxwell:
+  //TODO: organize this better?? I'd prefer if these if statements could be checked in order
+  if flags.maxwellConvo_2 goto(Maxwell_ConfusedChara) //have him say the third message if you've seen the first two
+  
+  if not flags.maxwellConvo_1 //display the first line of dialogue
+  {
+    set(flags.maxwellConvo_1)
+    "@Oh, {name(1)} and {name(3)}. You startled me!" next
+    "@Are you here to work on chemistry homework?" next
+    "@Oh, just film. That's cool." end
+  }
+  else
+  {
+    //display the second line of dialogue
+    set(flags.maxwellConvo_2)
+    "@It's for the school paper, right?" end
+  }
+
+Maxwell_ConfusedChara:
+  //This is the third line of dialogue. It's a hint on what the player's supposed to Check in this room
+  "@Uh, what's with that look on your face?" next
+  "@It's like you've never developed film before." next
+  "@...Maybe you're just tired from staying up last night." next
+  "@Well, I'm no expert..." next
+  "  ...but it probably has to do with those chemicals on the table there." next
+  "@I'm sure you'll feel better after you get warmed up." end
+```
+
+And here's an example of an npc_config_table entry!
+
+```
+1279:
+  Direction: down
+  Event Flag: 0x15d
+  Movement: 8
+  Show Sprite: when event flag set
+  Sprite: 3
+  Text Pointer 1: oldtext.JeffJoinText
+  Text Pointer 2: $0
+  Type: person
+```
+
+As you can see, the `Event Flag` field here can only accept numbers, at least in the current version... But elsewhere, notice how I'm referring to flags using their descriptive names from `flags.ccs`! This technique can be a real game-changer.
+
+## Noteworthy flags from the vanilla game
 
 ### Flags with hard-coded engine-level effects
 
