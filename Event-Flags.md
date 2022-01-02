@@ -1,6 +1,6 @@
 Flags are a collection of on-off switches the game stores to your save file to mark plot progress, presents opened, and things of that nature. You can set or unset them, and the game will remember the last of these you did. They all start out unset.
 
-Most flags don't have any inherent meaning in the game's engine (see below for exceptions), they just mean however the script uses them. A collection of how the original game uses flags is [listed on Data Crystal](https://datacrystal.romhacking.net/wiki/EarthBound:Flags). These are in little-endian format, so when it says "2B 01 = Eraser Statue in Stonehenge Base," that's flag 0x012B = 299 (you can convert hex to decimal by searching "0x12B to decimal" in most search engines).
+Most flags don't have any inherent meaning in the game's engine (see below for exceptions), they just mean however the script uses them. A collection of how the original game uses flags is [listed on Data Crystal](https://datacrystal.romhacking.net/wiki/EarthBound:Flags). 
 
 Several of the yml files that CoilSnake produces use flag controls:
 * enemy_groups.yml has "Fear Event Flag" which controls when enemies run away from you
