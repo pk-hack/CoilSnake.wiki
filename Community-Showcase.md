@@ -33,5 +33,5 @@ TODO: Screenshots and blurbs?
 ## Ongoing
 - [The Mother 1 Remake Hack](https://forum.starmen.net/forum/Community/PKHack/Mother-Remake/first)
 - [⌞ M o t h e r T e n s e i ⌝](https://forum.starmen.net/forum/Community/PKHack/M-o-t-h-e-r-T-e-n-s-e-i/2234681)
-- [Fuzzy Pickles Beginnings](https://forum.starmen.net/forum/Community/PKHack/Fuzzy-Pickles-Beginnings/first)
+- [MOTHER: Photographic Beginnings](https://forum.starmen.net/forum/Community/PKHack/Fuzzy-Pickles-Beginnings/first)
 - [Hebrew Translation](https://forum.starmen.net/forum/Community/PKHack/EarthBound-Hebrew-Translation-WIP/2236662)
