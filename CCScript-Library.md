@@ -134,9 +134,6 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Adds an event flag to the game that mutes all music, but allows sound effects to play normally.
 * Unlike music_stop, this persists across doors, screen reloads, cutscene music playing, and battles.
 
-### [Make Enemies Float](https://gist.github.com/D-Programming-Man/3cc8982cb398534fb814024f5694c0b7) by D-Man
-* Adds a new type of status effect (only for enemies) that makes them float in mid-air. Now you can have Final Fantasy type of enemies that float!
-
 ### [Blue Magic with Level Ups](https://gist.github.com/ShadowOne333/38c184c39014ec19843805996f84acff)
 * Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
 
@@ -154,8 +151,9 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
 * NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
 
-### [Animate Enemy](https://gist.github.com/D-Programming-Man/a8c9207057793c41d84e60f2b85d5894) by D-Man
-* Allows the animation of an enemy (one enemy only). Could be possible for two, but you would need to modify this code.
+### [Animating and Floating Enemy Battle Sprites](https://github.com/D-Programming-Man/Battle-Hack-Scripts) by D-Man
+* This repo contains scripts to animate enemy battle sprites as well as making them float, if you want to.
+* Contains a folder with template images on how the enemy sprite animation flows.
 
 ### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man
 * [Original/Old script](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/2040050) made by The Kirby
