@@ -66,9 +66,6 @@ These scripts make it so you can add new entries to several tables! Please note 
 
 ## Convenience
 
-### [Edit Coffee Sequence](https://gist.github.com/Rickisthe1/7eb318a0044d0f36687764938345ebc8) by Gabbi (Riskisthe1)
-* This script allows you to edit the coffee sequence.
-
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
 
