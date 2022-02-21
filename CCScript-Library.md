@@ -68,6 +68,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 
 ### [Ultimate Debug Menu 1.0](https://gist.github.com/Rickisthe1/0a0a92be322c03a0e7c236f48447e71d) by Gabbi (Rickisthe1)
 * A much more efficient debug menu compared to EarthBound's vanilla debug menu. (More will be implemented in future versions.)
+* Requires cooprocks123e's [expand_text_windows.ccs](https://gist.github.com/charasyn/26027b350fd9dd84c0420f7de469c616).
 
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
