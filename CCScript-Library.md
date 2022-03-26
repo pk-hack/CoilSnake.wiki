@@ -193,6 +193,10 @@ _Note - The following changes are required in order for this script to work prop
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
 * Some files are required to be in the same directory as the game for it to work. You can get them [here](http://bszelda.zeldalegends.net/stuff/Con/eb_msu_patch.zip).
 
+### [Max hp modifier](https://gist.github.com/Romualdo666/7d714f39ab2603f708c35a2ebce2e096) by Romualdo666
+* Finally an easy way to modify main character's max hp!
+* You can modify them to your liking. (Note that if you put a very huge number, there might be some crashes)
+
 ## Debugging and bug fixes
 
 ### Y Button Spawn Control Patch by Chaz
