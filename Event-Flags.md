@@ -143,5 +143,6 @@ unset (flag 0x5F ) // Makes phones work (might already be unset)
 set (flag 0x62) // Makes Ness's phone specifically work
 set (flag 0xC7) // Know how to call Ness's dad
 set (flag 0xC8) // Know how to call Ness's mom
+set (flag 0xB) // Turns on random enemy spawns
 ```
 
