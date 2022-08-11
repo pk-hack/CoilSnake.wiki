@@ -199,7 +199,7 @@ _Note - The following changes are required in order for this script to work prop
 * You can modify them to your liking. (Note that if you put a very huge number, there might be some crashes)
 
 ### [Autosave feature](https://gist.github.com/Supremekirb/e6c719f0301062b746521d56b86da339) by SupremeKirb
-* A simple script which saves the game every time you go through a door or otherwise refresh the screen
+* A simple script which saves the game every time you go through a door or other warp.
 * Includes the ability to disable it by setting a flag
 * Will still run the original refresh script (which only serves to spawn the Buzz Buzz sprite if he is with you)
 
