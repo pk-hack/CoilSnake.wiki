@@ -126,6 +126,9 @@ These scripts make it so you can add new entries to several tables! Please note 
 
 ## New Gameplay Features
 
+### [Checkable People](https://gist.github.com/tolmar/f56d9db4222afcc9d18f9d3adbc9b854) by JTolmar
+* Makes it so specific NPCs can be both "check"ed and "talk to"ed.
+
 ### [Repel Sandwiches](https://gist.github.com/tolmar/c51c6f6449e0aaa4f469a5defcbd4b04) by jtolmar
 * Makes it so the Skip Sandwich flag also turns off spawns. Because everyone and their Mother 2 uses a run patch these days, why not make the sandwich useful?
 
