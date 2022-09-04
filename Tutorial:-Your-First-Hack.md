@@ -34,6 +34,10 @@ Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how
 
 A video walkthrough of these steps can be found [here](https://youtu.be/qxIq2JK-4Ms).
 
+## Editing files
+
+Most of the files in your CoilSnake project will be some sort of text file (.yml, .ccs). You'll need a text editor to edit these. While you can use Notepad, Notepad is awful, and it's worth installing a programmer-focused text editor like Notepad++. Don't use a document editor like Word; it's not designed for this and you'll have a really bad time.
+
 ## Replacing a NPC
 
 All NPCs are configured in `npc_config_table.yml`, and are identified by their ID number. You can't add brand-new entries to this table, though, so we'll need to modify an existing one. In the map editor (more on this later), creating "new NPCs" just makes new references to these table entries.
