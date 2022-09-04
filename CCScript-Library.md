@@ -11,7 +11,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
 * A collection of labels/shortcuts to various ASM functions in the ROM
 ### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/tolmar/f89e6451c3db97b75554f21184589c8d) by JTolmar
-* If you're using Notepad++, this adds syntax highlighting for .ccs files to it.
+* If you're using Notepad++, this adds syntax highlighting for .ccs files to it. Add it from Language -> User Defined Language -> Open User Defined Language folder.
 
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
