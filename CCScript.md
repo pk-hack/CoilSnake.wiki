@@ -1,12 +1,49 @@
-Control Code Script, or CCScript, is an amazing programming language made specifically for EarthBound hacking. You can use any text editor you prefer, but many people in the scene have been known to reccomend Notepad++.
+Control Code Script, or CCScript, is an amazing programming language made specifically for EarthBound hacking. You can use any text editor you prefer, but many people in the scene have been known to recommend [Notepad++](https://notepad-plus-plus.org/). Notepad++ also comes with the handy benefit of user-defined syntax highlighting, of which a CCS syntax highlights file has been made and is available on the [CCScript Library page.](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library)
 
-You can find a list of all of its commands here: [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
+You can find a list of all of its commands here: [CCScript Command Reference,](https://starmen.net/pkhack/ccscript/Reference.html) and documentation on the language itself (and some additional handy tidbits) here: [CCscript Language Reference.](https://starmen.net/pkhack/ccscript/CCScript.html)
 
-Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCScript Library]]!
+Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCScript Library]]! To add these to your project, simply navigate to the `ccscript` folder, create a blank text file, and rename it to \<name\>.ccs and paste the stuff right in. (You may need to enable file extensions first. On Windows, it's under the View tab of File Explorer.)
 
 ## Adding new text to the game
-CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text.
+CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Here is an example of what your text may look like:
+```
+BrandNewNPC:
+    "@Hello {name(1)}!" next
+    "@It's good to see you." end
+```
 
+Let's break down what's going on here. First, you will need to surround your dialogue in quotation marks to tell the game that it shouldn't be interpreted as commands. The `@` character simply prints the bullet point (•) which EarthBound uses at the start of sentences.
+
+`{name(1)}` prints Ness's name, as defined by the player on the naming screen. Since `name()` is usually a command and thus can only be used outside of quotation marks, we place it inside curly braces (Commands outside of quotation marks do not need curly braces.) See the CCScript reference linked above for more commands.
+
+`next` displays the blinking triangle in the bottom right, and waits for a player input. When it receives one, it will begin printing the following text on a new line.
+
+`end` is the most vital thing to remember in your dialogue. Without it, the game does not know to stop looking for text to parse and will read into other parts of data, such as other dialogue you have written or even garbled junk. The command waits for a player input, and then closes all text boxes (Identical to `wait eob`.)
+
+Lastly, `BrandNewNPC` is the label for this piece of text. This is what you will want to put in the `Text pointer 1:` field of your NPC entries in `NPC_config_table.yml`. You can also use it with the `goto(label)` and `call(label)` commands, as well as in control codes with `{long(label)}` and anywhere else where you need to call it.
+
+## Menus
+Selection menus can be managed with CCScript as well. There are control codes for them, but this method is much easier. Here is an example:
+
+```
+"@Do you like EarthBound?" next
+menu{
+
+    "Yes": {goto(sayYes)}
+    default "No": {goto(sayNo)}
+}
+```
+
+Start a menu with `menu{`. You can then add options to this menu with `"Option text": { }` (Replace Option text with what you want the options to say.) Inside the curly braces of your options, you can write CCScript as normal, but it's much neater to use `goto()`s. You can write multiple lines of text, just don't forget the end curly brace. Lastly, close off the entire menu function with another `}`.
+
+Additionally, `default` can be used to specify what text should be printed if the player presses B. If no default option is specified, the game will continue printing whatever text comes after the menu option.
+
+## Control codes
+Control codes are how the game does all sorts of things. In fact, CCScript commands are actually control codes with a fancy coat of paint. Unfortunately, however, the current version of CCScript does not have aliases for every control code, and there are some handy functions that you may like to use. There is a list of control codes and their uses available on DataCrystal [here.](https://datacrystal.romhacking.net/wiki/EarthBound:Control_Codes)
+
+Control codes are slightly odd compared to commands as they must be *within* quotation marks to function. For instance, `"@Hello [03]"` and `"@Hello" next`. These are functionally identical, as `next` is an alias for `"[03]"`, but the difference is that the control code is within quotation marks.
+
+* * *
 ## Modifying existing text
 If you want to modify the game's original script, you will need to do this:
 
@@ -22,19 +59,19 @@ Watch a video of these steps: https://youtu.be/C6bkgrGB-n8
   
 ## Modifying the Main Text
 
-All of the main game text is now located in the **ccscript** folder in your project files. If you haven't backed up a copy of this folder I would recommend doing that before you edit it. Having the original somewhere for reference is a good idea. Just put a copy of it somewhere outside of your project folder.
+All of the main game text is now located in the `ccscript` folder in your project files. If you haven't backed up a copy of this folder I would recommend doing that before you edit it. Having the original somewhere for reference is a good idea. Just put a copy of it somewhere outside of your project folder.
 
 The ccscript folder now contains `.ccs` files, most of which are data_xx.ccs. Please don't worry about main.ccs, this is a file that helps everything be _repointed_, which means you don't have to worry about ROM space, or how long or short your project's text is compared to the original script data. This may sound unremarkable, but it makes editing text a lot less frustrating compared to older tools!
 
-Finding a specific line of dialogue can be tricky, but [AstroGrep](http://astrogrep.sourceforge.net) or a similar file-search utility can be used to great effect.
+Finding a specific line of dialogue can be tricky, but [AstroGrep](http://astrogrep.sourceforge.net) or a similar file-search utility can be used to great effect. Notepad++ also has a "Find in all opened files" function.
 
 * * *
-
-In all the data files, you'll notice that it's not just plain text you're looking at. Here are some descriptions of what you're seeing:
+## Parts of the CCScript language
 
 * **Normal Text:** You can tell if something is normal text if it is surrounded by quotation marks AND doesn't appear between square [ ] or curly { } braces.
-* **Labels:** labels are what CCScript uses to organize blocks of text. They are a name, followed by a colon, such as l_0xc52d54.
-* **Control codes:** These are hexadecimal values surrounded by square brackets, such as [1C 02 00]. They tell the game all kinds of vital instructions.
-* **CCScript Commands:** These are normal commands that ccscript uses to tell the game what to do. They are usually outside of quotation marks or between curly braces. The most common are _linebreak_, which tells the game to jump to the next line when printing out text, _next_, which waits for the player to press a button before going to the next line while printing out text (this shows the little downward arrow prompt), eob, which means the end of a text block, etc. I would recommend reading about the basic commands [here](https://starmen.net/pkhack/ccscript/Reference.html#2.1).
-* **Comments:** These occur after forward slashes // or between a /\* and a \*/. They are meant to tell you what is going on in the script and can be left exactly as they are.
-* **@**: The @ character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound.
+* **Labels:** labels are what CCScript uses to organize blocks of text. They are a name, followed by a colon.
+* **Control codes:** These are hexadecimal values surrounded by square brackets within the text, such as `[1C 02 00]`. They tell the game all kinds of vital instructions.
+* **CCScript Commands:** These are normal commands that ccscript uses to tell the game what to do. They are usually outside of quotation marks or between curly braces. The most common are `linebreak`, which tells the game to jump to the next line when printing out text, `next`, which waits for the player to press a button before going to the next line while printing out text (this shows the little downward arrow prompt), `eob`, which means the end of a text block, etc. I would recommend reading about the basic commands [here](https://starmen.net/pkhack/ccscript/Reference.html#2.1).
+* **Comments:** These occur after two forward slashes `//` or between a `/*` and a `*/`. Comments are not parsed as text at all, they are only meant for organization and notes.
+* **`@`**: The `@` character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound.
+* **`|` and `/`**: `|` and `/` are shortcuts of the `pause()` command. A slash pauses for five frames (`pause(5)`) and a pipe pauses for fifteen.
