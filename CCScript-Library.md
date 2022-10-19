@@ -192,6 +192,11 @@ _Note - The following changes are required in order for this script to work prop
 * This is actually in the vanilla game but is not easily usable. This corrects that!
 * Requires asm65816, CCExpand and cc_asmcall. [Quick link to dependencies](https://github.com/charasyn/CCExtend/tree/main/quick-start).
 
+### [Easier Shops + Bulk-buying](https://gist.github.com/Supremekirb/f3ce12c97d382aa14b6f38baa5892891) by Supremekirb
+* Makes customising the dialogue of shopkeepers a lot easier and less confusing than the vanilla game.
+* Adds the feature of bulk-buying items! Can also be disabled if you don't like it.
+* Requires asm65816 and CCExpand. Follow the instructions in the file for installation.
+
 ## Experimental
 
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
