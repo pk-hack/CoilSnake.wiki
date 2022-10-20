@@ -126,6 +126,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * This script frees up 5 items slots that were formerly taken up by Lucky Sandwiches.
 * When buying a Lucky Sandwich in shop, the game would randomly give you one of 6 identically named Lucky Sandwiches, each one having a different effect! This script allows you to have ONE Lucky Sandwich item with the same 6 effects randomly chosen AFTER you use it!
 
+### [Easier Shops + Bulk-buying](https://gist.github.com/Supremekirb/f3ce12c97d382aa14b6f38baa5892891) by Supremekirb
+* Makes customising the dialogue of shopkeepers a lot easier and less confusing than the vanilla game.
+* Adds the feature of bulk-buying items! Can also be disabled if you don't like it.
+* Requires asm65816 and CCExpand. Follow the instructions in the file for installation.
+
 ## New Gameplay Features
 
 ### [Checkable People](https://gist.github.com/tolmar/f56d9db4222afcc9d18f9d3adbc9b854) by JTolmar
@@ -191,11 +196,6 @@ _Note - The following changes are required in order for this script to work prop
 ### [Enable/Disable all NPCs](https://gist.github.com/charasyn/07cefcbea5827995a8b21828553095f3) by cooprocks123e
 * This is actually in the vanilla game but is not easily usable. This corrects that!
 * Requires asm65816, CCExpand and cc_asmcall. [Quick link to dependencies](https://github.com/charasyn/CCExtend/tree/main/quick-start).
-
-### [Easier Shops + Bulk-buying](https://gist.github.com/Supremekirb/f3ce12c97d382aa14b6f38baa5892891) by Supremekirb
-* Makes customising the dialogue of shopkeepers a lot easier and less confusing than the vanilla game.
-* Adds the feature of bulk-buying items! Can also be disabled if you don't like it.
-* Requires asm65816 and CCExpand. Follow the instructions in the file for installation.
 
 ## Experimental
 
