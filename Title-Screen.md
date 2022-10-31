@@ -1,2 +1,23 @@
-Hi and welcome to the most tedious part of EarthBound hacking that relates to graphics! Okay, okay it's not extremely tedious, but it's very time consuming and might take a day or two to finish if you're gonna be making a completely custom one for an original hack. Don't worry though! It's very well worth the effort!
-(WIP not done yet)
+### Note
+* This tutorial will not teach you how to design. That's _your_ job buddy-o! _:)_
+* It's _recommended_ to edit the title screen last, since your main priority in creating a big hack is changing gameplay. If you aren't making a big hack, ignore this. 
+# Title Screen
+**The title says it all...**
+
+
+### Getting started
+Open your preferred sprite/image editing software (in this tutorial, it's GraphicsGale) and open the "Reference.png" file inside the "background" folder. This is the only frame you should care about when first making changes. Since ver 4.1, more VRAM space is available for unique tiles. 
+
+***
+## Background
+1. Once you have the Reference.png open, you can start designing it and changing its colors. (Just don't make any letters or characters yet.) _Whatever you wanna do._
+2. When your satisfied with your result, ask yourself:
+* Do I want my title screen to flash?
+* Do I want my title screen to have sliding letters?
+* Do I want my title screen to be skippable?
+
+These are all important questions to ask because they all affect how your title screen will present itself.
+
+## Char
+* Open the "Chars" folder and "Initial.png." 
+Each letter has a `24x48` grid. You can either remove all the letters by changing every color in the palettes for **ALL** the pngs to RGB values `0,0,0` (so you can have all your letters on the background instead,) or you can change the letters to your liking. It is possible to add more letters, but there isn't an ASM script for that _yet._
