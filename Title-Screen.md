@@ -38,5 +38,5 @@ Each letter has a `24x48` grid. You can either remove all the letters by changin
 
 ## Patches
 * Gas Station Skip (Disables Letter Slide Animation) - `ROM[0xC4DB33] = "[4C F9 DB]"`
-* To keep the Letter Slide Animation, add this -> `ROM[0xc3f3d0] = STZ_a(0x9f75)`
+* To keep the Letter Slide Animation, add this - `ROM[0xc3f3d0] = STZ_a(0x9f75)`
 * Attract Mode Skip - `ROM[0xC422E4] = "[09]"`
