@@ -4,6 +4,6 @@ The most trippy and eye-catching assets in the whole game. How do you manage to 
 TODO
 
 ## Tools
-[Battle BG maker 1](https://nuesb.itch.io/nuearthbound)
+[Nuearthbound](https://nuesb.itch.io/nuearthbound)
 
 [DieBack (requires payment)](https://okano.itch.io/dieback)
