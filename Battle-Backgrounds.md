@@ -6,4 +6,4 @@ TODO
 ## Tools
 [Battle BG maker 1](https://nuesb.itch.io/nuearthbound)
 
-[Battle BG Maker 2](https://okano.itch.io/dieback)
+[DieBack (requires payment)](https://okano.itch.io/dieback)
