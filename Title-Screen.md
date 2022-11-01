@@ -12,6 +12,10 @@ _(By BigSharkZ)_
 ![](https://media.discordapp.net/attachments/788839194872119349/1036784599344357418/8114B9F5-F3CB-4E62-9F63-54D0496B2BA8.jpg)
 
 _(By Crafty++)_
+
+![](https://media.discordapp.net/attachments/1029240378869678141/1037002123755401317/unearthed-001.png)
+
+_(By Gabbi)_
 ### Getting started
 Open your preferred sprite/image editing software (in this tutorial, it's GraphicsGale) and open the "Reference.png" file inside the "background" folder. This is the only frame you should care about when first making changes. Since ver 4.1, more VRAM space is available for unique tiles.
 ![](https://media.discordapp.net/attachments/1029240378869678141/1036999660839116860/unknown.png?width=1246&height=676) 
