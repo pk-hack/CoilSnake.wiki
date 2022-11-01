@@ -1,6 +1,12 @@
 ### Note
 * This tutorial will not teach you how to design. That's _your_ job buddy-o! _:)_
 * It's _recommended_ to edit the title screen last, since your main priority in creating a big hack is changing gameplay. If you aren't making a big hack, ignore this. 
+
+_List of files and folders used:_
+- `TitleScreen` contains all overworld sprites.
+- `Background` has the background frame and palette frames.
+- `Chars` are the letter sprites and palettes that slide into frame.
+
 # Title Screen
 **The title says it all...**
 
