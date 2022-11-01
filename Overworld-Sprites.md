@@ -3,7 +3,6 @@ _List of files and folders used:_
 - `BattleSprites` contains all battle sprites.
 - `sprite_groups.yml` contains data of how the sprites are used or act in-game.
 - `sprite_group_palettes.yml` contains the color palettes of sprites.
-- `map_sprites` TODO
 
 ## Editing Sprites
 
