@@ -38,7 +38,7 @@ _(`8x8` grid for mini tile reference.)_
 
 These are all important questions to ask because they all affect how your title screen will present itself.
 
-## Char
+## Chars
 * Open the "Chars" folder and "Initial.png." ![](https://media.discordapp.net/attachments/1029240378869678141/1036999327962366053/unknown.png?width=1245&height=676) 
 Each letter has a `24x48` grid. You can either remove all the letters by changing every color in the palettes for **ALL** the pngs to RGB values `0,0,0` (so you can have all your letters on the background instead,) or you can change the letters to your liking. It is possible to add more letters, but there isn't an ASM script for that _yet._
 
