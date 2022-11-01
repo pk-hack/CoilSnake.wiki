@@ -10,6 +10,7 @@
 
 ### Sprites and Graphics
 * [[Overworld Sprites]]
+* [[Battle Backgrounds]]
 * [[Battle Sprites]]
 * [[Title Screen]]
 * [[Window Graphics]]
