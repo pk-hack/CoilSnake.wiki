@@ -4,7 +4,14 @@
 # Title Screen
 **The title says it all...**
 
+![](https://media.discordapp.net/attachments/788839194872119349/1036782599642808421/Reference.png)
+![](https://media.discordapp.net/attachments/788839194872119349/1036782600087408750/00.png)
 
+_(By BigSharkZ)_
+
+![](https://media.discordapp.net/attachments/788839194872119349/1036784599344357418/8114B9F5-F3CB-4E62-9F63-54D0496B2BA8.jpg)
+
+_(By Crafty++)_
 ### Getting started
 Open your preferred sprite/image editing software (in this tutorial, it's GraphicsGale) and open the "Reference.png" file inside the "background" folder. This is the only frame you should care about when first making changes. Since ver 4.1, more VRAM space is available for unique tiles. 
 
