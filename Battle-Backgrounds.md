@@ -6,7 +6,7 @@ TODO
 ## Tools
 [Nuearthbound](https://nuesb.itch.io/nuearthbound)
 
-[DieBack (requires payment)](https://okano.itch.io/dieback)
+[DieBack](https://okano.itch.io/dieback)
 
 ## Examples
 ![](https://media.discordapp.net/attachments/788839318781296702/1009562203634012211/weird03.gif)
