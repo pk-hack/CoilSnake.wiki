@@ -59,5 +59,3 @@ For your convenience, all the unused sprites in SpriteGroups are:
 
 ## Palettes
 Use this tool: [SpriteGroup Palette Manipulator](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
-
-TODO
