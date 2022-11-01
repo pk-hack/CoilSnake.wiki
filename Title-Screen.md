@@ -13,11 +13,14 @@ _(By BigSharkZ)_
 
 _(By Crafty++)_
 ### Getting started
-Open your preferred sprite/image editing software (in this tutorial, it's GraphicsGale) and open the "Reference.png" file inside the "background" folder. This is the only frame you should care about when first making changes. Since ver 4.1, more VRAM space is available for unique tiles. 
+Open your preferred sprite/image editing software (in this tutorial, it's GraphicsGale) and open the "Reference.png" file inside the "background" folder. This is the only frame you should care about when first making changes. Since ver 4.1, more VRAM space is available for unique tiles.
+![](https://media.discordapp.net/attachments/1029240378869678141/1036999660839116860/unknown.png?width=1246&height=676) 
+
+_(`8x8` grid for mini tile reference.)_
 
 ***
 ## Background
-1. Once you have the Reference.png open, you can start designing it and changing its colors. (Just don't make any letters or characters yet.) _Whatever you wanna do._
+1. Once you have the Reference.png open, you can start designing and changing its colors. (Just don't make any letters or characters yet.) _Whatever you wanna do._
 2. When your satisfied with your result, ask yourself:
 * Do I want my title screen to flash?
 * Do I want my title screen to have sliding letters?
@@ -26,5 +29,5 @@ Open your preferred sprite/image editing software (in this tutorial, it's Graphi
 These are all important questions to ask because they all affect how your title screen will present itself.
 
 ## Char
-* Open the "Chars" folder and "Initial.png." 
+* Open the "Chars" folder and "Initial.png." ![](https://media.discordapp.net/attachments/1029240378869678141/1036999327962366053/unknown.png?width=1245&height=676) 
 Each letter has a `24x48` grid. You can either remove all the letters by changing every color in the palettes for **ALL** the pngs to RGB values `0,0,0` (so you can have all your letters on the background instead,) or you can change the letters to your liking. It is possible to add more letters, but there isn't an ASM script for that _yet._
