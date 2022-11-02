@@ -75,3 +75,4 @@ Finding a specific line of dialogue can be tricky, but [AstroGrep](http://astrog
 * **Comments:** These occur after two forward slashes `//` or between a `/*` and a `*/`. Comments are not parsed as text at all, they are only meant for organization and notes.
 * **`@`**: The `@` character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound.
 * **`|` and `/`**: `|` and `/` are shortcuts of the `pause()` command. A slash pauses for five frames (`pause(5)`) and a pipe pauses for fifteen.
+* **`<` and `>`**: Since double-quotation marks (") are used in the syntax of CCScript, these act as aliases to print them in-game. For instance, \<Cracked Bat\> will print "Cracked Bat"
