@@ -43,6 +43,7 @@ These are all important questions to ask because they all affect how your title 
 Each letter has a `24x48` grid. You can either remove all the letters by changing every color in the palettes for **ALL** the pngs to RGB values `0,0,0` (so you can have all your letters on the background instead,) or you can change the letters to your liking. It is possible to add more letters, but there isn't an ASM script for that _yet._
 
 ## Patches
+Add these to a .ccs file in your ccscript folder. They'll be applied automatically when compiling your ROM.
 * Gas Station Skip (Disables Letter Slide Animation) - `ROM[0xC4DB33] = "[4C F9 DB]"`
 * To keep the Letter Slide Animation, add this - `ROM[0xc3f3d0] = STZ_a(0x9f75)`
 * Attract Mode Skip - `ROM[0xC422E4] = "[09]"`
