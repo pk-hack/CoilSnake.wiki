@@ -24,7 +24,7 @@ _(By Crafty++)_
 _(By Gabbi)_
 ### Getting started
 Open your preferred sprite/image editing software (in this tutorial, it's GraphicsGale) and open the "Reference.png" file inside the "background" folder. This is the only frame you should care about when first making changes. Since ver 4.1, more VRAM space is available for unique tiles.
-![](https://media.discordapp.net/attachments/1029240378869678141/1036999660839116860/unknown.png?width=1246&height=676) 
+![](https://media.discordapp.net/attachments/1029240378869678141/1038525468309192704/image.png) 
 
 _(`8x8` grid for mini tile reference.)_
 
