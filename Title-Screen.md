@@ -31,7 +31,7 @@ _(`8x8` grid for mini tile reference.)_
 ***
 ## Background
 1. Once you have the Reference.png open, you can start designing and changing its colors. (Just don't make any letters or characters yet.) _Whatever you wanna do._
-2. When your satisfied with your result, ask yourself:
+2. When you're satisfied with your result, ask yourself:
 * Do I want my title screen to flash?
 * Do I want my title screen to have sliding letters?
 * Do I want my title screen to be skippable?
