@@ -71,5 +71,5 @@
 * [[Assembly hacking]]
 
 ### CoilSnake Tech Support
-* [[Error Library & Definitions]] 
+* [[Error Library]] 
 * [[Troubleshooting]]
