@@ -1,4 +1,4 @@
-_This page is under construction_
+_This page is under construction_ ![](https://media.discordapp.net/attachments/1029240378869678141/1038527677587537970/SnakeConstr.png)
 
 Here's a collection of hacks the community has made! If you've completed a hack, please submit a pull request so we can add it.
 
