@@ -84,7 +84,7 @@ Paula's dad:
 (Don't forget to leave a space so that Paula's name doesn't start immediately after the last letter you write)
 
 
-* `none`: This will make it so that neither Paula's/Poo's name appears on the text when the Cast appears, meaning _only_ the text you write in `text` will show up, nothing else.  Let's say youu don't want to include Paula's name anywhere in there, or you want to give her dad a proper name, then you use the `none` setting:
+* `none`: This will make it so that neither Paula's/Poo's name appears on the text when the Cast appears, meaning _only_ the text you write in `text` will show up, nothing else.  Let's say you don't want to include Paula's name anywhere in there, or you want to give her dad a proper name, then you use the `none` setting:
 
 ```
 Paula's dad:
