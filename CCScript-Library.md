@@ -150,7 +150,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Run Button script](https://github.com/ShadowOne333/MaternalBound-Redux/raw/master/ccscript/asm_run.ccs) by ShadowOne333
 * Reworks the Y button to work like a Run Button in-game, similar to the Run Button in Mother 1/Mother 3.
 
-### [GoodsMenuEquip](https://gist.github.com/vince94/c96b5ef781b9cba2226e515d1498e440) by Chaz
+### [GoodsMenuEquip](https://gist.github.com/livvy94/c96b5ef781b9cba2226e515d1498e440) by Chaz (On Livvy's Github.)
 * Lets you Use equippable items in the Goods menu to equip them, a la EarthBound Zero!
 
 ### [Colored Text](https://gist.github.com/PhoenixBound/79acfd7fc77736c8e37cfa22514f0ecc) by PhoenixBound
