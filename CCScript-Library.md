@@ -18,7 +18,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
 
-### [CCExpand](https://github.com/charasyn/CCExtend/) by cooprocks123e
+### [CCExpand](https://github.com/charasyn/CCExpand/) by cooprocks123e
 * Use this to write your own control codes in ASM
 
 ### [expand_flags.ccs](https://gist.github.com/charasyn/629e9fa8ed7d6bbb6fa90b2e7745530a) by cooprocks123e
@@ -193,7 +193,13 @@ _Note - The following changes are required in order for this script to work prop
 
 ### [Enable/Disable all NPCs](https://gist.github.com/charasyn/07cefcbea5827995a8b21828553095f3) by cooprocks123e
 * This is actually in the vanilla game but is not easily usable. This corrects that!
-* Requires asm65816, CCExpand and cc_asmcall. [Quick link to dependencies](https://github.com/charasyn/CCExtend/tree/main/quick-start).
+* Requires asm65816, CCExpand and cc_asmcall. [Quick link to dependencies](https://github.com/charasyn/CCExpand/tree/main/quick-start).
+
+### [Bowspr: Use map sprites in battle](https://github.com/charasyn/bowspr/blob/main/Bowspr.ccs) by cooprocks123e
+* This script allows you to show any arbitrary spritegroups during battle.
+* In order to use this, you will need to be comfortable with writing new movement scripts (to control the generated sprites).
+* Requires asm65816, cc_asmcall, and movscr_codes (see example folder in repo).
+* This is outdated and needs to be edited to use the latest movement script stuff.
 
 ## Experimental
 
