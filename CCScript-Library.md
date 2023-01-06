@@ -129,6 +129,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Adds the feature of bulk-buying items! Can also be disabled if you don't like it.
 * Requires asm65816 and CCExpand. Follow the instructions in the file for installation.
 
+### [Easy deaths](https://gist.github.com/tolmar/3edffb0cff9f842acb3f23fc2dc177f4) by JTolmar ###
+* Makes it so dying doesn't halve your money.
+* Makes it so all the kids revive with full HP/PP on death. (There's a comment near the bottom of the file that says how to disable this.)
+
 ## New Gameplay Features
 
 ### [Checkable People](https://gist.github.com/tolmar/f56d9db4222afcc9d18f9d3adbc9b854) by JTolmar
