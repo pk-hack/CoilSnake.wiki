@@ -164,6 +164,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Colored Text](https://gist.github.com/PhoenixBound/79acfd7fc77736c8e37cfa22514f0ecc) by PhoenixBound
 * Adds support for changing the text color to any RGB color. See the beginning of the file for setup instructions and limitations to keep in mind.
 
+### [Easy Portraits](https://gist.github.com/felixrodent/dbff8cc1cb9ba9fbac79e337a48ad7f0) by felix.rodent
+* This file makes it extremely easy to add dialogue face portraits to your romhack. 
+* You are encouraged to edit and create new windows to experiment with, but for basic use, this file should be rather simple to setup.
+_(Encouraged that you download the [zip file](https://drive.google.com/file/d/1LAtJvPBbsM8f3MJRJYbzekX1ovkRjGos/view?usp=sharing) for faster 'drag n' drop' capabilities.)_
+
 ### [4 Digit HP/PP Window](https://gist.github.com/D-Programming-Man/cf3995628253b430d30cd920f98abf6d) by D-Man
 * Extends HP and PP odometers to have four digits!
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
