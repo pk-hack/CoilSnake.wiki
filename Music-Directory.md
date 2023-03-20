@@ -11,9 +11,17 @@ The most straightforward method. Simply rename the existing file you're going to
 
 2. Renaming the song to match the `.ebm`
 
-In the parent Music folder, open `songs.yml`. Then, find the song number you want to overwrite there, and change the Song File entry to the name of your `.ebm`. TODO: confirm if the corresponding yml needs to have its name changed too
+In the parent Music folder, open `songs.yml`. Then, find the song number you want to overwrite there, and change the Song File entry to the name of your `.ebm`.
 
-Now, back in your song pack's folder, there will be a `.yml` file called `song-[id].yml`. You can change the instrument packs your song uses here.
+## Setting The Instrument Packs For A Song
+
+You will also need to ensure there is a `.ebm.yml` file in the same folder as your `.ebm` file with the same name - if your EBM is named `abc123.ebm` then the yml file should be named `abc123.ebm.yml`.
+It should contain two lines of text, informing CoilSnake about the instrument packs used for the song:
+```
+Instrument Pack 1: 0x05
+Instrument Pack 2: 0x21
+```
+Replace the 0x05 and 0x21 with the primary and secondary music packs used by the song.
 
 # Managing Instrument Packs
 
