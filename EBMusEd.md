@@ -105,6 +105,8 @@ TODO: explain the SPC Packs tab and how all of that works
 TODO: explain the offset dropdown
 
 ## Import and Export
+**IMPORTANT NOTE: With the release of Coilsnake 4.2, you can add songs to your projects without modifying a ROM directly. See [[this page|Music Directory]] for details on the new method.**
+
 You can use File → Export to save a backup of your work, in case the base ROM you're building breaks from too much mucking about with the SPC Packs tab
 
 To import, first choose which song you want to import over
