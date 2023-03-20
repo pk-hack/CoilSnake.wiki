@@ -33,6 +33,7 @@
 * [[Patches]]
 
 ### Music
+* [[Music Directory]]
 * [[EBMusEd]]
 * [[Map Music]]
 
