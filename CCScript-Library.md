@@ -20,6 +20,8 @@ These scripts make it so you can add new entries to several tables! Please note 
 
 ### [CCExpand](https://github.com/charasyn/CCExpand/) by cooprocks123e
 * Use this to write your own control codes in ASM
+* To use, write an ASM function and then add it as a new control code in the `CodeTable` section in the `ccexpand.ccs` file
+* Alternatively, use the version with cc_asmcall under `quick-start` - then you can do `cc_asmcall(LabelOfAsmFunction, RET_NONE)` without having to add your ASM function to the `CodeTable`
 
 ### [expand_flags.ccs](https://gist.github.com/charasyn/629e9fa8ed7d6bbb6fa90b2e7745530a) by cooprocks123e
 * Add more event flags (up to 0x8e8) to the game without including EB++
