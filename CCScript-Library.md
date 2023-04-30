@@ -57,6 +57,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * This expands it so that there can now be 106 different window types.
 * No longer will you have to overwrite a pre-existing window type!
 
+### [Extended Flyover Text Table + Tools](https://gist.github.com/Supremekirb/331f1992fd5deba4035e1797b4c0bf42) by Supremekirb
+* The game normally has 8 flyover text pointers, but this script lets you add more.
+* It also includes a movscr command to summon flyover text whenever you like, as well as an example script you can use.
+* Requires asm65816 and movscr_codes.
+
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * EB++ does various things:
   - adds more event flags to the game
