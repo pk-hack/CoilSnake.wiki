@@ -186,6 +186,7 @@ _(Encouraged that you download the [zip file](https://drive.google.com/file/d/1L
 * Contains a folder with template images on how the enemy sprite animation flows.
 
 ### [New Status Window](https://gist.github.com/ShadowOne333/ad907d18c16e2b29cbb7ab674e590203) by D-Man
+* **NOTE:** If you want to use this with the ["Extended Window Table"](https://gist.github.com/charasyn/26027b350fd9dd84c0420f7de469c616) by cooprocks123e, use this version instead: [New Status Window compatible with Extended Window Table](https://gist.github.com/ShadowOne333/f2026fc1e8525d8b9ca1da212edc5f6a)
 * [Original/Old script](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/2040050) made by The Kirby
 * Adds the rest of the Status (Speed, Guts, Luck) to the Equip menu.
 * Shows changes to all Status when equipping a new item.
