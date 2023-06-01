@@ -58,6 +58,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 * No longer will you have to overwrite a pre-existing window type!
 
 ### [Extended Flyover Text Table + Tools](https://gist.github.com/Supremekirb/331f1992fd5deba4035e1797b4c0bf42) by Supremekirb
+* *NOT A TOOL FOR EDITING THE INTRO CUTSCENE.* 
 * The game normally has 8 flyover text pointers, but this script lets you add more.
 * It also includes a movscr command to summon flyover text whenever you like, as well as an example script you can use.
 * Requires asm65816 and movscr_codes.
