@@ -43,6 +43,17 @@ Control codes are how the game does all sorts of things. In fact, CCScript comma
 
 Control codes are slightly odd compared to commands as they must be *within* quotation marks to function. For instance, `"@Hello [03]"` and `"@Hello" next`. These are functionally identical, as `next` is an alias for `"[03]"`, but the difference is that the control code is within quotation marks.
 
+### `byte`, `short`, and `long`
+In the Data Crystal documentation of control codes, you'll notice that arguments are presented as "XX XX" or "YY" or even "XX XX XX XX".
+These are in hexadecimal, so to handle conversion and endianness and data length, there are a few functions you can use.
+
+* "XX" - `{byte num}`
+* "XX XX" - `{short num}`
+* "XX XX XX XX" - `{long label}` used for labels, so put the label here
+
+For some more advanced stuff, you may find that you'll need to use a 24-bit (3 byte) label.<br>
+For that, you can use `command adr24(a) "[{byte[0] a} {byte[1] a} {byte[2] a}]"`, which is also defined in asm65816.ccs.
+
 * * *
 ## Modifying existing text
 If you want to modify the game's original script, you will need to do this:
