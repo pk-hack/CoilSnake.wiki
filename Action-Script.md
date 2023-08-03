@@ -1,4 +1,4 @@
-Action script, formerly known as Movement script and still abbreviated to movscr, is the language used (primarily) for controlling NPC and sprite movement in EarthBound. Its syntax is somewhat comparable to assembly, so it helps but it not necessary to have prior knowledge of that language.
+Action script, formerly known as Movement script and still abbreviated to movscr, is the language used (primarily) for controlling NPC and sprite movement in EarthBound. Its syntax is somewhat comparable to assembly, so it helps but is not necessary to have prior knowledge of that language.
 
 To get started with making your own scripts, grab [the three files here](https://gist.github.com/CataLatas/76700c2781bcfade26953ef4cc827862) (yes there are three, but they display stacked).
 
@@ -72,7 +72,7 @@ Here are all the functions which move your objects:
 * `m_walk_to_leader` - A macro which sets the destination to the party leader and then walks there. 
 
 # Tasks
-Movement scripts can run tasks, which are kind of sub-scripts that compliment the main script. They will always be run after the main script, in case that's ever important to what you write. Start a task with `m_task_long()` or `m_task()` if it's in the same file, and end them with `m_endlasttask` from the main script or `m_endtask` within the task itself. Some defines for common vanilla tasks below:
+Action scripts can run tasks, which are kind of sub-scripts that compliment the main script. They will always be run after the main script, in case that's ever important to what you write. Start a task with `m_task_long()` or `m_task()` if it's in the same file, and end them with `m_endlasttask` from the main script or `m_endtask` within the task itself. Some defines for common vanilla tasks below:
 * `MovTask_Anim8` - Animate with 8 frame delay
 * `MovTask_Anim24` - Animate with 24 frame delay
 * `MovTask_Anim12` - Animate with 12 frame delay
