@@ -69,6 +69,7 @@
 
 ### Advanced
 
+* [[Action Script]]
 * [[Assembly hacking]]
 * [[Used RAM]]
 
