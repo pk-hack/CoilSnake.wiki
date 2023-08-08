@@ -82,6 +82,8 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Edit EarthBound's Introduction](https://ssl-forum-files.fobby.net/forum_attachments/0035/5575/intro.ccs) by H.S
 * Allows easy access to editing EarthBound's introduction (flyover scene, meteor crash).
 * You can still change the intro without this; this just re-creates the vanilla flyovers and provides macros to change them.
+* There is an [updated version here](https://gist.github.com/charasyn/d102e6e9a170766c1452dc5de0175b3d) by cooprocks123e which allows you to set flags before the map loads - this is useful if you want Onett to be daytime, for example.
+
 
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
