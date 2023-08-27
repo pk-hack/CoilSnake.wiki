@@ -6,12 +6,12 @@ Even though it's not much to look at, CoilSnake's graphical user interface gets 
 To start up CoilSnake's graphical user interface on Windows, simply run the provided EXE file. On a Linux or OS X environment, after installation simply run the following command from your terminal: `coilsnake`
 
 ## Decompile
-![](tutorial_images/decompile.png)
+![](https://media.discordapp.net/attachments/1124548029974839368/1145315215320293466/image.png)
 
 The **Decompile** tab is used to take a vanilla ROM of Earthbound and decompile it to a directory on your hard drive. You specify the source ROM and the directory where CoilSnake will place its files. 
 
 ## Compile
-![](tutorial_images/compile.png)
+![](https://media.discordapp.net/attachments/1124548029974839368/1145314773861400576/image.png)
 
 The **Compile** tab does the exact opposite: it takes a project directory and compiles it into a new ROM, which you can then playtest in an emulator or a development cartridge. You'll need to select a base ROM for this task. Hit Compile and let CoilSnake do its magic – it shouldn't take too long.
 
@@ -26,14 +26,24 @@ You'll also notice the **Edit** button in this tab, next to where you've selecte
 **TODO: Find the common javaw.exe install location and put it here**
 
 ## Upgrade
-![](tutorial_images/upgrade.png)
+![](https://media.discordapp.net/attachments/1124548029974839368/1145315912044523561/image.png)
 
 The **Upgrade** tab is used to convert a CoilSnake project created with a previous version of CoilSnake to the latest CoilSnake project format, while preserving existing data. You need to provide a clean, unmodified ROM to serve as a reference, and the Project Directory to be upgraded by CoilSnake. Make a backup first!
 
 ## Decompile Script
-![](tutorial_images/decompile_script.png)
+![](https://media.discordapp.net/attachments/1124548029974839368/1145316409220546681/image.png)
 
 The **Decompile Script** tab is used to decompile the game script into a project's `ccscript` directory. In addition, the project's YAML files will be modified to link to the new decompiled script files. You'll want to use this feature if you're making an extensive modification of EarthBound's script, such as a translation into another language.
+
+## Apply Patch
+![](https://media.discordapp.net/attachments/1124548029974839368/1145316759944044624/image.png)
+
+The **Apply Patch** tab is what allows you to apply patches (ROM hacks) to a ROM! Only enable the IPS checkbox when the patch file is in the IPS format. 
+
+## Create Patch
+![](https://media.discordapp.net/attachments/1124548029974839368/1145317708213256222/image.png)
+
+The **Create Patch** tab is how you're going to make your hack public! Please make sure to use the ebp file format and not IPS. 
 
 ## Tools
 The **Tools** menu is used to perform a few smaller, miscellaneous functions other than the main functions of CoilSnake described above:
