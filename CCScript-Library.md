@@ -234,6 +234,15 @@ _Note - The following changes are required in order for this script to work prop
 * [Warp styles](https://github.com/pk-hack/CoilSnake/wiki/Warp-Styles) are used when going through doors, or warping with the teleport destination table.
 * Please note that this is not a table expansion. Do not add more on the end.
 
+### [Palette tint fix](https://gist.github.com/tolmar/f748339da8482ba35a11c35352293e39)
+* Changes the sprite palette tint system so that sprite colors don't depend on map palette 1 (Twoson)
+* You probably want this if you're using a normal Earthbound art style and have edited the maps.
+* The explanation is a lot longer than just dropping the file in:
+** Earthbound automatically tints all sprite palettes based on how different the map palette is from map 1, Twoson.
+** This makes the sprites darker in caves, have a gold tint in Dalaam palace, etc
+** If you've edited map 1 to be a cave though, then everywhere else will be lighter than it, and your sprites will be tinted brighter outside of caves.
+** That's probably not what you want, so this change makes it based on the original Twoson rather than whatever you have in map 1.
+
 ## Experimental
 
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
