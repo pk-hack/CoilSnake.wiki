@@ -25,6 +25,7 @@
 * [[CCScript]]
 * [[Event Flags]]
 * [[Playable Characters | Tutorial: Playable Characters]]
+* [[Temporary Party Members]]
 * [[PSI Abilities | Tutorial: PSI Abilities]]
 
 ### Misc.
