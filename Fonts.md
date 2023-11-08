@@ -24,7 +24,7 @@ etc, etc...
 - `credits.png` is used in the end credits (it doesn't have a `.yml` file because it's monospace)
 
 * * *
-
+# Adding New Characters
 You may notice that there are 32 blank characters at the end of each font (excluding the credits font). This is because CoilSnake has expanded the fonts for you; you now have access to 32 more characters than EarthBound originally supported in each font. This feature should prove invaluable to you if you are writing the text of your hack in a language with more letters than in the English alphabet.
 
 Since CoilSnake doesn't know what kind of letters or symbols you're going to be using these new characters for, you'll have to use them in CCScript and CoilSnake by specifying their hexidecimal values. The new characters go from `0xB0` to `0xCF`. To use these special values in your text, simply put them between brackets like a control code.
@@ -47,3 +47,9 @@ In CCScript, you could write his name out like this:
 test_npc:
     "@Oh, hello [B0][B1][B2][B3][B4]!" end
 ```
+
+## Getting the Widths Right
+When printing text, EarthBound does not naturally put a space between letters, instead this space is part of each letter itself. So if you want a custom character to display right when printed out without getting smushed against other letters, make the width 1 pixel more than the character is actually wide. So if your new character is 6 pixels wide, you would put `7` into widths.yml.
+
+## Adding these new characters to the naming keyboard
+By default, the only way for custom characters to be used is in the Don't Care names and in ccscript. If you want players to be able to choose these characters themselves when naming the party or the player, you can use the [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) created by PhoenixBound & ShadowOne333 to modify the naming keyboard.
