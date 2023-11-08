@@ -18,6 +18,10 @@ Infamous for depicting a scene that doesn't really happen in the game, the Gas S
 
 Do note that only the first image, `GasStation1.png` is used for the actual arrangement of tiles! The other two images only exist for the flashing color palette, so you can't use a completely different image for the other two, only the colors are used. The first images color is used while fading in up to the first flash, the second image of course is used for the flash, and the third image is used in between each flash.
 
+If you don't care for the Gas Station screen and want to remove it entirely from your hack, simply add this to any CCS file: `ROM[0xC4DB33] = "[4C F9 DB]"`
+
+This will make the game skip straight from the HALKEN logo to the title screen. However, it will also make the title screen skip its animation and instantly appear in its final position. If you want to keep the animation, then also add this line as well: `ROM[0xc3f3d0] = STZ_a(0x9f75)`
+
 ## Attract Mode credits: Presented/Produced By
 TODO this whole section, though I'm not sure what exactly needs to be said. they each appear to use a single 2bpp palette.
 
