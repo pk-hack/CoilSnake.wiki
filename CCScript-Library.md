@@ -88,6 +88,9 @@ These scripts make it so you can add new entries to several tables! Please note 
 * You can still change the intro without this; this just re-creates the vanilla flyovers and provides macros to change them.
 * There is an [updated version here](https://gist.github.com/charasyn/d102e6e9a170766c1452dc5de0175b3d) by cooprocks123e which allows you to set flags before the map loads - this is useful if you want Onett to be daytime, for example.
 
+### [Skip Logos](https://gist.github.com/Anonymous941/89745447d96ac6b69212d1b5f2b853f7) by Anonymous941
+* Changes the screen that appears immediately after resetting
+* This can be used to automatically skip the 3 logos (Nintendo, Ape, Hal), start directly at the title screen, and more
 
 ### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
