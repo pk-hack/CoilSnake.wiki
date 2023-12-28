@@ -98,6 +98,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Naming Screen Character Animation Changer](https://gist.github.com/PhoenixBound/7ec3362ac8e6465b35330d59f885243d) by PhoenixBound and Tzepish
 * Changes the sprites that show up on the naming screen, the sprites on the summary for the naming screen, and the movements the sprites all execute.
 
+### [File select window flavor](https://gist.github.com/Anonymous941/20dc32bbb5d442b76d7f360dea14908d)
+* Lets you edit which window flavor is used on the file select menu
+* "Naming Screen Character Animation Changer" can be used to also select it by default
+
 ### [Edit the Time Spent on the Three Logos](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s
 * As the title entails, this script makes changing the time spent on each of the three logos much more accessible via ROM overwrite commands and simple ASM.
 * asm65816.ccs is needed for this script to work.
