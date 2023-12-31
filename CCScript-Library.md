@@ -8,8 +8,11 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ## Essentials
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
 * Reference this in your ccs files to do ASM magic
+### [jsl_rts.ccs](https://gist.github.com/tolmar/1d4c73349d4404791e0ea82369b08fdc) by Catador
+* Macros that allow asm code to JSL into functions that return via RTS
 ### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
 * A collection of labels/shortcuts to various ASM functions in the ROM
+* (Not really essential anymore, but a lot of older assembly patches require it.)
 
 ## Optional
 ### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/tolmar/f89e6451c3db97b75554f21184589c8d) by JTolmar
