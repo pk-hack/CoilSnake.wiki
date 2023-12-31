@@ -293,6 +293,16 @@ _Note - The following changes are required in order for this script to work prop
 ### [Stunlock nerf](https://gist.github.com/tolmar/a96f14a0419af9825a9e738fccc35d34) by jtolmar
 * Makes it so bosses have a 50% chance of escaping the "solidified" status and still acting on their turn.
 
+### [Fix OSS Gameover bug](https://gist.github.com/tolmar/76aaf0541295a3656f082a3a9b43711f) by Catador
+* Fixes bug where the game goes to a black screen if you game over in a scripted fight while the OSS flag is on
+* (Best known version of the bug is the Shattered Man glitch in the ending, but you can also do it a few other places.)
+
+### [Fix teleport hardlock](https://gist.github.com/tolmar/3d9c8918f86c23df773e27d483b6503f) by Catador
+* Fixes bug where the game hardlocks if you teleport through an area with too many sprites in it
+* (Most common in vanilla by teleporting out of Burglin Park)
+
+
+
 ---
 
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
