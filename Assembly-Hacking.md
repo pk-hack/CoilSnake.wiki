@@ -66,7 +66,7 @@ Any opcode reference is going to be slightly different from the syntax in asm658
 
 * RTL pulls three bytes from the stack and jumps to that location. It's designed to be paired with a JSL.
 
-* JSR and RTS are like JSL/RTL, but they only use two bytes, and can only jump within a single bank. You can safely never use them. But a lot of Earthbound's functions use RTS, which is a problem if you want to call them, because you're probably not in the same bank. TODO: Get Catador to upload JSL_with_RTS to the CCScript library so I can link that here.
+* JSR and RTS are like JSL/RTL, but they only use two bytes, and can only jump within a single bank. You can safely never use them. But a lot of Earthbound's functions use RTS, which is a problem if you want to call them, because you're probably not in the same bank. You can use [jsl_rts.ccs](https://gist.github.com/tolmar/1d4c73349d4404791e0ea82369b08fdc) to get around this, but it's still kind of annoying (really confuses debuggers).
 
 * NOP does nothing, and takes up only one byte. This is incredibly useful when you're trying to fit patches into places they weren't meant to be.
 
