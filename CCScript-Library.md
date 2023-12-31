@@ -259,6 +259,18 @@ _Note - The following changes are required in order for this script to work prop
   * If you've edited map 1 to be a cave though, then everywhere else will be lighter than it, and your sprites will be tinted brighter outside of caves.
   * That's probably not what you want, so this change makes it based on the original Twoson rather than whatever you have in map 1.
 
+### [Y Mash](https://gist.github.com/tolmar/1c8fcc0dbe5181eaa85ea9baa0bcccec) by JTolmar
+* Holding the Y button automatically mashes through text.
+
+### [Teleport anywhere](https://gist.github.com/tolmar/49c802ed3eb0f68ce8a41f65f6a74f63) by JTolmar
+* Turns off all the checks that disable teleporting indoors, during a delivery, etc.
+
+### [Optimize text rendering](https://gist.github.com/tolmar/70e8628f9c25ae49716614393e74e8c1) by Catador, cooprocks123e, and JTolmar
+* Removes a boatload of lag during menus
+* Very cool
+* A tour de force of assembly prowess
+
+
 ## Experimental
 
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
