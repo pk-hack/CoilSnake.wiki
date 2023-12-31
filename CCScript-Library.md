@@ -10,6 +10,9 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Reference this in your ccs files to do ASM magic
 ### [jsl_rts.ccs](https://gist.github.com/tolmar/1d4c73349d4404791e0ea82369b08fdc) by Catador
 * Macros that allow asm code to JSL into functions that return via RTS
+### [attack_scrupt](https://gist.github.com/tolmar/605cf2ad11dc4456cd0cb12f432cf9bc) by JTolmar
+* Macros that allow making custom attacks without assembly knowledge
+* Looks like weird Lisp
 ### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
 * A collection of labels/shortcuts to various ASM functions in the ROM
 * (Not really essential anymore, but a lot of older assembly patches require it.)
