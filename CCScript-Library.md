@@ -10,12 +10,17 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Reference this in your ccs files to do ASM magic
 ### [jsl_rts.ccs](https://gist.github.com/tolmar/1d4c73349d4404791e0ea82369b08fdc) by Catador
 * Macros that allow asm code to JSL into functions that return via RTS
-### [attack_script](https://gist.github.com/tolmar/605cf2ad11dc4456cd0cb12f432cf9bc) by JTolmar
-* Macros that allow making custom attacks without assembly knowledge
-* Looks like weird Lisp
 ### [ASMRef](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) by H.S
 * A collection of labels/shortcuts to various ASM functions in the ROM
 * (Not really essential anymore, but a lot of older assembly patches require it.)
+
+## Assembly macros
+### [attack_script](https://gist.github.com/tolmar/605cf2ad11dc4456cd0cb12f432cf9bc) by JTolmar
+* Macros that allow making custom attacks without assembly knowledge
+* Looks like weird Lisp
+### [menu_macros](https://gist.github.com/tolmar/e0e7bfa431b95456d0c9e59edadf343f) by JTolmar
+* Macros to make custom menu assembly easier (still not that easy)
+* Still looks like weird Lisp
 
 ## Optional
 ### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/tolmar/f89e6451c3db97b75554f21184589c8d) by JTolmar
