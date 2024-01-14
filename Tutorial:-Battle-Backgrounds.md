@@ -46,7 +46,7 @@ The distortion effects in Earthbound are achieved through HDMA, or "Horizontal D
 1.  **horizontal, smooth** - the background is displaced in a wave-like (sinusoidal) pattern horizontally.
 2.  **horizontal, interlaced** - the background is displaced in a wave-like pattern, but every second line is mirrored. This makes it look kind of like a helix?
 3.  **vertical, smooth** - the background is displaced in a wave-like pattern, vertically. In practice this doesn't look so much like a wave because of how the image was displayed on CRTs. It looks more like the image is refracting or sometimes even splitting.
-4. **unknown type 4** - this works like horizontal, interlaced, except it uses the compression and compression acceleration values to do a sort of skewing effect, where the lower a row is on the screen, the further displaced it is to the left or right. In-game this is only used during the final phase of the Giygas fight.
+4. **unknown type 4** - this works like horizontal, interlaced, except it uses the compression and compression acceleration values to do a sort of skewing effect, where the lower a row is on the screen, the further displaced it is to the left or right. In-game this seems to be unused?
 
 The bottom four values are listed as Unknown, but we actually do know what they do:
 
