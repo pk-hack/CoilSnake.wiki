@@ -52,9 +52,49 @@ After saving and compiling, this is what it should look like in-game:
 Wait! What about Battle sprites?
 With battle sprites, you can use any 15 colors (plus 1 transparent color) you want! Go nuts! More info in the [Battle Sprites](https://github.com/pk-hack/CoilSnake/wiki/Battle-Sprites) tutorial.
 
-### Unused Sprites
-For your convenience, all the unused sprites in SpriteGroups are:
-`408`, `383`, `366`, `338` to `342`, `191`, `032`, `038`, and `445`. There are also duplicate sprites of the teddy bear and dimondized party member. (Will add sprite numbers soon.)
+## Unused Sprites
+Currently, Coilsnake is unable to add additional sprites, meaning you always have to overwrite an existing one. Fortunately, you can do this without ruining any sprites actually used by the game! Here is a list of all the spritegroups that are completely unused, meaning you can overwrite them without any side effects:
+
+| Number | Description                                                                      |
+|--------|----------------------------------------------------------------------------------|
+| 31     | Tiny underworld Escargo Express Man                                              |
+| 32     | Tiny underworld Gonzales (Mach Pizza delivery guy)                               |
+| 38     | tiny underworld Ness Photo Pose                                                  |
+| 42     | King climbing ladder                                                             |
+| 43     | King climbing rope                                                               |
+| 191    | Mr. Saturn Pu-pu emote                                                           |
+| 192    | Black Zzz emote                                                                  |
+| 193    | Smoke/Thought bubbles emote                                                      |
+| 196    | Question mark emote                                                              |
+| 247    | Cracked tile                                                                     |
+| 250    | Steam                                                                            |
+| 251    | Whirlpool                                                                        |
+| 275    | Mother 1 Starman capsule                                                         |
+| 321    | Friendly mole (not in a hole)                                                    |
+| 338    | Poo jumping                                                                      |
+| 339    | Ness ghost jumping                                                               |
+| 340    | Paula ghost jumping                                                              |
+| 341    | Jeff ghost jumping                                                               |
+| 342    | Poo ghost jumping                                                                |
+| 345    | Unused Teddy Bear duplicate 1                                                    |
+| 351    | Heart emote                                                                      |
+| 354    | Ness' Mom sitting (unique to English game, Japanese game is simply an X instead) |
+| 355    | Unused Venus poses                                                               |
+| 358    | Top left door corner                                                             |
+| 366    | Smiley face flag emote                                                           |
+| 379    | Unused Teddy Bear duplicate 2                                                    |
+| 380    | Unused Teddy Bear duplicate 3                                                    |
+| 383    | Ness sleeping with hat on                                                        |
+| 400    | Sparrow                                                                          |
+| 408    | Money box                                                                        |
+| 431    | Small Monotoli secret door                                                       |
+| 445    | Everdred ghost                                                                   |
+| 452    | Cheering Sanchez brother                                                         |
+| 453    | Ness sleeping sitting up                                                         |
+| 454    | Paula sleeping sitting up                                                        |
+| 462    | Upper water wake                                                                 |
+| 463    | Lower water wake                                                                 |
+
 
 ## Palettes
 Use this tool: [SpriteGroup Palette Manipulator](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
