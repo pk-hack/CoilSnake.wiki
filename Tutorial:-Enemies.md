@@ -100,7 +100,6 @@ a 50% chance of choosing either action 3 or 4 the next turn, and then it repeats
 See also: the [Enemy Configuration Table](https://datacrystal.romhacking.net/wiki/EarthBound:Enemy_Configuration_Table) page on DataCrystal.
 
 ## Enemy Groups
-
 The groups of enemies encountered in battle are described in `enemy_groups.yml`, and allow you to control what types of enemies should be available in one group initially, what backgrounds should be displayed (see below for configuring these), and more. For example, let's take the group that makes up the Titanic Ant boss:
 
 ```yml
@@ -124,7 +123,19 @@ either be `run away if flag is unset` or `run away if flag is set`.
 - `Letterbox Size` - Indicates the size of the black bars at the top and bottom of the screen when
 entering battle mode; it can go from 0 to 3.
 
-_**Note:**_ The ID of the enemy group determines whether or not the party's sprites will flash and briefly become invincible after the conclusion of the battle. If the ID is less than `448` then the party will flash, otherwise they won't. (Enemies more than `448` will trigger boss swirls.)
+### Boss Battle Swirls and invulnerability after battles
+There are two properties that are controlled by the ID of the enemy group itself, instead of having a field in the table for them. These are:
+- All enemy groups less than 448 will make the party flash in the overworld and be temporarily invincible after winning.
+- All enemy groups with numbers 448 and above will have the boss battle swirl
+
+If you want to change this cutoff point, and move it to earlier or later group numbers, use this simple ASM patch (Thanks Messianic!):
+```
+//Moving Boss Swirl to battle group X instead of 448
+ROM[0xC25FC9] = CMP_i(0x##)
+ROM[0xC2E94E] = CMP_i(0x##)
+```
+
+## Adding these groups to the map 
 
 However, defining the enemy groups is insufficient for them to be used; you also need to specify how they should be handled on the map in `map_enemy_groups.yml`; you can later use these definitions in the EB Project Editor. Each map group is divided into two sub-groups, the first to be used before the flag is set, the second used after the flag is set. Each sub-group randomly selects an enemy group to present to the player. For example, here is the definition for one of the groups found early on in Onett, initially made up of Spiteful Crows, later on made up of Starmen and Evil Eyes:
 
