@@ -236,6 +236,36 @@ _Note - The following changes are required in order for this script to work prop
 
 ![0.png](https://ssl-forum-files.fobby.net/forum_attachments/0047/1768/0.png)
 
+### [New Controls](https://github.com/ShadowOne333/MaternalBound-Redux/blob/master/ccscript/asm_controls.ccs) by ShadowOne333.
+* [Original/Old hack](https://www.romhacking.net/hacks/1111/) made by Herringway, rewritten for CoilSnake by ShadowOne333
+* Script reworked by cooprocks123e for CoilSnake's new Expanded NPC Config Table.
+* A Button can now check objects and talk to people. The L Button can also be used for this.
+* Attempting to interact with the uninteractable (nothing in front) no longer produces a “No problem here.” message.
+* "Check" and "Talk to" have been removed from the menu to clean it up, since now the A Button does both functions.
+* Start Button will now open up the Town Map, while pressing Start, A or B will close it down.
+* X Button now opens the inventory menu.
+
+_Note - The following changes are required in order for this script to work properly:_
+1. Modify Windows #0 height from 8 to 6.
+
+2. Modify the "Out of Battle" texts inside _text_misc.yml_ to match the following:
+
+`  Out of Battle Menu:`
+
+`  Check: Check`
+
+`  Equip: Status`
+
+`  Goods: Equip`
+
+`  PSI: PSI`
+
+`  Status: Status`
+
+`  Talk to: Goods`
+
+3. Additionally, every reference to the 'X' or 'Y' buttons found within the game's script **should** be changed accordingly.
+
 ### [Name-Printing Commands](https://gist.github.com/PhoenixBound/30b90b46d155076aebb47773932dc4ca) by PhoenixBound
 * A collection of commands to deal with the names of playable character names and other strings character-by-character.
 * Effects include printing names slowly, making them randomly "corrupt" like in the final boss fight with the player name, and finding how long they are.
