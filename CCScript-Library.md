@@ -21,6 +21,11 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [menu_macros](https://gist.github.com/tolmar/e0e7bfa431b95456d0c9e59edadf343f) by JTolmar
 * Macros to make custom menu assembly easier (still not that easy)
 * Still looks like weird Lisp
+### [battle_menu](https://gist.github.com/tolmar/b19f795a6a153740ed0860bb40f8b395) by JTolmar
+* Macros to make it easy to edit the main battle menu (the bash/goods/psi/spy/pray/mirror menu)
+* Also edits the autofight AI!
+* Requires menu_macros.ccs
+* I sure hope you like weird Lisp
 
 ## Optional
 ### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/tolmar/f89e6451c3db97b75554f21184589c8d) by JTolmar
