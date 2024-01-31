@@ -9,7 +9,7 @@ The Super Nintendo has 8 slots reserved for sprite palettes in its hardware. Not
 You may notice there is a file in your project called `sprite_group_palettes.yml`, which contains the 8 palettes and the RGB values they have. But don't go right in changing them, or else Coilsnake will yell at you and you will cry. This is because if you change a palette, then suddenly every sprite that used to use that palette will now use a nonexistent palette. In order for this to work, you also need to go through every single sprite and make it use an existing palette, either forcing them to use the modified one or force them to use a different one.
 
 ### The Spritegroup Palette Manipulator
-Chaz has blessed us all and created a wonderful tool that will automate a lot of the work for us. Find it here:
+Chaz has blessed us all and created a wonderful tool that will automate a lot of the work for us! Find it here:
 
 https://www.compnode.net/coilsnake/spritegroup-palettes.html
 
