@@ -184,6 +184,9 @@ These scripts make it so you can add new entries to several tables! Please note 
 
 ## New Gameplay Features
 
+### [Per level message](https://gist.github.com/tolmar/bb4d2161ad6555fa79b4b65a16188e60) by JTolmar
+* Gives each character/level its own unique CCS message that plays right after the "is now level X" message
+
 ### [Checkable People](https://gist.github.com/tolmar/f56d9db4222afcc9d18f9d3adbc9b854) by JTolmar
 * Makes it so specific NPCs can be both "check"ed and "talk to"ed.
 
