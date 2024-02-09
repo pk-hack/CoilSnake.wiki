@@ -118,6 +118,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Lets you edit which window flavor is used on the file select menu
 * "Naming Screen Character Animation Changer" can be used to also select it by default
 
+### [Multiple BGs for the new game setup](https://gist.github.com/Vittorioux/70791ee919cf82f77e2e88f45d3917e2) by Vittorio
+* Lets you have three different backgrounds for the new game setup, with a fade out and fade in.
+* One for the file select menu, one for the new game setup, and one for the naming screen.
+* asm65816.ccs is needed for this script to work.
+
 ### [Edit the Time Spent on the Three Logos](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s
 * As the title entails, this script makes changing the time spent on each of the three logos much more accessible via ROM overwrite commands and simple ASM.
 * asm65816.ccs is needed for this script to work.
