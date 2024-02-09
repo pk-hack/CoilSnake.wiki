@@ -119,7 +119,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 * "Naming Screen Character Animation Changer" can be used to also select it by default
 
 ### [Multiple BGs for the new game setup](https://gist.github.com/Vittorioux/70791ee919cf82f77e2e88f45d3917e2) by Vittorio
-* Lets you have three different backgrounds for the new game setup, with a fade out and fade in.
+* Lets you have three different backgrounds during the file select menu at the start of the game, with a fade out and fade in.
 * One for the file select menu, one for the new game setup, and one for the naming screen.
 * asm65816.ccs is needed for this script to work.
 
