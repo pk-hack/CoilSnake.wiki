@@ -189,6 +189,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 
 ## New Gameplay Features
 
+
+### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
+* Now you can have more than one boss enemy in battle and killing one will not destroy the other!
+
 ### [Per level message](https://gist.github.com/tolmar/bb4d2161ad6555fa79b4b65a16188e60) by JTolmar
 * Gives each character/level its own unique CCS message that plays right after the "is now level X" message
 
