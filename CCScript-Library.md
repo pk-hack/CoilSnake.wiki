@@ -83,6 +83,13 @@ These scripts make it so you can add new entries to several tables! Please note 
 * It also includes a movscr command to summon flyover text whenever you like, as well as an example script you can use.
 * Requires asm65816 and movscr_codes.
 
+### [Extended Enemy Groups Table](https://gist.github.com/Vittorioux/d40c24bc1aafd8545b0fbdbd64f985ea) by Vittorio
+* The game normally has 484 enemy groups, but this script lets you add more (in addition to editing the existing ones).
+* Now you can also mark each group individually as a normal or boss one (instead of what the game does, i.e. groups 448 and higher marked as bosses).
+* This script doesn't expand the Map Enemy Groups table!
+* This script overwrites the `enemy_groups.yml` file in your project folder.
+* There's a small incompatibility with the newer versions of EbProjEd in Enemy Mode loading the new groups (past 483).
+
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * EB++ does various things:
   - adds more event flags to the game
