@@ -3,7 +3,7 @@ This is probably one of the simplest steps! All you have to do is edit:
 * enemy_configuration_table.yml
 * item_configuration_table.yml
 
-Simple, right!
+Simple, right?
 
 ## Enemy Configuration Table
 
@@ -30,7 +30,7 @@ In my translation, since Portuguese doesn't need the neutral form, I used neutra
 
 First things first. You need to set the "THE" flag to 0 for all enemies and then update the gender for all enemies to reflect the gender of their name as outlined above.
 
-The next thing you need to know is how the control code [1C 14 XX] works. It checks the gender or number of the USER in a line (represented in ccscript as {user}). So if there is text somewhere, especially in battle, where you want to insert an article before the {user}, you can use a combination of two control codes: [1C 14 XX] and [09 XX {e(label)} ...]
+The next thing you need to know is how the control codes [1C 14 XX] and [1C 15 XX] work. [1C 14 XX] checks the gender or number of the USER in a line (represented in ccscript as {user}). So if there is text somewhere, especially in battle, where you want to insert an article before the {user}, you can use a combination of three control codes: [1C 14 XX], [1C 15 XX], and [09 XX {e(label)} ...]
 
 [1C 14 02] checks for number (for example, the number of enemies in a fight), and [1C 14 01] checks for gender.
 
@@ -79,22 +79,29 @@ I know that is a lot of information, but here is a basic example. Again, this is
     l_plural_neutral:
         "e {user}." eob
 
-This can be used in a TON of places in the game. Anywhere you need to determine gender or number, experiment with 14 1C!
+This can be used in a TON of places in the game. Anywhere you need to determine gender or number, experiment with 1C 14!
 
-NOW! The most important part of all of this is that this has some SERIOUS limitations. The basic of it is: In combat, every ability has a USER and a TARGET. The USER works with [ 1C 14 XX ] but TARGET does not. And because of this, out of the box battle text will be inconsistent with how it uses articles. If an enemy is a user you will get the article to appear, but it will not work out with when the enemy is a target, and having articles show up only half the time is messy. Here is an example from Portuguese again:
+NOW! Moving onto *targets* of actions. In combat, every ability has a USER and a TARGET. The USER works with [1C 14 XX] but the TARGET instead uses [1C 15 XX]. [1C 15 XX] works almost exactly the same as [1C 14 XX], but it describes the enemy associated with `{target}` in CCScript. That means [1C 15 01] gets the gender of the target, and [1C 15 02] gets the number of enemies on the target's side.
 
-I added code to check for USER gender and number, and I attempted to do the same with TARGET situations. Here were my results:
+This does mean that we need twice as many labels as before. But we can save space by not referring to the same text twice:
 
-Notice here that the O (Masculine singular "The" in Portuguese) is there:
-O Guarda de Pedra atacou com um golpe destruidor!
+    // Here we check 1C 15 02, which checks number
+    // If we get back 1 we have only ONE, and we jump to where we handle singular
+    // Otherwise we start writing the line for a group, and then jump to where we handle gender for it
+    l_describe_all_targets_sentence_beginning:
+        "[1C 15 02][09 01 {e(l_target_one_gender)}]O grupo d" goto(l_target_group_gender) eob
 
-Now here is a line when the same enemy is a TARGET:
+    // This is where we handle singular, which means we need to check gender
+    l_target_one_gender:
+        "[1C 15 01][09 03 {e(l_singular_male)} {e(l_singular_female)} {e(l_singular_neutral)}]" eob
 
-Guarda de Pedra sentiu uma tontura e perdeu 15 HP!
+    // This is where we determine the gender with a group
+    l_target_group_gender:
+        "[1C 15 01][09 03 {e(l_plural_male)} {e(l_plural_female)} {e(l_plural_neutral)}]" eob
 
-Articles weren't working. The code to CHECK and ATTEMPT to show the article was there with the enemy as a target, but it just wasn't working out.
+Sadly, [1C 15 XX]'s purpose wasn't known at the time when EarthBound was translated into Portuguese. The English translators never needed to use it anywhere. Because of that, the Portuguese translation had no consistent way of displaying articles for enemy names. Ultimately I decided to only use the checks for the first line when encountering enemies, which allowed me to handle lines for the number and gender of an enemy in that first line, and then after that I just displayed the name without articles.
 
-Ultimately I decided to only use the checks for the first line when encountering enemies, which allowed me to handle lines for the number and gender of an enemy in that first line, and then after that I just displayed the name without articles. I know this will work for some languages better than others, but it's the best solution with the system as it exists now. If you REALLY need to show articles everywhere, you'll need to request some custom ASSEMBLY work.
+These article and gender systems will work better for some languages better than others. If your language doesn't fit the same pattern (there are more types of nouns, or the "the" flag needs to be used and be smarter), you may get by with some of the loopholes described here (repurposing the neuter gender for dropping "the," for example. But in many cases, to get *everything* correct, you'll need to request some custom ASSEMBLY work.
 
 ## Item Configuration Table
 
@@ -105,11 +112,11 @@ For a translation, all you will need to edit is the item's Name. But you may be 
 
 That is a really good question. Coilsnake doesn't handle item genders. So how do we add appropriate articles to items? It's actually fairly simple. All you have to do is download these three files:
 
-* [asm65816.ccs](https://github.com/ShadowOne333/EarthBound-Spanish-Translation/raw/master/ccscript/asm65816.ccs) - This file contains ASM * instructions. You will need this for any kind of ccscript hacking. DO NOT EDIT THIS FILE.
+* [asm65816.ccs](https://github.com/ShadowOne333/EarthBound-Spanish-Translation/raw/master/ccscript/asm65816.ccs) - This file contains ASM * instructions. You will need this for any kind of ccscript hacking. DO NOT EDIT THIS FILE. (A copy of this file is also linked on the [CCScript Library](CCScript-Library).)
 * [itemarticles.ccs](https://www.dropbox.com/s/1lsem9kfhpp0ofg/itemarticles.ccs?dl=0) - This contains a lot of technical stuff. DO NOT EDIT THIS FILE.
 * [data_gender.ccs](https://www.dropbox.com/s/1cg7fav694z89m4/data_gender.ccs?dl=0) - This file coordinates all the articles for all the items.
 
-You can go ahead and add these three files to the ccscript folder in your Coilsnake project folder. Then, what you will have to do is edit the data_gender.ccs file, updating the definite and indefinite articles (which are currently in portuguese) to your language. These articles follow the order of the items listed in item_configuration_table.yml, so you can check that file to be sure to use the correct article for the correct item.
+You can go ahead and add these three files to the ccscript folder in your Coilsnake project folder. Then, what you will have to do is edit the data_gender.ccs file, updating the definite and indefinite articles (which are currently in Portuguese) to your language. These articles follow the order of the items listed in item_configuration_table.yml, so you can check that file to be sure to use the correct article for the correct item.
 
 Now that you have edited the data_gender.ccs file, you can go ahead and edit the main text files, replacing the control code [1C 05 00] with {call(data_gender.item_article)} for indefinite articles and {call(data_gender.item_def_article)} for definite articles.
 
@@ -139,7 +146,7 @@ You will see something like this for the Franklin Badge:
         newline
         " <[1C 05 01]>" next
 
-The code[1C 05 XX] is how CCScript determines which item is being loaded.
+The code [1C 05 XX] is how CCScript determines which item is being loaded.
 To know exactly what code belongs to what item, download the following text file with the list of the items find in EarthBound with their corresponding HEX value for the code
 
 * [item_codes.txt](https://www.dropbox.com/s/p6g5usegtpswjl9/Item%20codes.txt?dl=0) - This file contains a list of all the items found in EarthBound with their corresponding HEX value.
