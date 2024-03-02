@@ -8,14 +8,14 @@ This guide will hopefully instruct you in all the basic techniques required to g
 
 EarthBound, like any other console game, can have its data extracted and manipulated on a computer with special tools that are able to grab its ROM (Read-Only Memory) from its cartridge, where all the game's programming and art is located. The ROM can then be passed through something called an emulator, which attempts to recreate an SNES environment so that you can play EarthBound on a personal computer.
 
-Once you have your ROM, you'll need to get an emulator. [Snes9x](https://github.com/snes9xgit/snes9x/releases) is highly recommended, as it works on Windows and Linux, possesses a plethora of features, and is easy to use. For Mac OS X, get [BSNES](https://www.bannister.org/software/bsnes.htm).
+Once you have your ROM, you'll need to get an emulator. [Mesen](https://mesen.ca/) is highly recommended, as it works on Windows and Linux, possesses a plethora of features useful to hack creators, and is easy to use. For macOS, get [Snes9X](https://github.com/snes9xgit/snes9x/releases). Other options with different strengths are also linked on the [home page of this wiki](Home#recommended-emulators).
 
 Now that you have the game data on your computer, you can start experimenting with it. To do so, you can either manually tweak the ROM's hexadecimal values (a technique that this tutorial doesn't cover, but would be useful if your objective is to poke around and research how to edit new aspects of the game), or you can use some of the many tools that have been written over the years to automate this process considerably (particularly useful if you're more or an artist than a programmer). This manual will focus on CoilSnake, as well as other tools the community uses in tandem with it.
 
 ## Well, okay, so what about Mother? And Mother 3?
-For various reasons, EarthBound Zero and Mother 3 haven't been researched/experimented with by the community as much as EarthBound. In the case of the former, this is mostly because people have found it less interesting/rewarding to work with an NES-based game engine, and in the case of Mother 3, the way things are organized in the ROM makes it really hard to modify or add things.
+For various reasons, EarthBound Beginnings and Mother 3 haven't been researched/experimented with by the community as much as EarthBound. In the case of the former, this is mostly because people have found it less interesting/rewarding to work with an NES-based game engine, and in the case of Mother 3, the way things are organized in the ROM makes it really hard to modify or add things.
 
-However, the PK Hack board of the STARMEN.NET forums has a [full list of tools](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Resources-Hacks-Index-Thread/first) that includes a few things relating to EarthBound Zero and Mother 3. These tools will not be covered in this guide.
+However, the PK Hack board of the STARMEN.NET forums has a [full list of tools](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Resources-Hacks-Index-Thread/first) that includes a few things relating to EarthBound Beginnings and Mother 3. These tools will not be covered in this guide.
 
 ## What do I need to start hacking?
 
@@ -25,9 +25,7 @@ _Note: For instructions on how to run CoilSnake on Mac/Linux, see [DEVELOPMENT.m
 
 **Text editor**: Apart from an appropriate operating system, you'll need various standard utilities to edit game files: a text editor to edit .yml files, such as [Notepad++](https://notepad-plus-plus.org/), [VS Code](https://code.visualstudio.com/), [Atom](https://atom.io/), or Gedit (Linux). A traditional word processor like Microsoft Word is unlikely to work.
 
-**Image editor**: Photoshop is the industry standard for image editing, but it's extremely expensive. If you can't afford it, there are many alternatives that were actually made with pixel art in mind, like [GraphicsGale](https://graphicsgale.com/us/), which is free, or [Aseprite](https://www.aseprite.org/), which isn't free, but is very popular among pixel artists.
-
-NOTE: While GIMP is an extremely popular open-source Photoshop alternative, it saves the transparent background color in a way that CoilSnake can't read, so it is not recommended.
+**Image editor**: Photoshop is the industry standard for image editing, but it's extremely expensive. If you can't afford it, there are many alternatives that were actually made with pixel art in mind, like [GraphicsGale](https://graphicsgale.com/us/), which is free, or [Aseprite](https://www.aseprite.org/), which isn't free, but is very popular among pixel artists. [GIMP](https://www.gimp.org/) is also an extremely popular open-source Photoshop alternative. (Note: some older versions of GIMP saved transparent colors in a different way than CoilSnake expects. This shouldn't be an issue with the latest version, however.)
 
 **Dependencies**: Individual programs might have third-party dependencies, or might even depend upon
 each other to work. Each tool's documentation will outline what is needed.
@@ -45,5 +43,5 @@ Much of the content of this tutorial was sourced (with permission) from [Lyrosit
 - [Custom Overworld Sprite Palettes](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
 - [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
 - [CCScript Language Reference](https://starmen.net/pkhack/ccscript/CCScript.html)
-- [EarthBound ROM Explorer](https://earthbound-rom-explorerr.herokuapp.com)
-- [Data Crystal's page on the game](https://datacrystal.romhacking.net/wiki/EarthBound)
+- [ebasm](https://github.com/Tripped/ebasm)
+- [DataCrystal's page on the game](https://datacrystal.tcrf.net/wiki/EarthBound)
