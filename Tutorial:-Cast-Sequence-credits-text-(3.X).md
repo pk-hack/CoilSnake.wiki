@@ -3,7 +3,7 @@
 The Cast sequence text is stored into the ROM as a compressed graphic, located in the data bank 21DA35-21E6E6.
 You can rely on the tutorial found in Part VII of the Translation tutorial to decompress, edit and compress the text for the Cast Sequence text back into the game:
 
-* [Export and Modify Compressed Graphics](https://github.com/mrtenda/CoilSnake/wiki/Tutorial%3A-Export-and-Modify-Compressed-Graphics)
+* [Export and Modify Compressed Graphics](Tutorial%3A-Export-and-Modify-Compressed-Graphics)
 
 I purposefully made that section with the Cast Sequence in mind, you can basically just follow that section step by step and end up with most of the graphics already translated for your game!
 Although, there's two parts which encapsulate the Cast sequence text:
@@ -12,7 +12,7 @@ Although, there's two parts which encapsulate the Cast sequence text:
 * Raw text and ASM code for Paula's mom, Paula's dad and Poo's master.
 
 In case you need to expand or shorten the length of a certain name, you can take these info into consideration:
-https://datacrystal.romhacking.net/wiki/EarthBound:Formatting_For_Cast_Sequence_Text
+https://datacrystal.tcrf.net/wiki/EarthBound/Formatting_For_Cast_Sequence_Text
 
 Just be sure to make the proper changes in the compressed graphics when it comes to number of tiles (in length), and make the proper changes in the Hex data, that should give you any required space to translate each Cast text.
 
