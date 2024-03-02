@@ -9,8 +9,8 @@ Written guides on many different topics are in the sidebar to the right -->
 ## Useful resources
 - [ebsrc](https://github.com/Herringway/ebsrc/)
 - [EarthBound ROM Explorer](http://earthbound-rom-explorerr.herokuapp.com/)
-- [DataCrystal notes](http://datacrystal.romhacking.net/wiki/EarthBound)
-- [DataCrystal notes for EarthBound Beginnings](https://datacrystal.romhacking.net/wiki/Mother)
+- [DataCrystal notes](http://datacrystal.tcrf.net/wiki/EarthBound)
+- [DataCrystal notes for EarthBound Beginnings](https://datacrystal.tcrf.net/wiki/EarthBound_Beginnings)
 - [SpriteGroup Palette Manipulator](https://forum.starmen.net/forum/Community/PKHack/SpriteGroup-Palette-Manipulator/first)
 - [Pixel Patterns (Useful for battle backgrounds.)](https://covorsorin.github.io/pixel-patterns/)
 - [PSI Animation Editor](https://github.com/jeffman/EbPsiAnimationEditor/releases)
@@ -23,7 +23,8 @@ In addition to the written tutorials, Gabbi aka Rickisthe1 has created a few vid
 - [Map Editing](https://www.youtube.com/watch?v=9_miFW20pA0)
 
 ## Recommended emulators
-- [snes9x](https://www.snes9x.com/downloads.php) (Tried & true)
-- [Mesen-S](https://www.mesen.ca/snes/download.php) (Has useful debugging features)
+- [ares](https://ares-emu.net/download) (Very accurate SNES emulator)
+- [snes9x](https://github.com/snes9xgit/snes9x/releases) (Tried & true)
+- [Mesen](https://www.mesen.ca/) (Has useful debugging features)
 - [bsnes-plus](http://bsnes.revenant1.net/) (Also has some debugging features)
 - ~~ZSNES lmao~~
