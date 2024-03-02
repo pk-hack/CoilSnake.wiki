@@ -97,7 +97,7 @@ a 50% chance of choosing either action 3 or 4 the next turn, and then it repeats
 - `Type` - Possible values: `normal`, `metal`, and `insect`
 - `Unknown` - This possibly has something to do with the enemy's IQ stat, but we don't know if it ever gets used for anything
 
-See also: the [Enemy Configuration Table](https://datacrystal.romhacking.net/wiki/EarthBound:Enemy_Configuration_Table) page on DataCrystal.
+See also: the [Enemy Configuration Table](https://datacrystal.tcrf.net/wiki/EarthBound/Enemy_Configuration_Table) page on DataCrystal, and the [`enemy_data` structure](https://github.com/Herringway/ebsrc/blob/7ac2f2e5250fae88f23f19dfe2f55fd6cbf60592/include/structs.asm#L141-L188) in ebsrc.
 
 ## Enemy Groups
 The groups of enemies encountered in battle are described in `enemy_groups.yml`, and allow you to control what types of enemies should be available in one group initially, what backgrounds should be displayed (see below for configuring these), and more. For example, let's take the group that makes up the Titanic Ant boss:
