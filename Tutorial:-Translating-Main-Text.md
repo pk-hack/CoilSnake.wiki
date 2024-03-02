@@ -1,6 +1,6 @@
 # Translating the Main Game Text
 ## Getting Started with CoilSnake
-The first thing you'll need to do is get [CoilSnake](http://kiij.github.io/CoilSnake/) set up on your computer. Make sure you at least have CoilSnake 2.1, but I would always recommend downloading the latest. The AWESOME thing about CoilSnake these days is it has CCScript and CCScriptWriter stuff baked right into it, so that's super helpful. Just go to that link, hit the download link, and follow the directions.
+The first thing you'll need to do is get [CoilSnake](http://pk-hack.github.io/CoilSnake/) set up on your computer. This guide was written in the days of CoilSnake 2.1, but I would always recommend downloading the latest. The AWESOME thing about CoilSnake these days is it has CCScript and CCScriptWriter stuff baked right into it, so that's super helpful. Just go to that link, hit the download link, and follow the directions.
 
 ## Creating your Translation Project
 Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how to get one, but they're pretty easy to find. Just ask your pal Google and don't click on any questionable ads/links in the process.
