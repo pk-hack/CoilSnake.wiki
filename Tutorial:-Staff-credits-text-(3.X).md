@@ -122,7 +122,7 @@ For example, this is how Shigesato Itoi will be written with that font in the CC
 
 This part is not difficult at all.
 
-Basically, you have to do the same thing you did in the [Modifying Game Fonts](https://github.com/kiij/CoilSnake/wiki/Tutorial%3A-Modifying-Game-Fonts) section of this tutorial.
+Basically, you have to do the same thing you did in the [Modifying Game Fonts](Tutorial%3A-Modifying-Game-Fonts) section of this tutorial.
 
 You add your custom character to the credits.png font, and then simply call it into the CCS file according to where it is located in the Font and the HEX value that position takes.
 
