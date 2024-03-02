@@ -39,9 +39,9 @@ Start a menu with `menu{`. You can then add options to this menu with `"Option t
 Additionally, `default` can be used to specify what text should be printed if the player presses B. If no default option is specified, the game will continue printing whatever text comes after the menu option.
 
 ## Control codes
-Control codes are how the game does all sorts of things. In fact, CCScript commands are actually control codes with a fancy coat of paint. Unfortunately, however, the current version of CCScript does not have aliases for every control code, and there are some handy functions that you may like to use. There is a list of control codes and their uses available on DataCrystal [here.](https://datacrystal.romhacking.net/wiki/EarthBound:Control_Codes)
+Control codes are how the game does all sorts of things. In fact, CCScript commands are actually control codes with a fancy coat of paint. Unfortunately, however, the current version of CCScript does not have aliases for every control code, and there are some handy functions that you may like to use. There is a list of control codes and their uses available on DataCrystal [here.](https://datacrystal.tcrf.net/wiki/EarthBound/Control_Codes)
 
-Control codes are slightly odd compared to commands as they must be *within* quotation marks to function. For instance, `"@Hello [03]"` and `"@Hello" next`. These are functionally identical, as `next` is an alias for `"[03]"`, but the difference is that the control code is within quotation marks.
+Control codes are slightly odd compared to commands as they must be *within* quotation marks to function. For instance, `"@Hello[13]"` and `"@Hello" wait`. These are functionally identical, as `wait` is an alias for `"[13]"`, but the difference is that the control code is within quotation marks.
 
 ### `byte`, `short`, and `long`
 In the Data Crystal documentation of control codes, you'll notice that arguments are presented as "XX XX" or "YY" or even "XX XX XX XX".
