@@ -1,6 +1,6 @@
 Flags are a collection of on-off switches the game stores to your save file to mark plot progress, presents opened, and things of that nature. You can set or unset them, and the game will remember the last of these you did. They all start out unset.
 
-Most flags don't have any inherent meaning in the game's engine (see below for exceptions), they just mean however the script uses them. A collection of how the original game uses flags is [listed on Data Crystal](https://datacrystal.romhacking.net/wiki/EarthBound:Flags). 
+Most flags don't have any inherent meaning in the game's engine (see below for exceptions), they just mean however the script uses them. A collection of how the original game uses flags is [listed on Data Crystal](https://datacrystal.tcrf.net/wiki/EarthBound/Flags). 
 
 Several of the yml files that CoilSnake produces use flag controls:
 * enemy_groups.yml has "Fear Event Flag" which controls when enemies run away from you
@@ -38,7 +38,7 @@ define saturnIsInYourParty =    flag 0x1D
 define bossFight1Finished =     flag 0x1E //Use this to prevent the player from beating the first boss, walk away, walk back, and trigger the fight again
 //Put more flags here as needed!
 
-command initialize //run this when the game initializes!
+initialize: //run this when the game initializes!
   set(flags.jeff_visible)
   unset(flags.jeff_in_party)
   unset(flags.maxwellConvo_1)
@@ -53,7 +53,7 @@ command initialize //run this when the game initializes!
   eob
 ```
 
-Notice how I include helpful comments to remind myself what each of these are for. The `initialize` command sets each flag to what it's supposed to be set to at the start of the game, and is meant to be called during my new `newgame_startup()` block! **(TODO: Link to a part of this tutorial that covers what this command does)**
+Notice how I include helpful comments to remind myself what each of these are for. The `initialize` script sets each flag to what it's supposed to be set to at the start of the game, and is meant to be `call`ed during my new `newgame_startup()` block! **(TODO: Link to a part of this tutorial that covers what these commands do)**
 
 When you define a flag, it only works within the context of the ccscript file it's in. But if you do it like _this_, you can use all of your flags in every ccscript file! All you have to do is refer to it as `flags.[insert what you named the flag here]`. 
 
