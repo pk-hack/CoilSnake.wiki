@@ -15,16 +15,9 @@ Written guides on many different topics are in the sidebar to the right -->
 - [Pixel Patterns (Useful for battle backgrounds.)](https://covorsorin.github.io/pixel-patterns/)
 - [PSI Animation Editor](https://github.com/jeffman/EbPsiAnimationEditor/releases)
 
-## Video tutorials
-In addition to the written tutorials, Gabbi aka Rickisthe1 has created a few videos if that's more your thing!
-
-- [Set Up & Getting Started](https://www.youtube.com/watch?v=Cg_j-MJvt2U)
-- [Sprite Editing](https://www.youtube.com/watch?v=1TnXc4Y3no0)
-- [Map Editing](https://www.youtube.com/watch?v=9_miFW20pA0)
-
 ## Recommended emulators
-- [ares](https://ares-emu.net/download) (Very accurate SNES emulator)
+- [Mesen](https://www.mesen.ca/) (Has useful debugging features, and is accurate)
 - [snes9x](https://github.com/snes9xgit/snes9x/releases) (Tried & true)
-- [Mesen](https://www.mesen.ca/) (Has useful debugging features)
 - [bsnes-plus](http://bsnes.revenant1.net/) (Also has some debugging features)
+- [ares](https://ares-emu.net/download) (Very accurate SNES emulator)
 - ~~ZSNES lmao~~
