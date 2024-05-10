@@ -352,6 +352,11 @@ _Note - The following changes are required in order for this script to work prop
 * Automatically disables itself when you are in a dungeon.
 * Will still run the original refresh script (which only serves to spawn the Buzz Buzz sprite if he is with you.)
 
+### [Redistribute Map Tilesets](https://gist.github.com/esorth/7443d116d1c56b4acc2977329337eedf) by esorth
+* Redistributes tileset character (minitile) graphics data between foreground and background to effectively allow cramming more usable graphics into a tileset.
+* Configurable on a per-tileset basis.
+* Not currently compatible with EbProjEdit, so generally only useful to modders willing to hand edit map data.
+
 ## Debugging and bug fixes
 
 ### Y Button Spawn Control Patch by Chaz
