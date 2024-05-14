@@ -43,10 +43,10 @@
 ### Map Editing
 * [[EB Project Editor]]
 * [[Tile Data]]
+  * [[Graphical Animations]]
 * [[Tile Editor]]
-   * [[Collision Data]]
-   * [[Adding Map Palettes]]
-* [[Graphical Animations]]
+* [[Collision Data]]
+* [[Adding Map Palettes]]
 * [[Map Editor | Tutorial: Map Editor]]
 * [[Doors | Tutorial: Door Editor]]
 * [[Warp Styles]]
