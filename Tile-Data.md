@@ -1,5 +1,3 @@
-# Tile Data
-
 Any addresses and data structures mentioned here are specifically for EarthBound (USA), on the SNES. Mother 2 on the SNES works basically the same way, just with different addresses. Mother 2's GBA port seems to work a lot differently, though. This guide will go over how CoilSnake stores the data in a project, rather than just how the data is actually stored in the ROM. Complete support for everything map-related in EarthBound would require some things that the current tools just don't support. 
 
 ## Tilesets
