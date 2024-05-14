@@ -42,6 +42,7 @@
 
 ### Map Editing
 * [[EB Project Editor]]
+* [[Tile Data]]
 * [[Tile Editor]]
    * [[Collision Data]]
    * [[Adding Map Palettes]]
