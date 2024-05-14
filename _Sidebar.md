@@ -46,6 +46,7 @@
 * [[Tile Editor]]
    * [[Collision Data]]
    * [[Adding Map Palettes]]
+* [[Graphical Animations]]
 * [[Map Editor | Tutorial: Map Editor]]
 * [[Doors | Tutorial: Door Editor]]
 * [[Warp Styles]]
