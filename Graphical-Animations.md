@@ -167,14 +167,4 @@ Entry Resulting Pointer ROM Address
 ```
 ## Endianness
 
-The Super Nintendo is a Little Endian machine, meaning that bytes are processed with the
-least significant digit first. The “normal” way that would be most natural for humans is called
-Big Endian, where the largest digits are first.
-For example, the decimal number 41,394 would be 0x A1B2 in hexadecimal. But when
-writing it in the little endian format, you’d break it into the digits A1 and B2, then switch
-them around, giving us B2 A1.
-Not all forms of data on the SNES are written in little endian, as that depends on how the
-programmers chose to make their code work. However, pointers almost always are, as you
-can see in the graphic pointer table above (the Resulting Pointer column is just the Entry
-column but in reverse order) and as you’ve also seen most of the data used in the config
-tables is little endian as well.
+The Super Nintendo is a Little Endian machine, meaning that bytes are processed with the least significant digit first. The “normal” way that would be most natural for humans is called Big Endian, where the largest digits are first. For example, the decimal number 41,394 would be `0xA1B2` in hexadecimal. But when writing it in the little endian format, you’d break it into the digits `A1` and `B2`, then switch them around, giving us `B2 A1`. Not all forms of data on the SNES are written in little endian, as that depends on how the programmers chose to make their code work. However, pointers almost always are, as you can see in the graphic pointer table above (the Resulting Pointer column is just the Entry column but in reverse order) and as you’ve also seen most of the data used in the config tables is little endian as well.
