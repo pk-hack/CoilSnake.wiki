@@ -45,7 +45,7 @@ when used together with 0x08, submerses NPCs deeper than normal ("deep water") c
 ```
 Only the foreground tiles ever render in front of sprites, never background tiles.  The difference between the bits `0x01` and `0x02` is that for 0x01, a sprite entity positioned on that tile will have the lower half of the sprite reduced in priority and rendered behind foreground tiles. For 0x02, the upper half of the sprite will be reduced in priority and rendered behind foreground tiles. (And combined `0x03` will have both halves of the sprite rendered behind foreground tiles.
 
-In the ROM, 32-bit pointers to arrangements are stored in a table at `$EF10AB`. The arrangement data itself is compressed. It goes through the first metatile left to right, top to bottom, then the second metatile, then the third, etc. The game does not store more metatiles than necessary; in the vanilla game, fat tileset 0 contains 832 metatiles, while fat tileset 1 contains 845 metatiles.
+In the ROM, 32-bit pointers to arrangements are stored in a table at `$EF10AB`. The arrangement data itself is compressed. It goes through the first metatile left to right, top to bottom, then the second metatile, then the third, etc. The game does not store more metatiles than necessary; in the vanilla game, fat tileset 0 contains 832 metatiles, while fat tileset 1 contains 845 metatiles.)
 
 In the ROM, 32-bit pointers to all the collision data for each fat tileset are stored in a table at `$EF117B`. The data at this address is an array of (up to) 960 near pointers of some constant bank (in the vanilla game, this is bank D8; there are `LDA #CollisionDataBank` instructions at `$C00D48` and at `$C00DCA`). This structure allows every fat tileset to share the same collision data to save space.
 
