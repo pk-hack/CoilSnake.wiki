@@ -28,7 +28,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * I sure hope you like weird Lisp
 
 ## Optional
-### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/tolmar/f89e6451c3db97b75554f21184589c8d) by JTolmar
+### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/Supremekirb/0f6b1566094cb71b3c40114e9254db50) by JTolmar (additions by Supremekirb)
 * If you're using Notepad++, this adds syntax highlighting for .ccs files to it. Add it from Language -> User Defined Language -> Open User Defined Language folder.
 
 ## Expansion scripts
