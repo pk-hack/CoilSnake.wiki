@@ -10,7 +10,7 @@ CoilSnake conveniently dumps all of the sprites in the game to PNGs that you can
 
 Let's take a look at Ness's sprite, `001.png`. This is what your screen should look like:
 
-![Ness's sprite open in GraphicsGale](https://i.imgur.com/TIpzHO2.png)
+![Ness's sprite open in GraphicsGale](https://github.com/pk-hack/CoilSnake/assets/13182187/0f687ce9-0ecd-486c-a19b-9169bf80cffc)
 
 Edit this sprite any way you like! If you're working on a playable character, be sure to add diagonal sprites! Note: NPCs don't have diagonal sprites.
 
@@ -24,7 +24,7 @@ Let's try making Ness's sprite taller! To save some time, we'll use a different 
 
 Let's take the tree file (`266.png`), and save it over Ness's sprite (`001.png`). This is what your screen should look like:
 
-![The tree sprite open in GraphicsGale](https://i.imgur.com/3itNmvD.png)
+![The tree sprite open in GraphicsGale](https://github.com/pk-hack/CoilSnake/assets/13182187/0dbbce15-0fa8-4554-9fff-dc3247104b52)
 
 Notice that the palette in this file is a little different - it's another one of the ones in the `sprite_group_palettes.yml file. 
 
@@ -47,7 +47,7 @@ We will want to take the `Size` number and change it to `16x48` and make sure no
 
 After saving and compiling, this is what it should look like in-game:
 
-![](https://pbs.twimg.com/media/DzeBpvCWkAEzEyb.png:small) 
+![The tree sprite appearing instead of Ness on the naming screen](https://github.com/pk-hack/CoilSnake/assets/13182187/dd5a71ee-3df2-40f1-9856-139ee48c905e)
 
 Wait! What about Battle sprites?
 With battle sprites, you can use any 15 colors (plus 1 transparent color) you want! Go nuts! More info in the [Battle Sprites](https://github.com/pk-hack/CoilSnake/wiki/Battle-Sprites) tutorial.
