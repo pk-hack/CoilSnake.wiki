@@ -6,12 +6,12 @@ Even though it's not much to look at, CoilSnake's graphical user interface gets 
 To start up CoilSnake's graphical user interface on Windows, simply run the provided EXE file. On a Linux or OS X environment, after installation simply run the following command from your terminal: `coilsnake`
 
 ## Decompile
-![](https://media.discordapp.net/attachments/1124548029974839368/1145315215320293466/image.png)
+![CoilSnake's "Decompile" tab](https://github.com/pk-hack/CoilSnake/assets/13182187/4e719b8f-cf10-486f-9e5a-dff9c96eaf75)
 
 The **Decompile** tab is used to take a vanilla ROM of Earthbound and decompile it to a directory on your hard drive. You specify the source ROM and the directory where CoilSnake will place its files. 
 
 ## Compile
-![](https://media.discordapp.net/attachments/1124548029974839368/1145314773861400576/image.png)
+![CoilSnake's "compile" tab](https://github.com/pk-hack/CoilSnake/assets/13182187/605abc9e-7d9d-4142-b845-2eed042856a0)
 
 The **Compile** tab does the exact opposite: it takes a project directory and compiles it into a new ROM, which you can then playtest in an emulator or a development cartridge. You'll need to select a base ROM for this task. Hit Compile and let CoilSnake do its magic – it shouldn't take too long.
 
@@ -26,24 +26,30 @@ You'll also notice the **Edit** button in this tab, next to where you've selecte
 **TODO: Find the common javaw.exe install location and put it here**
 
 ## Upgrade
-![](https://media.discordapp.net/attachments/1124548029974839368/1145315912044523561/image.png)
+![CoilSnake's "upgrade" tab](https://github.com/pk-hack/CoilSnake/assets/13182187/13463a3d-5151-4215-ad8d-7835fbf87e75)
 
 The **Upgrade** tab is used to convert a CoilSnake project created with a previous version of CoilSnake to the latest CoilSnake project format, while preserving existing data. You need to provide a clean, unmodified ROM to serve as a reference, and the Project Directory to be upgraded by CoilSnake. Make a backup first!
 
 ## Decompile Script
-![](https://media.discordapp.net/attachments/1124548029974839368/1145316409220546681/image.png)
+![CoilSnake's "decompile script" tab](https://github.com/pk-hack/CoilSnake/assets/13182187/a64e28b7-18c1-4e98-8778-065b2cf035cc)
 
-The **Decompile Script** tab is used to decompile the game script into a project's `ccscript` directory. In addition, the project's YAML files will be modified to link to the new decompiled script files. You'll want to use this feature if you're making an extensive modification of EarthBound's script, such as a translation into another language.
+The **Decompile Script** tab is used to decompile the game script into a project's `ccscript` directory. In addition, the project's YAML files will be modified to link to the new decompiled script files. You'll want to use this feature if you need to edit nearly all of EarthBound's text but want to keep the same story, such as when making a translation into another language.
 
 ## Apply Patch
-![](https://media.discordapp.net/attachments/1124548029974839368/1145316759944044624/image.png)
+![CoilSnake's "apply patch" tab](https://github.com/pk-hack/CoilSnake/assets/13182187/17dc5934-8282-4bbb-b7e2-204a98ec1f63)
 
-The **Apply Patch** tab is what allows you to apply patches (ROM hacks) to a ROM! Only enable the IPS checkbox when the patch file is in the IPS format. 
+The **Apply Patch** tab is used to help you play hacks of EarthBound made by other people.
+
+ROMs contain lots of copyrighted content created by a game's original developers and artists. Because of this, most sites for distributing hacks of old games only allow users to upload files that describe **what has changed in their hack's ROM** compared to the original game ROM, instead of just letting users upload ROMs directly. That way, only someone who already has a copy of the original ROM (i.e., someone who owns the game) can get a copy of the hack. These files that describe changes from one ROM to another are called *patches*, because they're similar to patches of cloth sewn on your clothes: they can cover up holes in the clothes, and they incidentally change the way your clothes look.
+
+Most EarthBound hacks are currently distributed in one of two patch file formats: the International Patching Standard (IPS) format, and the EarthBound Patch (EBP) format. CoilSnake supports applying both types of patches to your EarthBound ROM. When applying an IPS patch to a SNES game like EarthBound, you need to know whether the base ROM used in its creation had a header or not; the **ROM Header (IPS only)** checkbox can be used to have CoilSnake account for these differences for you, instead of needing to add or remove a header from a ROM manually (as described in the [Tools](#tools) section below).
 
 ## Create Patch
-![](https://media.discordapp.net/attachments/1124548029974839368/1145317708213256222/image.png)
+![CoilSnake's "create patch" tab](https://github.com/pk-hack/CoilSnake/assets/13182187/0cb55bfa-22c5-4db6-a32f-0ebac2f626d4)
 
-The **Create Patch** tab is how you're going to make your hack public! Please make sure to use the ebp file format and not IPS. 
+The **Create Patch** tab is used to create a *patch file* (as described in the [Apply Patch](#apply-patch) section above) that describes the differences between the original EarthBound ROM and your own hack's ROM. **This is how you share your hack with others!**
+
+CoilSnake supports creating both IPS patches and EBP patches. All you have to do is change the "Save as type" in the file dialog box for the patch from IPS to EBP. **You should probably choose the EBP option.** EBP patches can be loaded in many IPS patching programs if you change their file extension from `.ebp` to `.ips`. The main benefit of EBP is that CoilSnake will automatically what type of EarthBound ROM (headerless or headered? expanded?) is being used as the "clean base ROM." It stores that information in the patch file, to avoid confusion for people applying the patch to their own ROMs.
 
 ## Tools
 The **Tools** menu is used to perform a few smaller, miscellaneous functions other than the main functions of CoilSnake described above:
