@@ -22,6 +22,7 @@ Hit "Open CoilSnake project directory" and select the main folder of your projec
 Now take a look at these, and decide which palette you want to overwrite. Keep in mind that whichever palette you pick, all the sprites that use it will have their colors changed, so keep that in mind while making your choice. 
 
 Let's say I've decided to overwrite palette 0, and will move all the sprites using it to palette 2. Just set those options in the drop down boxes at the top, and hit "Rewrite"!
+
 ![image](https://github.com/pk-hack/CoilSnake/assets/77080742/1377e1a9-89b3-4e3a-8a14-b322eb44293a)
 
 Now, palette 0 is completely free to use. You can open up `sprite_group_palettes.yml` and set those RGB values to whatever you want, and then make a new sprite that uses those colors! Once you're done, double check it's correct in the Manipulator (You can hit "Refresh" to reload and show the changes you made)
