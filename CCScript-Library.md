@@ -216,6 +216,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Adds an event flag to the game that mutes all music, but allows sound effects to play normally.
 * Unlike music_stop, this persists across doors, screen reloads, cutscene music playing, and battles.
 
+### [Learn PSI with event flags](https://gist.github.com/Vittorioux/21470f34d14f40cd33b1656b63c13676) by Vittorio
+* This script lets you make PSI moves available based on the state of event flags, in addition to level (default).
+* Included PSI sort order fix by cooprocks123e.
+
 ### [Blue Magic with Level Ups](https://gist.github.com/ShadowOne333/38c184c39014ec19843805996f84acff)
 * Allows character to learn PSI on levelup but also dependent on a flag. Uses EB++
 
