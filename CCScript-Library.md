@@ -8,7 +8,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ## Table of contents
 * [Essentials](#Essentials)
 * [Assembly macros](#Assembly-macros)
-* [Optional](#Optional)
+* [Bonuses](#Bonuses)
 * [Expansion scripts](#Expansion-scripts)
 * [Convenience](#Convenience)
 * [New gameplay features](#New-gameplay-features)
@@ -37,9 +37,17 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Requires menu_macros.ccs
 * I sure hope you like weird Lisp
 
-## Optional
+## Bonuses
 ### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/Supremekirb/0f6b1566094cb71b3c40114e9254db50) by JTolmar (additions by Supremekirb)
 * If you're using Notepad++, this adds syntax highlighting for .ccs files to it. Add it from Language -> User Defined Language -> Open User Defined Language folder.
+
+### [VSCode Syntax Highlights for CCScript](https://marketplace.visualstudio.com/items?itemName=joelday.coilsnake-vscode) by Joel Day
+* If you're using VSCode, this adds syntax highlighting for .ccs files to it. Add it in the Extensions panel.
+
+### [RAM defines](https://gist.github.com/Supremekirb/33089ef23ef1e3677d80f38479e4cb2e) by SupremeKirb
+* Now that ebsrc doesn't have pointers commented, it's hard to get RAM values.
+* This file defines the pointers for all RAM labels from ebsrc.
+* It's also got all the unused space documented.
 
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
