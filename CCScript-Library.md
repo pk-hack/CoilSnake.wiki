@@ -5,6 +5,16 @@ Put links to the best CCScript creations here.
 
 Please upload them to [Gist](https://gist.github.com) using your GitHub account, and then edit this page and add the link.
 
+## Table of contents
+* [Essentials](#Essentials)
+* [Assembly macros](#Assembly-macros)
+* [Optional](#Optional)
+* [Expansion scripts](#Expansion-scripts)
+* [Convenience](#Convenience)
+* [New gameplay features](#New-gameplay-features)
+* [Experimental](#Experimental)
+* [Debugging and bug fixes](#Debugging-and-bug-fixes)
+
 ## Essentials
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
 * Reference this in your ccs files to do ASM magic
@@ -194,7 +204,7 @@ These scripts make it so you can add new entries to several tables! Please note 
   * For ActionScript experts, you can also make brand new scripts for them.
 * Requires movscr_codes and movscr_reloc.
 
-## New Gameplay Features
+## New gameplay features
 
 
 ### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
