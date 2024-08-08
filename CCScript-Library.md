@@ -1,5 +1,5 @@
 ## Welcome to the Library
-Here is your complimentary [Town Map](https://maps.google.com).
+Here is your complimentary [Town Map](https://www.openstreetmap.org).
 
 Put links to the best CCScript creations here. 
 
