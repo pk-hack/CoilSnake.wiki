@@ -12,7 +12,9 @@ By default each one uses between 1 to 3 grey palettes. However, they actually su
 For a final bit of customization, you can edit how long these logos are displayed with [this CCS script](https://gist.github.com/Ari3s220/f2a90d8882272ee4dc530d46099ac178) by Ari3s!
 
 ## Gas Station
-![](https://media.discordapp.net/attachments/1124548029974839368/1145323994338304021/GasStation1.png)![](https://media.discordapp.net/attachments/1124548029974839368/1145323994615132190/GasStation2.png)![](https://media.discordapp.net/attachments/1124548029974839368/1145323994069860385/GasStation3.png)
+![GasStation1](https://github.com/user-attachments/assets/96c12ba7-747e-4a2c-af64-9e85eb340fcc)
+![GasStation2](https://github.com/user-attachments/assets/62b9b3c6-68c2-4a95-9b7b-5790aabd4775)
+![GasStation3](https://github.com/user-attachments/assets/de0e4475-5121-46ec-9024-2f07805c4b4e)
 
 Infamous for depicting a scene that doesn't really happen in the game, the Gas Station logos nevertheless allow a lot of freedom for customizations. It uses a 256 color palette, meaning you have MAXIMUM freedom for colors, use whatever you want anywhere! However, you do have a limit to how many unique tiles it can use. The original game uses a total of 611 tiles and it's probably best not to go over that amount. (TODO find the actual hard limit)
 
