@@ -8,19 +8,63 @@ Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCS
 CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. You can create a .ccs file and then edit it with your favorite text editor. Add labels (so you can point NPCs and etc. to the text), and add text. Here is an example of what your text may look like:
 ```
 BrandNewNPC:
-    "@Hello {name(1)}!" next
+    "@Hello " name(1) "!" next
     "@It's good to see you." end
 ```
 
-Let's break down what's going on here. First, you will need to surround your dialogue in quotation marks to tell the game that it shouldn't be interpreted as commands. The `@` character simply prints the bullet point (•) which EarthBound uses at the start of sentences.
+Let's break down what's going on here.
 
-`{name(1)}` prints Ness's name, as defined by the player on the naming screen. Since `name()` is usually a command and thus can only be used outside of quotation marks, we place it inside curly braces (Commands outside of quotation marks do not need curly braces.) See the CCScript reference linked above for more commands.
+* `BrandNewNPC:` This is a label. Labels let you point to parts of your code, you'll need them whenever one part of the game needs to know how to find another. A label is text followed by a colon. Labels are used by some commands, and also in some yml files (you can set an NPC's text pointer to `this_files_name.BrandNewNpc` in npc_configuration_table.yml to make them say this, because BrandNewNpc is a label).
+* `"@Hello "` Letters inside of quotes are printed as text instead of interpreted as commands. The `@` character prints the bullet point (•) which EarthBound uses at the start of sentences.
+* `name(1)` prints the first character's name (that's Ness!), as defined by the player on the naming screen. `name()` is a command and can only be used outside of quotation marks (otherwise the game would literally print "name()") See the CCScript reference linked above for more commands.
+* `"!"` Letters inside of quotes are printed, so this just prints !
+* `next` displays the blinking triangle in the bottom right, and waits for a player input. When it receives one, it will begin printing the following text on a new line.
+* `"@It's good to see you."` This is more text printing.
+* `end` Does two things - it waits for the player to press a button (just like `next`), and then it ends the current script. A similar command, `eob`, just ends the current script without waiting for a button press. It is very important to end your scripts in either `end` or `eob`! The game does not know to stop looking for text without these, and forgetting will make it continue on into other scripts, or even garbage data, which can cause confusing and cursed behavior.
 
-`next` displays the blinking triangle in the bottom right, and waits for a player input. When it receives one, it will begin printing the following text on a new line.
+You'll notice that the above example has a space inside the quotes for `"@Hello "`. This is because there should be a space between "Hello" and Ness's name. It can be awkward to write things this way though, so ccscript offers an alternative:
+```
+BrandNewNPC:
+    "@Hello {name(1)}!" next
+    "@It's good to see you." end
+```
+This does exactly the same thing as the above example. Things inside {}s inside quotes behave as if they're not in quotes. Many people find the code easier to read this way.
 
-`end` is the most vital thing to remember in your dialogue. Without it, the game does not know to stop looking for text to parse and will read into other parts of data, such as other dialogue you have written or even garbled junk. The command waits for a player input, and then closes all text boxes (Identical to `wait eob`.)
+## Labels, calls, and gotos
+Let's look at another example
 
-Lastly, `BrandNewNPC` is the label for this piece of text. This is what you will want to put in the `Text pointer 1:` field of your NPC entries in `NPC_config_table.yml`. You can also use it with the `goto(label)` and `call(label)` commands, as well as in control codes with `{long(label)}` and anywhere else where you need to call it.
+```
+SomeNpcProbably:
+  "@Hi!" next
+  goto(Label2)
+
+Label1:
+  "@Isn't that pointless?" end
+
+Label2:
+  "@Everything I say is out of order!" next
+  goto(Label1)
+```
+
+Recall that words ending in a colon are a label.
+
+The `goto(label)` command makes the text continue at that label. This is important when you want to write text out of order. This is completely useless on its own (the above example really is pointless) but will come in handy with other commands.
+
+Let's look at another example
+
+```
+WhoIsThisPerson:
+  "@Hi!" next
+  "@I really like the word " call(FavoriteWord) "!" next
+  "@" call(FavoriteWord) ", " call(FavoriteWord) ", " call(FavoriteWord) "!" end
+
+FavoriteWord:
+  "Banana"
+  eob
+```
+
+The `call(label)` command is like `goto`, but once the text finishes (from an `end` or an `eob`) it will come back to where the call started. 
+
 
 ## Menus
 Selection menus can be managed with CCScript as well. There are control codes for them, but this method is much easier. Here is an example:
@@ -32,7 +76,11 @@ menu{
     "Yes": {goto(sayYes)}
     default "No": {goto(sayNo)}
 }
-```
+sayYes:
+  "@Neat me too." end
+
+sayNo:
+  "@I will fight you." end```
 
 Start a menu with `menu{`. You can then add options to this menu with `"Option text": { }` (Replace Option text with what you want the options to say.) Inside the curly braces of your options, you can write CCScript as normal, but it's much neater to use `goto()`s. You can write multiple lines of text, just don't forget the end curly brace. Lastly, close off the entire menu function with another `}`.
 
