@@ -80,7 +80,8 @@ sayYes:
   "@Neat me too." end
 
 sayNo:
-  "@I will fight you." end```
+  "@I will fight you." end
+```
 
 Start a menu with `menu{`. You can then add options to this menu with `"Option text": { }` (Replace Option text with what you want the options to say.) Inside the curly braces of your options, you can write CCScript as normal, but it's much neater to use `goto()`s. You can write multiple lines of text, just don't forget the end curly brace. Lastly, close off the entire menu function with another `}`.
 
