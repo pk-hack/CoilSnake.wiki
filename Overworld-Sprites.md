@@ -97,4 +97,4 @@ Currently, Coilsnake is unable to add additional sprites, meaning you always hav
 
 
 ## Palettes
-Use this tool: [SpriteGroup Palette Manipulator](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
+See [Adding a New Sprite Palette](https://github.com/pk-hack/CoilSnake/wiki/Adding-a-New-Sprite-Palette)
