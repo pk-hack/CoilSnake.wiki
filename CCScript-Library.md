@@ -108,6 +108,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * This script overwrites the `enemy_groups.yml` file in your project folder.
 * There's a small incompatibility with the newer versions of EbProjEd in Enemy Mode loading the new groups (past 483).
 
+### [Extended Presents](https://gist.github.com/tolmar/e6e890ce6d38d002c6fc23b2776d4bbd) by JTolmar and phoenixbound
+* Provides an easy macro for making a new present type script.
+* You know, like how it says different stuff for trash cans, chests, and actual presents.
+* This way you only need to put in three bits of text, instead of thinking about all the edge cases.
+
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * EB++ does various things:
   - adds more event flags to the game
