@@ -86,6 +86,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Special thanks to **the_kirby** for finding all of this table's ASM addresses.
 * (If interested in _expanding_ the PSI animations, JeffMan made a tutorial on how to do so [**here**](https://github.com/jeffman/EbPsiAnimationEditor/blob/master/additional-animations.md). _Just keep in mind it's a pretty advanced thing in hacking_).
 
+### [Extended Enemy-Perspective Battle Animations](https://gist.github.com/Rickisthe1/8548ec9a286420cd44c49f1736d1ffb0) by Vittorio
+* Makes it possible to have additional enemy-perspective battle animations that can either be swirls or ASM scripts for miscellaneous battle animations, like PSI attacks and assigning them to an argument for the `[1C 13 XX YY]` Control Code.
+* If you're going to be using extended battle actions and PSI abilities, you're going to want to use this.
+
 ### [Extended PSI Letter Table](https://gist.github.com/tolmar/2569dd414ed3f128724f5ff60bd99220) by JTolmar
 * Extends how many letters PSI can use (alpha, beta, gamma, etc), so you can add your favorite Greek letters
 * Requires D-Man's Extended PSI Ability Table
