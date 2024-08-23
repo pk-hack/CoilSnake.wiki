@@ -89,6 +89,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Extended Enemy-Perspective Battle Animations](https://gist.github.com/Rickisthe1/8548ec9a286420cd44c49f1736d1ffb0) by Vittorio
 * Makes it possible to have additional enemy-perspective battle animations that can either be swirls or ASM scripts for miscellaneous battle animations, like PSI attacks and assigning them to an argument for the `[1C 13 XX YY]` Control Code.
 * If you're going to be using extended battle actions and PSI abilities, you're going to want to use this.
+* RGB values must be divided by 8 in hex. `0 - 1F`
 
 ### [Extended PSI Letter Table](https://gist.github.com/tolmar/2569dd414ed3f128724f5ff60bd99220) by JTolmar
 * Extends how many letters PSI can use (alpha, beta, gamma, etc), so you can add your favorite Greek letters
