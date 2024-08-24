@@ -168,6 +168,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [File Menu Rewrite & Difficulty Selection](https://gist.github.com/tolmar/6153e507d3ef521d6de524fdc9cead2c) by jtolmar
 * Rewrites the file setup menus with enough macros that it should be relatively easy to edit them without a great grasp of assembly. The example adds a difficulty selection menu.
 
+### [Warp anywhere easily](https://gist.github.com/Vittorioux/bf516667a3e3f9db9a8dd322f4cee917) by Vittorio
+* Warps in EarthBound normally work following the teleport destination table which has a limited number of entries, this script adds a cc_asmcall macro (`cc_warp`) so you can warp to arbitrary coords without having to use that table.
+* asm65816.ccs, CCExpand and cc_asmcall are needed for this script to work.
+
 ### [Font Changer](https://gist.github.com/ShadowOne333/d081d29731f421c9fd24be532bd9b91a) by D-Man
 * Modifies the CC_1F control code tree
 * This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder.
