@@ -172,6 +172,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Warps in EarthBound normally work following the teleport destination table which has a limited number of entries, this script adds a cc_asmcall macro (`cc_warp`) so you can warp to arbitrary coords without having to use that table.
 * asm65816.ccs, CCExpand and cc_asmcall are needed for this script to work.
 
+### [CCS Effects](https://gist.github.com/Vittorioux/073c5e0b1eddf9f432e631e79ed2dadf) by Vittorio
+* This script adds a few cc_asmcall macros for effects, like fades, a letterbox for cutscenes, ellipses and brightness changes.
+* asm65816.ccs, CCExpand and cc_asmcall are needed for this script to work.
+
 ### [Font Changer](https://gist.github.com/ShadowOne333/d081d29731f421c9fd24be532bd9b91a) by D-Man
 * Modifies the CC_1F control code tree
 * This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder.
