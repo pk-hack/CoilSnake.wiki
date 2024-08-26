@@ -16,6 +16,7 @@
 * [[Title Screen]]
 * [[Window Graphics]]
 * [[Logos]]
+   * [[Sound Stone Graphics]]
 * [[Fonts]]
    * [[Faking Names Longer Than 5 Letters]]
 * [[Animations]]
