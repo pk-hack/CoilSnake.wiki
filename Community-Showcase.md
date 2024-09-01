@@ -14,6 +14,7 @@ TODO: Screenshots and blurbs?
 - [Radiation's Halloween Hack - Bad Fur Day Edition](https://www.romhacking.net/hacks/1882)
 - [Arn's Winter Quest](http://www.romhacking.net/hacks/37)
 - [Hat Quest](https://www.romhacking.net/hacks/1875/)
+- [MOTHER: Rebound](https://www.romhacking.net/hacks/8172/)
 
 ## Nice and Short
 - [Jeff's No.1 Bass Fishing](https://forum.starmen.net/forum/Community/PKHack/v2-0-Jeff-s-No-1-Bass-Fishing/first)
