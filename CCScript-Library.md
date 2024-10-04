@@ -375,6 +375,10 @@ _Note - The following changes are required in order for this script to work prop
 * Very cool
 * A tour de force of assembly prowess
 
+### [Item modes](https://gist.github.com/PhoenixBound/f6d19ab63f7bbed28960be5cc2d57c03) by PhoenixBound
+* With this, present boxes can give you more than just items and money.
+* Party members, funky music, status effects, dumb jokes, even the secret of a diorama world! If you can script it, it can appear in the box!
+* **Breaks the game's existing money presents** -- see the beginning of the file for instructions on how to fix this
 
 ## Experimental
 
