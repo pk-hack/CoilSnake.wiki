@@ -19,6 +19,7 @@ Alright, so we need:
 - To make an NPC with the Robot Ness sprite, and some dialogue attached to it
 - To write that dialogue in a CCScript file
 - To add the sprite to Ness's bedroom using the map editor, EbProjEdit
+- To recompile the changes into a new ROM
 
 Doesn't sound that hard, right? So let's hop to it!
 
@@ -34,6 +35,16 @@ Now that you have CoilSnake, you'll need an EarthBound ROM. I can't tell you how
 
 A video walkthrough of these steps can be found [here](https://youtu.be/qxIq2JK-4Ms).
 
+## What is a CoilSnake project?
+
+Unlike some hacking tools which directly modify a ROM when you edit, CoilSnake works using a project which is stored as files on your computer. Each CoilSnake project will have its files in its own folder, and will contain the following:
+- `Project.snake`, which CoilSnake uses for internal purposes (you should not need to edit this)
+- `.yml` files which contain miscellaneous data from the game and can be edited with a text editor
+- `.ccs` files in the `ccscript` subfolder, which are an Earthbound-specific format allowing you to insert text in the game's scripting language, and can be edited with a text editor
+- `.png` files which contain graphics from the game and can be edited with an image editor (many are "indexed" and need to be edited with an editor that supports saving as "indexed")
+
+By decompiling the game's resources into these files, they can be edited individually using standard, commonly-available PC programs. Additionally, since only CoilSnake accesses the game's ROM, there is no concern about having the ROM corrupted by a hacking tool and losing progress (which was common with older hacking tools).
+
 ## Editing files
 
 Most of the files in your CoilSnake project will be some sort of text file (.yml, .ccs). You'll need a text editor to edit these. While you can use Notepad, Notepad is awful, and it's worth installing a programmer-focused text editor like Notepad++. Don't use a document editor like Word; it's not designed for this and you'll have a really bad time.
@@ -44,7 +55,7 @@ All NPCs are configured in `npc_config_table.yml`, and are identified by their I
 
 The reason this works even if all current NPCs are used is because you can have multiple copies of the same NPC in-game, as long as they aren't close enough to each other to be loaded at once.
 
-Let's take at look at 744:
+Open `npc_config_table.yml` in your text editor, and locate the entry for NPC #744. It should appear as follows:
 
 ```yml
 744:
@@ -73,20 +84,22 @@ Change these attributes like so:
 ```
 
 A few explanations are in order: 
-- The event flag is set to 0x0 because we won't need to toggle this sprite's visibility with an event flag, though we could if we wanted to.
+- The event flag is set to 0x0 because we won't need to toggle this sprite's visibility with an event flag (though we could if we wanted to).
 - Therefore, Show Sprite is set to "always" instead of "when event flag set" or "when event flag unset"
 - The movement code is set to 605, which will make the robot stand still.
 - Sprite is set to 5 because the sprite we want (Robot Ness) is ``005.png`` in the ``SpriteGroups`` folder.
 - Type is set to "person" instead of "object" because "person" NPCs can be Talked to, while "object" NPCs have to be Checked.
 - Finally, Text Pointer 1 specifies that the text block to run is the ``hello_world`` part of a new CCScript file we're going to create, ``robot.ccs``.
 
+After making the edits, ensure you save the file in your text editor - otherwise, CoilSnake and the EB Project Editor will not see your changes since they aren't saved into the project folder.
+
 Now that we have our NPC ready, let's place it on the map!
 
 ## Editing the Map
 
-You'll need the EB Project Editor for this step, although for the purpose of this first hack, you won't need to be fully knowledgeable with it yet (it's covered in more detail later in this guide). 
+You'll need the EB Project Editor for this step, although for the purpose of this first hack, you won't need to be fully knowledgeable with it yet (it's covered in more detail later in this guide).
 
-You can open up the EB Project Editor through CoilSnake's Tools menu, even though sometimes, it doesn't work.
+You can open up the EB Project Editor through CoilSnake's Tools menu. This tool requires a Java Runtime Environment, which is not bundled with CoilSnake and will need to be installed separately.
 
 <img align="right" src="tutorial_images/eb_project_editor.png" />
 
@@ -106,13 +119,16 @@ Ness' bedroom should now look something like this:
 
 ## Scripting Some Dialogue
 
-CCScript files must all be placed in the `ccscript` directory of your CoilSnake project. Go ahead and create an empty `robot.ccs` file with a text editor of your choice, and write this text into it:
+CCScript files must all be placed in the `ccscript` directory of your CoilSnake project.  Go ahead and create an empty `robot.ccs` file with a text editor of your choice, and write this text into it:
+In your text editor, create a new file and enter this text:
 ```
 hello_world:
     "@Hello World!" end
 ```
 
-This will make our NPC say "Hello World!" to Ness, then stop the conversation. Neat, isn't it?
+Then, save this in the `ccscript` directory with the name `robot.ccs`. If you are on Windows, you may need to change the file type to `All files (*.*)` instead of `*.txt`, as otherwise your text editor may save it as `robot.ccs.txt`.
+
+This short script will make our NPC say "Hello World!" to Ness, then stop the conversation. Neat, isn't it?
 
 ## Compiling and Running
 
