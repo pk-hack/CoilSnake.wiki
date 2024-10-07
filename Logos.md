@@ -28,7 +28,7 @@ This will make the game skip straight from the HALKEN logo to the title screen. 
 TODO this whole section, though I'm not sure what exactly needs to be said. they each appear to use a single 2bpp palette.
 
 ## Sound Stone
-TODO this section too, though a quick glance over looks like it's split into six 4bpp palettes.
+See [Sound Stone Graphics](https://github.com/pk-hack/CoilSnake/wiki/Sound-Stone-Graphics)
 
 ## Death Screens
 These Death Screen are shown when you get a game over as either Ness or Jeff (no, there is no secret Paula or Poo death screen). You may notice that it includes all 4 sections of the spotlight, while in-game it only shows one at a time and fades between them. This is handled with a special yml file.
