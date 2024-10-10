@@ -176,6 +176,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * This script adds a few cc_asmcall macros for effects, like fades, a letterbox for cutscenes, ellipses and brightness changes.
 * asm65816.ccs, CCExpand and cc_asmcall are needed for this script to work.
 
+### [Easier hotsprings](https://gist.github.com/Vittorioux/b09f3e4eff7df7d977a7a1f13931310b) by Vittorio
+* Hotspring movement scripts (683 and 684) normally work by checking if the player is in a certain area, this script changes it so instead it checks if the player is in shallow water.
+* This should make it easier to add new hotsprings by having water tiles and an NPC with movement 683 or 684 nearby. It also means the hotspring's should be the only water tiles in the area.
+* asm65816.ccs is needed for this script to work.
+
 ### [Font Changer](https://gist.github.com/ShadowOne333/d081d29731f421c9fd24be532bd9b91a) by D-Man
 * Modifies the CC_1F control code tree
 * This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder.
