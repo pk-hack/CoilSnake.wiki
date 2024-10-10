@@ -31,6 +31,6 @@ SURFACE FLAGS:
 000C -> Deep water (0004 + 0008 combined)
 0010 -> Ladder/Stairs?
 0020 -> (unused)
-0040 -> prevent enemy spawning (unused)
+0040 -> (unused, alternate version of solid)
 0080 -> Solid tile
 ```
