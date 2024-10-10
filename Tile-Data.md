@@ -39,8 +39,8 @@ when used on its own, makes the party sweat, and occasionally inflicts sunstroke
 when used together with 0x08, submerses NPCs deeper than normal ("deep water") causing HP damage
 0x08: terrain is water you can wade in
 0x10: indicates a location in the metatile where a "doorlike" object can be placed
-0x20: (seems unused)
-0x40: (seems unused)
+0x20: (unused)
+0x40: prevent enemy spawning (unused)
 0x80: solid collision
 ```
 Only the foreground tiles ever render in front of sprites, never background tiles.  The difference between the bits `0x01` and `0x02` is that for 0x01, a sprite entity positioned on that tile will have the lower half of the sprite reduced in priority and rendered behind foreground tiles. For 0x02, the upper half of the sprite will be reduced in priority and rendered behind foreground tiles. (And combined `0x03` will have both halves of the sprite rendered behind foreground tiles. In the ROM, 32-bit pointers to arrangements are stored in a table at `$EF10AB`. The arrangement data itself is compressed. It goes through the first metatile left to right, top to bottom, then the second metatile, then the third, etc. The game does not store more metatiles than necessary; in the vanilla game, fat tileset 0 contains 832 metatiles, while fat tileset 1 contains 845 metatiles.)
