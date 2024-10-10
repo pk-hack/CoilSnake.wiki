@@ -2,7 +2,7 @@ Every 32x32 map tile in EarthBound lets you specify the collision for each 8x8 t
 
 ```
   0x80 (10000000) = Solid collision
-  0x40 (01000000) = prevent enemy spawning (unused)
+  0x40 (01000000) is unused and does the same thing as solid
   0x20 (00100000) is unused and does nothing
   0x10 (00010000) = A "map object" (door/ladder/stairs) can be placed here
   0x08 (00001000) = Water
