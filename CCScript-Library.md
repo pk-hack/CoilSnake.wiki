@@ -235,8 +235,12 @@ These scripts make it so you can add new entries to several tables! Please note 
   * For ActionScript experts, you can also make brand new scripts for them.
 * Requires movscr_codes and movscr_reloc.
 
-## New gameplay features
+### [Edit the Gender/Pronouns of Playable Characters](https://gist.github.com/PhoenixBound/d99c81f05ada574cf061401868d3f727) by PhoenixBound
+* Changes whether Ness/Paula/Jeff/Poo are referred to as he/she/it in battle actions and in the low HP overworld message
+* Useful for hacks with a completely different cast of four playable characters.
+* Other overworld messages containing dynamic pronouns are handled in script logic instead, with the party member's ID held in a script register. This file doesn't touch those, since it wouldn't even work in projects that decompile the script. You have to make the changes to those utility scripts/make brand new utility scripts yourself, using `result_is` or the \[09 ...\] control code or similar.
 
+## New gameplay features
 
 ### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
 * Now you can have more than one boss enemy in battle and killing one will not destroy the other!
