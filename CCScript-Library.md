@@ -436,7 +436,9 @@ _Note - The following changes are required in order for this script to work prop
 * Fixes bug where the game hardlocks if you teleport through an area with too many sprites in it
 * (Most common in vanilla by teleporting out of Burglin Park)
 
-
+### [Fix graphical corruption when only 1x 2BPP battle BG is used](https://gist.github.com/charasyn/d778caa0df3b90f96558b32f5394ab99) by cooprocks123e
+* Fixes bug where there can be graphical corruption when displaying a battle with only a single 2BPP background.
+* This will eventually be integrated into CoilSnake.
 
 ---
 
