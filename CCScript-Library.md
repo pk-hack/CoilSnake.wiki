@@ -440,6 +440,10 @@ _Note - The following changes are required in order for this script to work prop
 * Fixes bug where there can be graphical corruption when displaying a battle with only a single 2BPP background.
 * This will eventually be integrated into CoilSnake.
 
+### [Better Battle Swirls](https://gist.github.com/PinkSwitch/516204ad9f96ee4544c603dc5c770b18) by Pink Switch
+* Allows enemy groups to have specifically set pre-battle swirls instead of boss swirls being hardcoded to entries above 448.
+* The swirl type will be determined by the Sound value of the first enemy in the battle group.
+
 ---
 
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
