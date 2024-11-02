@@ -73,8 +73,8 @@ then actions 3 and 4, each with a 12.5% chance,
   - `2` - cycles through each action in order,
   - `3`: staggered order, which gives a 50% chance of choosing either action 1 or 2 the first turn, then
 a 50% chance of choosing either action 3 or 4 the next turn, and then it repeats.
-- `Boss Flag` - Setting this to `true` makes it so you can't run away from this enemy, and that when you defeat it, the rest of the enemies onscreen will die as well. If you want to make a boss where the other enemies _don't_ die when it dies, leave this set to `false` and enable the Run Flag (below). Please note that this flag does not control whether or not you get the boss swirl - Enemy groups 448 and above all have boss swirls. The rest of them are all normal.
-- `Death Sound` - Possible values: `normal` or `boss`
+- `Boss Flag` - Setting this to `true` makes it so you can't run away from fights including this enemy. Please note that this flag does not control whether or not you get the boss swirl - Enemy groups 448 and above all have boss swirls. The rest of them are all normal.
+- `Death Sound` - Possible values: `normal` or `boss`. When set to 'boss' it plays the doubled sound, and also killing this enemy kills all other enemies in the fight.
 - `Death Text Pointer` - The text to display when the enemy is defeated. For example, newEnemyStuff.FirstBossDeath points to a text block called "FirstBossDeath" in "newEnemyStuff.ccs", a CCScript file you might want to create.
 - `Encounter Text Pointer` - Indicates the location of the text to display once the enemy has been encountered. The format is the same as above.
 - `Defense`, `Guts`, `HP`, `Level`, `Luck`, `Offense`, `PP` and `Speed` - Represents the enemy's statistic levels, much like the player's levels. `Level` itself is used to determine whether the enemy should run away on sight or not.
@@ -93,7 +93,7 @@ a 50% chance of choosing either action 3 or 4 the next turn, and then it repeats
 - `Name` - Unsurprisingly, the name of the enemy.
 - `Overworld Sprite` - Which sprite group to use for this enemy on the world map. The ID number to use here corresponds with the filenames of the images in `SpriteGroups/`
 - `Row` - The row the enemy should appear in when the battle begins
-- `Run Flag` - Whether or not the player can run from this enemy: `true` or `false`
+- `Run Flag` - Controls what types of terrain this enemy can be spawned on when randomly appearing. Earthbound doesn't actually make use of this, and it might not work very well if you try (just leave it to true). CoilSnake has this somewhat mislabeled; "unknown" is "cannot spawn on water tiles" and "true" is "can spawn on any tile". It's actually a bit field: start with 0, add 1 for "can spawn on water", add 2 for "can spawn on hazard tiles", and 4 for "can spawn on normal ground."
 - `Type` - Possible values: `normal`, `metal`, and `insect`
 - `Unknown` - This possibly has something to do with the enemy's IQ stat, but we don't know if it ever gets used for anything
 
