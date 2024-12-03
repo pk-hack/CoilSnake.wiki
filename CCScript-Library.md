@@ -107,11 +107,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Requires asm65816 and movscr_codes.
 
 ### [Extended Enemy Groups Table](https://gist.github.com/Vittorioux/d40c24bc1aafd8545b0fbdbd64f985ea) by Vittorio
-* The game normally has 484 enemy groups, but this script lets you add more (in addition to editing the existing ones).
-* Now you can also mark each group individually as a normal or boss one (instead of what the game does, i.e. groups 448 and higher marked as bosses).
+* The game normally has 484 enemy groups, this script lets you add more.
+* You still edit groups 0-483 normally through `enemy_groups.yml`.
 * This script doesn't expand the Map Enemy Groups table!
-* This script overwrites the `enemy_groups.yml` file in your project folder.
-* There's a small incompatibility with the newer versions of EbProjEd in Enemy Mode loading the new groups (past 483).
+* If you want to be able to mark each group individually as a normal or boss one (instead of what the game does, i.e. groups 448 and higher marked as bosses), use [this script here](https://gist.github.com/Vittorioux/b9e1b3c62e60988b68c8c7c04212e648).
 
 ### [Extended Presents](https://gist.github.com/tolmar/e6e890ce6d38d002c6fc23b2776d4bbd) by JTolmar and phoenixbound
 * Provides an easy macro for making a new present type script.
