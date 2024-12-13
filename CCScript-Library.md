@@ -239,6 +239,11 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Useful for hacks with a completely different cast of four playable characters.
 * Other overworld messages containing dynamic pronouns are handled in script logic instead, with the party member's ID held in a script register. This file doesn't touch those, since it wouldn't even work in projects that decompile the script. You have to make the changes to those utility scripts/make brand new utility scripts yourself, using `result_is` or the \[09 ...\] control code or similar.
 
+### [`stdext` - Commands Missing from the CCScript Standard Library](https://gist.github.com/PhoenixBound/1cbd84af035c7395911559e349a729a3#file-stdext_only_new_commands-ccs) by PhoenixBound
+* Normally, there are many control codes in EarthBound that are difficult to write out in CCScript, because you need to manually write out hex for them. This can be error-prone and difficult to read, especially when dealing with numbers split across multiple bytes (like needing to write `23 01` for 0x0123, or 291 in decimal).
+* This script contains CCScript `command`s representing every control code in the game. So instead of `[03]`, you can say `promptw`, and instead of `[19 22 01 02 64 00]`, you can say `get_dir_from_char(1, TO_NPC, 100)` ("get direction from party character 1 to NPC 100").
+* There are two download options. You probably only want the second one, `stdext_only_new_commands.ccs`, for your own hack.
+
 ## New gameplay features
 
 ### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
