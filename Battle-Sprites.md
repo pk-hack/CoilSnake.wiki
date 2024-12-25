@@ -1,19 +1,6 @@
-戦闘スプライトのパレット制限は、フィールドスプライトよりもはるかに緩やかです。**15色 + 1つの透明色**であれば、どんなパレットでも使用できます。この場合、まきへびドライはPNGファイルから直接データを取得します！
+The pallette limitations on battle sprites are a lot less restrictive than overworld sprites - you can use ANY pallete as long as it's **15 colors + 1 transparent color**. CoilSnake actually grabs the data from the PNG file this time!
 
-### 透明色について
-パレット内の最初の色は常に透明色として使用されるので、それを透過以外の用途で使用しないように注意してください。以下の例では、鮮やかな緑が透明色として設定されています。
+CoilSnake will use the the first color in the pallete as the transparent color, so make sure you don't use it for anything other than transparency! Note the distinctive bright green color in the below example.
+The first color in the pallete is always used as the transparent color, so make sure you don't use it for anything other than transparency! Note the distinctive bright green color in the below example.
 
-![私のパレットは青、青です。](https://i.imgur.com/zgYkK0R.png)
-
-### 有効なキャンバスサイズ
-有効なスプライトのキャンバスサイズは次の通りです：
-- `(0, 0)`
-- `(32, 32)`
-- `(64, 32)`
-- `(32, 64)`
-- `(64, 64)`
-- `(128, 64)`
-- `(128, 128)`
-
-これらのサイズを守れば、スプライトの作成がスムーズに進みます！
-
+Valid canvas sizes are `(0, 0)`, `(32, 32)`, `(64, 32)`, `(32, 64)`, `(64, 64)`, `(128, 64)`, and `(128, 128)`.
