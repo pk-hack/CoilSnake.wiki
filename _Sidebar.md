@@ -57,7 +57,6 @@
 ### Battle Data
 * [[Actions | Tutorial: Actions]]
 * [[Enemies | Tutorial: Enemies]]
-* [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
 
 ### Fan Translation Tutorial
 * [[Introduction | Tutorial: Translating EarthBound]]
