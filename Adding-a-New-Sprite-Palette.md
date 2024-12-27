@@ -1,34 +1,46 @@
-# "I want to make a sprite with colors that aren't available in the default palettes. What can I do???"
+### "I want to make a sprite with colors that aren't available in the default palettes. What can I do?"
 
-This is the Number 1 Most Asked question of hacking. I'm 97% sure 94% of all of us asked this at some point. But don't worry, because it's easy to solve! Just a little complicated due to the way Coilsnake, EarthBound's programming, and the SNES hardware work.
+This is one of the most common questions in sprite hacking, and for good reason! Almost every hacker has asked this at some point. Fortunately, it’s possible to add new colors, but there are some limitations to keep in mind due to how CoilSnake, EarthBound's programming, and SNES hardware function.
 
-## Limitation: There can ONLY be 8 palettes
+### Limitation: There Can ONLY Be 8 Palettes
 
-The Super Nintendo has 8 slots reserved for sprite palettes in its hardware. Nothing can be done about this. Many games used a system where those palettes could be swapped out over the course of the game, but EarthBound does not do this, it uses the same 8 palettes throughout the entire game. This means that, if you want to add a new palette, you'll have to get rid of one first.
+The Super Nintendo hardware has a hard limit of 8 available slots for sprite palettes. EarthBound doesn’t swap these palettes during gameplay, so the game uses the same 8 palettes throughout. To add a new palette, you'll need to overwrite one of the existing ones. 
 
-You may notice there is a file in your project called `sprite_group_palettes.yml`, which contains the 8 palettes and the RGB values they have. But don't go right in changing them, or else Coilsnake will yell at you and you will cry. This is because if you change a palette, then suddenly every sprite that used to use that palette will now use a nonexistent palette. In order for this to work, you also need to go through every single sprite and make it use an existing palette, either forcing them to use the modified one or force them to use a different one.
+You may have noticed a file called `sprite_group_palettes.yml` in your project, which contains the RGB values for these 8 palettes. However, simply changing these values is not enough. Doing so without proper steps will result in CoilSnake errors, as it will be unable to find the palettes linked to sprites.
+
+In order for your new palette to work, you must also modify all the sprites that use the overwritten palette. These sprites will either need to be linked to the new palette or another existing palette.
 
 ### The Spritegroup Palette Manipulator
-Chaz has blessed us all and created a wonderful tool that will automate a lot of the work for us! Find it here:
 
-https://www.compnode.net/coilsnake/spritegroup-palettes.html
+Fortunately, a tool has been created to automate this process and make things much easier! The **Spritegroup Palette Manipulator** was created by Chaz and can help you modify palettes while managing which sprites use them.
 
-Hit "Open CoilSnake project directory" and select the main folder of your project. This will load up a lovely view that shows all the 8 palettes, and lists every sprite that uses each one.
+You can access the tool here:  
+[[Spritegroup Palette Manipulator](https://www.compnode.net/coilsnake/spritegroup-palettes.html)](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
 
-![screenshot of a project open in the Manipulator](https://github.com/pk-hack/CoilSnake/assets/77080742/9519c619-6a10-4d86-b928-ce2b8f591cf4)
+#### How to Use the Tool:
 
+1. **Open the CoilSnake Project:**
+   Start by clicking "Open CoilSnake project directory" and selecting the main folder of your project. This will load the tool’s interface, displaying the 8 palettes and a list of all the sprites that use each one.
 
+   ![Manipulator Interface](https://github.com/pk-hack/CoilSnake/assets/77080742/9519c619-6a10-4d86-b928-ce2b8f591cf4)
 
-Now take a look at these, and decide which palette you want to overwrite. Keep in mind that whichever palette you pick, all the sprites that use it will have their colors changed, so keep that in mind while making your choice. 
+2. **Choose Which Palette to Overwrite:**
+   You’ll need to decide which palette to overwrite. Keep in mind that changing a palette will affect all sprites that use it. Make sure to consider this before making your choice.
 
-Let's say I've decided to overwrite palette 0, and will move all the sprites using it to palette 2. Just set those options in the drop down boxes at the top, and hit "Rewrite"!
+3. **Move Sprites to Another Palette:**
+   Let’s say you want to overwrite palette 0 and move all sprites that use it to palette 2. Use the drop-down menus at the top to select the palettes to move, then click "Rewrite."
 
-![image](https://github.com/pk-hack/CoilSnake/assets/77080742/1377e1a9-89b3-4e3a-8a14-b322eb44293a)
+   ![Overwriting Palette](https://github.com/pk-hack/CoilSnake/assets/77080742/1377e1a9-89b3-4e3a-8a14-b322eb44293a)
 
-Now, palette 0 is completely free to use. You can open up `sprite_group_palettes.yml` and set those RGB values to whatever you want, and then make a new sprite that uses those colors! Once you're done, double check it's correct in the Manipulator (You can hit "Refresh" to reload and show the changes you made)
+   After this, palette 0 is free to use for your new sprite. You can open `sprite_group_palettes.yml`, change the RGB values, and add your new sprite using those colors.
 
-If it says anything about a "Bad Palette", that might be because you indexed the palette wrong in the sprite PNG, or got the colors off on accident. But don't worry, you can force the Bad Palette to be correct in this tool too.
+4. **Verify Your Changes:**
+   Once you’ve finished, use the "Refresh" button to reload the tool and ensure that the changes were applied correctly. 
 
-![image](https://github.com/pk-hack/CoilSnake/assets/77080742/1f4ff399-96db-461c-bc1c-62cb1d55b3aa)
+   If any issues arise, such as a "Bad Palette" message, it’s likely due to incorrect indexing of the palette in the sprite PNG or errors in the color values. Don’t worry though, you can correct this directly in the tool by forcing the palette to be fixed.
 
+   ![Bad Palette Fix](https://github.com/pk-hack/CoilSnake/assets/77080742/1f4ff399-96db-461c-bc1c-62cb1d55b3aa)
 
+### Conclusion
+
+Using the **Spritegroup Palette Manipulator**, you can easily free up one of the 8 palettes and use it for your custom sprite. While you can't add more palettes to the game, this tool makes it simple to swap palettes and manage sprite color changes without much hassle.
