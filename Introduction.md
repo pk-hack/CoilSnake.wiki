@@ -1,47 +1,82 @@
 ![](tutorial_images/coilsnake_logo.png)
 
-Greetings, and congratulations on discovering this document! By doing so, you have not only ensured the renewal of hope for all of humanity, you have also saved an average of nine puppies from a horrible demise! On a related note, you have also taken the first step towards learning how to hack EarthBound using CoilSnake.
+Welcome, and congratulations on discovering this document! By doing so, you are not only contributing to a renewed sense of hope for humanity but also sparing countless puppies from an unfortunate fate. More importantly, you are taking your first step toward mastering the art of hacking **EarthBound** using **CoilSnake**.
 
-This guide will hopefully instruct you in all the basic techniques required to get you up and hacking one of the greatest games in modern history. Beyond reasonable computer skills and a willingness to learn, there are no real prerequisites, so let's jump right in!
+This guide aims to provide you with all the foundational knowledge needed to begin hacking one of the greatest games in modern history. The only prerequisites are basic computer skills and a willingness to learn. Let’s dive in!
 
-## How can EarthBound be hacked? It's on a console!
+---
 
-EarthBound, like any other console game, can have its data extracted and manipulated on a computer with special tools that are able to grab its ROM (Read-Only Memory) from its cartridge, where all the game's programming and art is located. The ROM can then be passed through something called an emulator, which attempts to recreate an SNES environment so that you can play EarthBound on a personal computer.
+## How Can EarthBound Be Hacked When It's a Console Game?
 
-Once you have your ROM, you'll need to get an emulator. [Mesen](https://mesen.ca/) is highly recommended, as it works on Windows and Linux, possesses a plethora of features useful to hack creators, and is easy to use. For macOS, get [Snes9X](https://github.com/snes9xgit/snes9x/releases). Other options with different strengths are also linked on the [home page of this wiki](Home#recommended-emulators).
+Like other console games, **EarthBound** can be modified by extracting its data and editing it on a computer. Specialized tools allow users to retrieve the game’s ROM (Read-Only Memory) from its cartridge, containing all programming and graphical assets. Once extracted, the ROM can be run on an emulator, which replicates the Super Nintendo Entertainment System (SNES) environment, enabling you to play EarthBound on a personal computer.
 
-Now that you have the game data on your computer, you can start experimenting with it. To do so, you can either manually tweak the ROM's hexadecimal values (a technique that this tutorial doesn't cover, but would be useful if your objective is to poke around and research how to edit new aspects of the game), or you can use some of the many tools that have been written over the years to automate this process considerably (particularly useful if you're more or an artist than a programmer). This manual will focus on CoilSnake, as well as other tools the community uses in tandem with it.
+### Getting Started  
+To begin, you’ll need two essential items:  
+1. **The ROM file**: Obtain this from the game cartridge.  
+2. **An emulator**: Recommended options include:  
+   - **[[Mesen](https://mesen.ca/)](https://mesen.ca/):** Ideal for Windows and Linux, featuring robust functionality tailored for game hackers.  
+   - **[[Snes9X](https://github.com/snes9xgit/snes9x/releases)](https://github.com/snes9xgit/snes9x/releases):** A reliable choice for macOS users.  
+   - Additional options are available on the [[wiki homepage](https://chatgpt.com/c/Home#recommended-emulators)](Home#recommended-emulators).  
 
-## Well, okay, so what about Mother? And Mother 3?
-For various reasons, EarthBound Beginnings and Mother 3 haven't been researched/experimented with by the community as much as EarthBound. In the case of the former, this is mostly because people have found it less interesting/rewarding to work with an NES-based game engine, and in the case of Mother 3, the way things are organized in the ROM makes it really hard to modify or add things.
+Once you have the ROM and emulator, you can start experimenting. You can either:  
+- Edit the ROM’s hexadecimal values manually (ideal for research and customizations not supported by other tools), or  
+- Use specialized tools, like **CoilSnake**, which automate and simplify many processes. This guide focuses on **CoilSnake** and other tools widely used by the community.  
 
-However, the PK Hack board of the STARMEN.NET forums has a [full list of tools](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Resources-Hacks-Index-Thread/first) that includes a few things relating to EarthBound Beginnings and Mother 3. These tools will not be covered in this guide.
+---
 
-## What do I need to start hacking?
+## What About Mother and Mother 3?  
 
-**Operating system**: CoilSnake and the EarthBound Patcher tool are both cross-platform, and will work on Windows, Mac and Linux. EbProjEdit (the current map editor) will run on any system with Java installed. EBMusEd, PSI Animation Editor, and EarthBound Save State Editor are Windows-only programs, but using the Mono library or Wine, they could potentially be made to run on Linux and Mac.
+While **EarthBound Beginnings** (Mother) and **Mother 3** have also been hacked to some extent, they are less explored compared to EarthBound. Reasons include:  
+- **Mother**: Its NES-based engine is less appealing for modders.  
+- **Mother 3**: Its ROM structure is challenging to modify.  
 
-_Note: For instructions on how to run CoilSnake on Mac/Linux, see [DEVELOPMENT.md](https://github.com/mrtenda/CoilSnake/blob/master/DEVELOPMENT.md)_
+For resources and tools related to these titles, visit the [[PK Hack board’s tool index](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Resources-Hacks-Index-Thread/first)](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Resources-Hacks-Index-Thread/first). These tools are not covered in this guide.  
 
-**Text editor**: Apart from an appropriate operating system, you'll need various standard utilities to edit game files: a text editor to edit .yml files, such as [Notepad++](https://notepad-plus-plus.org/), [VS Code](https://code.visualstudio.com/), [Atom](https://atom.io/), or Gedit (Linux). A traditional word processor like Microsoft Word is unlikely to work.
+---
 
-**Image editor**: Photoshop is the industry standard for image editing, but it's extremely expensive. If you can't afford it, there are many alternatives that were actually made with pixel art in mind, like [GraphicsGale](https://graphicsgale.com/us/), which is free, or [Aseprite](https://www.aseprite.org/), which isn't free, but is very popular among pixel artists. [GIMP](https://www.gimp.org/) is also an extremely popular open-source Photoshop alternative. (Note: some older versions of GIMP saved transparent colors in a different way than CoilSnake expects. This shouldn't be an issue with the latest version, however.)
+## What Do I Need to Start Hacking?
 
-**Dependencies**: Individual programs might have third-party dependencies, or might even depend upon
-each other to work. Each tool's documentation will outline what is needed.
+1. **Operating System**:  
+   - **CoilSnake** and **EarthBound Patcher** are cross-platform and compatible with Windows, macOS, and Linux.  
+   - **EbProjEdit** (map editor) requires Java and works across platforms.  
+   - **EBMusEd**, **PSI Animation Editor**, and **EarthBound Save State Editor** are Windows-only but may run on Linux and macOS with **Mono** or **Wine**.  
+   - See the [[DEVELOPMENT.md guide](https://github.com/mrtenda/CoilSnake/blob/master/DEVELOPMENT.md)](https://github.com/mrtenda/CoilSnake/blob/master/DEVELOPMENT.md) for Mac/Linux instructions.
 
-**One human brain**: Preferably not in a jar.
+2. **Text Editor**:  
+   Use a modern editor like:  
+   - [[Notepad++](https://notepad-plus-plus.org/)](https://notepad-plus-plus.org/)  
+   - [[VS Code](https://code.visualstudio.com/)](https://code.visualstudio.com/)  
+   - [[Atom](https://atom.io/)](https://atom.io/) (Linux users might prefer Gedit).  
 
-## Acknowledgements
+   **Note**: Word processors like Microsoft Word are unsuitable.
 
-Much of the content of this tutorial was sourced (with permission) from [Lyrositor](https://github.com/lyrositor)'s [EB Hacking 101](https://www.lyros.net/files/EBHack101Latest.pdf) tutorial. However, that tutorial is out of date (since it was written early in CoilSnake's development) and is no longer being updated.
+3. **Image Editor**:  
+   Recommended options include:  
+   - **Photoshop** (industry standard, but costly).  
+   - **GraphicsGale** (free, ideal for pixel art).  
+   - **Aseprite** (popular but paid).  
+   - **GIMP** (free alternative to Photoshop).  
 
-## Other Resources
+   _Tip: Ensure you use the latest version of GIMP to avoid compatibility issues with CoilSnake._
 
-- [EarthBound Savestates for Testing](https://legendsoflocalization.com/research-mother2-earthbound/)
-  - Click the download link for "Full Data Set"
-- [Custom Overworld Sprite Palettes](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
-- [CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)
-- [CCScript Language Reference](https://starmen.net/pkhack/ccscript/CCScript.html)
-- [ebasm](https://github.com/Tripped/ebasm)
-- [DataCrystal's page on the game](https://datacrystal.tcrf.net/wiki/EarthBound)
+4. **Dependencies**:  
+   Some tools have third-party dependencies or require interdependencies. Consult each tool’s documentation for details.
+
+5. **Your Brain**: Preferably not in a jar.
+
+---
+
+## Acknowledgments  
+
+This tutorial draws heavily from [[Lyrositor](https://github.com/lyrositor)](https://github.com/lyrositor)'s **[[EB Hacking 101](https://www.lyros.net/files/EBHack101Latest.pdf)](https://www.lyros.net/files/EBHack101Latest.pdf)** guide, used with permission. While the original guide is outdated, it served as a valuable foundation for this resource.
+
+---
+
+## Additional Resources  
+
+- [[EarthBound Savestates for Testing](https://legendsoflocalization.com/research-mother2-earthbound/)](https://legendsoflocalization.com/research-mother2-earthbound/)  
+- [[Custom Overworld Sprite Palettes](https://www.compnode.net/coilsnake/spritegroup-palettes.html)](https://www.compnode.net/coilsnake/spritegroup-palettes.html)  
+- [[CCScript Command Reference](https://starmen.net/pkhack/ccscript/Reference.html)](https://starmen.net/pkhack/ccscript/Reference.html)  
+- [[CCScript Language Reference](https://starmen.net/pkhack/ccscript/CCScript.html)](https://starmen.net/pkhack/ccscript/CCScript.html)  
+- [[ebasm](https://github.com/Tripped/ebasm)](https://github.com/Tripped/ebasm)  
+- [[DataCrystal’s EarthBound Page](https://datacrystal.tcrf.net/wiki/EarthBound)](https://datacrystal.tcrf.net/wiki/EarthBound)  
