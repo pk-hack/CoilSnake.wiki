@@ -16,6 +16,11 @@ This is the tab you will likely be using the most. This is how you actually chan
 
 ## Tile
 This is what let's you change `32x32` tiles on the map. 
+### Tileset
+### Palette Group
+### Palette
+### Quick Save to Sector
+> TODO: Explain what this does.
 
 ## Sector
 Sectors are 256x128 (4 tall, 8 wide 32x32 tiles.) They make up the whole map's inner-system of which group of tiles get which settings. 
@@ -43,12 +48,6 @@ Triggers, aka Doors, are special 8x8 plates that kind of work like NPCs, but are
 > Will set a flag when walked on and can have text pointers. 
 
 These settings under "Tile Data" apply within the yellow highlighted area. It's called the Sector Highlighter. Right click a sector to highlight it when applying changes with these settings:
-
-### Tileset
-### Palette Group
-### Palette
-### Quick Save to Sector
-TODO: Explain what this does.
 
 ## Enemy
 ## Hotspot
