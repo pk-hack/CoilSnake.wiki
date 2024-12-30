@@ -43,6 +43,7 @@
 
 ### Map Editing
 * [[EBME]]
+   * [[Project]]
 
 ### Battle Data
 * [[Actions | Tutorial: Actions]]
