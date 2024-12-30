@@ -76,7 +76,7 @@
 * [[EB Project Editor]]
 * [[Tile Data]]
   * [[Graphical Animations]]
-* [[Tile Editor]]
+* [[Old Tile Editor]]
 * [[Collision Data]]
 * [[Adding Map Palettes]]
 * [[Map Editor | Tutorial: Map Editor]]
