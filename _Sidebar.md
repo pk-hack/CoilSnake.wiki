@@ -42,17 +42,7 @@
 * [[Map Music]]
 
 ### Map Editing
-* [[EB Project Editor]]
-* [[Tile Data]]
-  * [[Graphical Animations]]
-* [[Tile Editor]]
-* [[Collision Data]]
-* [[Adding Map Palettes]]
-* [[Map Editor | Tutorial: Map Editor]]
-* [[Doors | Tutorial: Door Editor]]
-* [[Warp Styles]]
-* [[Enemy Placement | Tutorial: Enemy Editor]]
-* [[Hotspots | Tutorial: Hotspot Editor]]
+
 
 ### Battle Data
 * [[Actions | Tutorial: Actions]]
@@ -77,6 +67,19 @@
 * [[Action Script]]
 * [[Assembly hacking]]
 * [[Used RAM]]
+
+### Obsolete
+* [[EB Project Editor]]
+* [[Tile Data]]
+  * [[Graphical Animations]]
+* [[Tile Editor]]
+* [[Collision Data]]
+* [[Adding Map Palettes]]
+* [[Map Editor | Tutorial: Map Editor]]
+* [[Doors | Tutorial: Door Editor]]
+* [[Warp Styles]]
+* [[Enemy Placement | Tutorial: Enemy Editor]]
+* [[Hotspots | Tutorial: Hotspot Editor]]
 
 ### CoilSnake Tech Support
 * [[Error Library]] 
