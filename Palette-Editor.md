@@ -1,0 +1,1 @@
+![](https://media.discordapp.net/attachments/1124548029974839368/1323354170786320499/image.png?ex=6774351d&is=6772e39d&hm=0e6822275aa329acf39ecea48ec98be595834c0bf73f8895130262bd91ca6db5&=&format=webp&quality=lossless&width=925&height=676)
