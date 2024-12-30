@@ -44,6 +44,9 @@
 ### Map Editing
 * [[EBME]]
    * [[Project]]
+   * [[Map Editor]]
+   * [[Tile Editor]]
+   * [[Palette Editor]]
 
 ### Battle Data
 * [[Actions | Tutorial: Actions]]
