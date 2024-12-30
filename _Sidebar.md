@@ -42,7 +42,7 @@
 * [[Map Music]]
 
 ### Map Editing
-
+* [[EBME]]
 
 ### Battle Data
 * [[Actions | Tutorial: Actions]]
