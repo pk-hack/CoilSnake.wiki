@@ -1,51 +1,58 @@
-# What are Hotspots?
-Hotspots are scalable, transformable boxes on the map that the game can use to trigger events. There can only be two hotspots active at a time (there are two slots they can be in), but they can be just about any size but please be aware of how considerate EarthBound's engine is willing to be when testing extreme sizes in-game. (There's a huge one in Threed).
-
-## How do they work?
-Hotspots themselves don't do anything. You have to give them a function and set them to be in an "ON" state with a command using CCScript. EarthBound can only have two hotspots active at a time, so you want to be careful when setting up multiple hotspots. When you activate a hotspot, you choose a slot for it, and a script that activates when the player steps in it. If the player is already in the hotspot when you activate it, it instead activates when they leave.
-
-Because only two hotspots can be active at a time, something needs to actually set up the hotspot. For example, during the Dalaam sequence, talking to Poo's master activates the Mu Training hotspot. If you glitch or cheat your way over there ahead of time, nothing would happen.
-
-```
-hotspot_on(slot, hotspot, target)
-```
-
-## How to Edit Hotspots
-![](https://media.discordapp.net/attachments/1124548029974839368/1323625330782502913/image.png?ex=677531a6&is=6773e026&hm=d9010cd6a08b96c4c55d5d60e1349863674c2ee36559ed9f8290b9cf235702c4&=&format=webp&quality=lossless)
-
-On the map, you can click a hotspot to repurpose it, change its color, add a comment for what its going to be for, move it, and rescale it! To rescale and move around, hover your mouse pointer over the selected hotspot and click-drag to adjust the size to your liking. You're limited to an `8x8` grid.
-  
-
-## Hotspot scripting
-
-To activate a hotspot in CCScript, use [hotspot_on](https://starmen.net/pkhack/ccscript/Reference.html#c_hotspot_on). The arguments are `hotspot_on(slot, hotspot, target)`.
-
-```
-hotspot_on(1, 54, ExampleText)
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Understanding Hotspots</h1>
+<p>Hotspots are scalable, configurable regions on the map used to trigger events. In <em>EarthBound's</em> engine, only two hotspots can be active simultaneously, as they occupy one of two available slots. They can be resized to suit various purposes, though the game engine has limitations with extreme sizes (e.g., the oversized hotspot in Threed).</p>
+<hr>
+<h2>How Hotspots Work</h2>
+<p>By themselves, hotspots have no intrinsic functionality. They require activation and scripting via CCScript to define their purpose. When activated, hotspots become associated with a slot and a script that triggers upon the player's interaction:</p>
+<ul>
+<li>If the player steps into an active hotspot, the associated script runs.</li>
+<li>If the player is already inside the hotspot at activation, the script executes when they exit.</li>
+</ul>
+<p><strong>Example Scenario:</strong><br>
+In the Dalaam sequence, speaking to Poo's master activates the Mu Training hotspot. If the player bypasses the sequence through glitches or cheats, the hotspot won't function because it hasn't been activated.</p>
+<h3>CCScript Activation Syntax</h3>
+<p>Use the following command to activate hotspots in CCScript:</p>
+<pre><code class="language-plaintext">hotspot_on(slot, hotspot, target)
+</code></pre>
+<h3>Example Script</h3>
+<pre><code class="language-plaintext">hotspot_on(1, 54, ExampleText)
 ExampleText:
   window_open(1)
   "@Remember that time the Mach Pizza guy delivered zombie paper?" next
   "@That was pretty funny." wait
   window_closeall eob
-```
-
-This will display the above text when the player walks across Threed. Unless something else uses hotspot slot 1 first, then it'll be cancelled.
-
-Remember to turn your hotspot off when you're done with it! `hotspot_off(hotspot)`
-
-## Hotspot control codes
-
-The control code version of the above script is:
-
-`[1F 66 SS HH TT TT TT TT]`
-
-* SS - The slot number, either 0 or 1
-* HH - The hotspot number (in hex, of course)
-* TT - The pointer to the text to activate when entering. This is Little Endian, AKA backwards.
-
-For example, `[1F 66 01 04 4F 9B C8 00]` uses slot 1 and hotspot 4, and when triggered loads text at `l_0xc89b4f`
-
-## List of the game's hotspots
+</code></pre>
+<p>This script displays the specified text when the player steps into the hotspot in Threed, unless another script has already occupied slot 1.</p>
+<p><strong>Important:</strong> Always deactivate hotspots when they're no longer needed using <code inline="">hotspot_off(hotspot)</code>.</p>
+<hr>
+<h2>Editing Hotspots</h2>
+<p><img src="https://media.discordapp.net/attachments/1124548029974839368/1323625330782502913/image.png?ex=677531a6&amp;is=6773e026&amp;hm=d9010cd6a08b96c4c55d5d60e1349863674c2ee36559ed9f8290b9cf235702c4&amp;=&amp;format=webp&amp;quality=lossless" alt=""></p>
+<p>In the map editor, hotspots can be modified by:</p>
+<ul>
+<li><strong>Selecting:</strong> Click on the hotspot to edit its properties.</li>
+<li><strong>Adjusting:</strong> Move or resize it by dragging the edges. Hotspot dimensions align to an <code inline="">8x8</code> grid.</li>
+<li><strong>Adding Notes:</strong> Annotate each hotspot to clarify its purpose.</li>
+<li><strong>Customizing Appearance:</strong> Change its color to differentiate it from other hotspots.</li>
+</ul>
+<hr>
+<h2>Hotspot Scripting with Control Codes</h2>
+<p>Hotspots can also be activated through control codes:</p>
+<pre><code class="language-plaintext">[1F 66 SS HH TT TT TT TT]
+</code></pre>
+<h3>Control Code Breakdown</h3>
+<ul>
+<li><strong>SS:</strong> Slot number (0 or 1)</li>
+<li><strong>HH:</strong> Hotspot number in hexadecimal</li>
+<li><strong>TT:</strong> Pointer to the text to execute when triggered (Little Endian format)</li>
+</ul>
+<p><strong>Example:</strong></p>
+<pre><code class="language-plaintext">[1F 66 01 04 4F 9B C8 00]
+</code></pre>
+<p>This activates hotspot 4 in slot 1, loading text from <code inline="">l_0xc89b4f</code> when the player steps in.</p>
+<hr>
+<h2>Hotspot Reference Table</h2>
+<p>Here is a list of the game's hotspots, including unused ones:</p>
 
 | ID  | Vanilla Hotspot 
 | ------------- | ------- |
