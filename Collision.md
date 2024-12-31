@@ -54,5 +54,7 @@ By combining these bits using a programmer’s calculator in hexadecimal mode, y
   90 = Non-walkable tile with map object placement  
 ```  
 
+Select the preset you want to use, then click-drag across the map and apply to your liking. Use vanilla map collision as a reference when making custom maps from scratch. Do know that the more reused a tile is, the more optimized the map's tileset is, so be wary that any changes you make to it applies to all instances its used. 
+
 ### Visual Reference for Collision Presets:  
 ![](https://media.discordapp.net/attachments/1124548029974839368/1323629983750422538/image.png?ex=677535fb&is=6773e47b&hm=cfdcdb88e59b35776955a6d39fdfaf2806b3dce8dff8a105c807acdf8dbe36f1&=&format=webp&quality=lossless)  
