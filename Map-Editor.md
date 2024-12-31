@@ -1,5 +1,5 @@
-![](https://media.discordapp.net/attachments/1124548029974839368/1323346289257091112/image.png?ex=67742dc5&is=6772dc45&hm=678c6094707149b5fd0e10e6c3d1f34a1d39e942ee82dd72f21b1f83d2505156&=&format=webp&quality=lossless&width=925&height=676)
+![](https://media.discordapp.net/attachments/1124548029974839368/1323346289257091112/image.png?ex=67742dc5&is=6772dc45&hm=678c6094707149b5fd0e10e6c3d1f34a1d39e942ee82dd72f21b1f83d2505156&=&format=webp&quality=lossless&width=925&height=676)  
 
-This is the tab you will likely be using the most. This is how you actually change your loaded project's map data! Want to change where an NPC is? Or make a custom map? All here in this tab. 
+This tab is the core workspace for editing your loaded project's map data. Whether you're repositioning an NPC or designing a custom map, this is where the changes take place.  
 
-These settings under "Tile Data" apply within the yellow highlighted area. It's called the Sector Highlighter. Right click a sector to highlight it when applying changes with these settings:
+The **Tile Data** settings apply to the area highlighted in yellow, known as the *Sector Highlighter*. To apply changes, right-click on a sector to highlight it, and then use the settings provided in this section.
