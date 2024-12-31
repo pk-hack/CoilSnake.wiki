@@ -23,7 +23,7 @@ This is what let's you change `32x32` tiles on the map.
 > TODO: Explain what this does.
 
 ## Sector
-Sectors are 256x128 (4 tall, 8 wide 32x32 tiles.) They make up the whole map's inner-system of which group of tiles get which settings. 
+8x4 (256x128 pixels) tile area which defines music, tileset, palette, etc. When entering one via a warp (incl. doors) or refreshing the screen (eg. via sound stone), sectors that don't match its tileset info will be hidden (displayed as tile 0, and no NPCs will appear)
 
 ## NPC
 Non-playable Characters are infamously known for what they are in video games. People that aren't players. The cashier, the helpful mole, the talking stone - all NPCs. However, in EB's engine, NPCs are more than just people, they are what make up most of the standard objects you interact with in the world. So, ATMs, telephones, food stands, boats, etc. are NPCs, too. There are also ambient NPCs that are only in the world for decoration and don't have any attached dialogue like clouds, lampposts, traffic lights, etc. Basically, if you need an object that's able to animate or move, and you don't want it to be part of a tileset, or you need a character to interact with or physically be in the world for any period of time, you'll want an NPC. Any form of interaction in this game is how you get stuff to happen.
