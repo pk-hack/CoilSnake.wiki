@@ -2,16 +2,4 @@
 
 This is the tab you will likely be using the most. This is how you actually change your loaded project's map data! Want to change where an NPC is? Or make a custom map? All here in this tab. 
 
-# Modes
-* Tile
-* Sector
-* NPC
-* Trigger
-* Enemy
-* Hotspot
-* Warp & TP
-* Collision
-* View All
-* Game View
-
 These settings under "Tile Data" apply within the yellow highlighted area. It's called the Sector Highlighter. Right click a sector to highlight it when applying changes with these settings:
