@@ -20,3 +20,5 @@ Triggers, aka Doors, are special 8x8 plates that kind of work like NPCs, but are
 > Works exactly like escalator.
 - Switch
 > Will set a flag when walked on and can have text pointers. 
+
+_**Pay attention to the collision data wherever you're placing a trigger!**_
