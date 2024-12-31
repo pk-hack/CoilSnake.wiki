@@ -1,16 +1,18 @@
-someone write this page already lmao
+# What are Hotspots?
+Hotspots are scalable, transformable boxes on the map that the game can use to trigger events. There can only be two hotspots active at a time (there are two slots they can be in), but they can be just about any size but please be aware of how considerate EarthBound's engine is willing to be when testing extreme sizes in-game. (There's a huge one in Threed).
 
-okay fine I'm writing it but I don't know how the editor works so somebody still needs to write that part
-
-## How hotspots work
-
-Hotspots are rectangles on the map that the game can use to trigger events. There can only be two hotspots active at a time (there are two slots they can be in), but they can be any size (there's a huge one in Threed). When you activate a hotspot, you choose a slot for it, and a script that activates when the player steps in it. If the player is already in the hotspot when you activate it, it instead activates when they leave.
+## How do they work?
+Hotspots themselves don't do anything. You have to give them a function and set them to be in an "ON" state with a command using CCScript. EarthBound can only have two hotspots active at a time, so you want to be careful when setting up multiple hotspots. When you activate a hotspot, you choose a slot for it, and a script that activates when the player steps in it. If the player is already in the hotspot when you activate it, it instead activates when they leave.
 
 Because only two hotspots can be active at a time, something needs to actually set up the hotspot. For example, during the Dalaam sequence, talking to Poo's master activates the Mu Training hotspot. If you glitch or cheat your way over there ahead of time, nothing would happen.
 
+```
+hotspot_on(slot, hotspot, target)
+```
+
 ## Hotspot scripting
 
-To activate a hotspot in CCScript, use [hotspot_on](https://starmen.net/pkhack/ccscript/Reference.html#c_hotspot_on). The arguments are `hotspot_on(slot, hotspot, label)`.
+To activate a hotspot in CCScript, use [hotspot_on](https://starmen.net/pkhack/ccscript/Reference.html#c_hotspot_on). The arguments are `hotspot_on(slot, hotspot, target)`.
 
 ```
 hotspot_on(1, 54, ExampleText)
