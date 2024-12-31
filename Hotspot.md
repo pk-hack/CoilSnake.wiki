@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Understanding Hotspots</h1>
-<p>Hotspots are scalable, configurable regions on the map used to trigger events. In <em>EarthBound's</em> engine, only two hotspots can be active simultaneously, as they occupy one of two available slots. They can be resized to suit various purposes, though the game engine has limitations with extreme sizes (e.g., the oversized hotspot in Threed).</p>
+<p>Hotspots are scalable, configurable regions on the map used to trigger events. In <em>EarthBound's</em> engine, only two hotspots can be active simultaneously, as they occupy one of two available slots. They can be resized to suit various purposes, though the game engine might have limitations with extreme sizes, so be mindful of how considerate _EarthBound's_ engine is willing to be. (e.g., the oversized hotspot in Threed).</p>
 <hr>
 <h2>How Hotspots Work</h2>
 <p>By themselves, hotspots have no intrinsic functionality. They require activation and scripting via CCScript to define their purpose. When activated, hotspots become associated with a slot and a script that triggers upon the player's interaction:</p>
