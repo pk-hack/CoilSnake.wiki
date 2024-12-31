@@ -1,5 +1,3 @@
-# NPC
-
 ![](https://media.discordapp.net/attachments/1124548029974839368/1323618322104848446/image.png?ex=67752b1f&is=6773d99f&hm=36fb5b6b318044989be16cb3d6f1b59475cbad41917fdf1e85f30a2ced13d9a8&=&format=webp&quality=lossless)
 ![](https://media.discordapp.net/attachments/1124548029974839368/1323618580134363246/image.png?ex=67752b5d&is=6773d9dd&hm=85178dd4e88bc8222e55527a075cccf29d8cddb40f0e72be1f90f4286df5a15e&=&format=webp&quality=lossless&width=1083&height=676)
 
