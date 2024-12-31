@@ -8,3 +8,7 @@ This is what let's you change `32x32` tiles on the map.
 * Palette
 * Quick Save to Sector
 > TODO: Explain what this does.
+
+***
+## **In Case You Didn't Know**
+If you don't know how EB/M2's tilesets work, please read [Tile Data](https://github.com/pk-hack/CoilSnake/wiki/Tile-Data).
