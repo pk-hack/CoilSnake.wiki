@@ -44,6 +44,7 @@
 ### Map Editing
 * [[Tile Data]]
   * [[Graphical Animations]]
+  * [[Collision Data]]
 * [[EBME]]
    * [[Project]]
    * [[Map Editor]]
@@ -87,7 +88,6 @@
 ### Obsolete
 * [[EB Project Editor]]
 * [[Old Tile Editor]]
-* [[Collision Data]]
 * [[Adding Map Palettes]]
 * [[Map Editor | Tutorial: Map Editor]]
 * [[Doors | Tutorial: Door Editor]]
