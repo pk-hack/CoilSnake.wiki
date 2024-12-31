@@ -1,7 +1,3 @@
-Here is a more professional rephrasing of your content:
-
----
-
 In *EarthBound* (or *MOTHER 2*), each 32x32 map tile is divided into smaller 8x8 tiles, each of which can have its collision properties independently configured. These properties, referred to as *surface flags* in some contexts, are represented as bit flags. Each individual bit in a collision entry corresponds to a specific function. Below is an explanation of each bit, presented first in hexadecimal format (as used in the *EB Project Editor*), followed by its binary equivalent:
 
 ```
