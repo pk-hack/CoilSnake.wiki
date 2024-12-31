@@ -15,10 +15,3 @@ This is the tab you will likely be using the most. This is how you actually chan
 * Game View
 
 These settings under "Tile Data" apply within the yellow highlighted area. It's called the Sector Highlighter. Right click a sector to highlight it when applying changes with these settings:
-
-## Enemy
-## Hotspot
-## Warp & TP
-## Collision
-## View All
-## Game View
