@@ -14,14 +14,6 @@ This is the tab you will likely be using the most. This is how you actually chan
 * View All
 * Game View
 
-## Tile
-This is what let's you change `32x32` tiles on the map. 
-### Tileset
-### Palette Group
-### Palette
-### Quick Save to Sector
-> TODO: Explain what this does.
-
 ## Sector
 8x4 (256x128 pixels) tile area which defines music, tileset, palette, etc. When entering one via a warp (incl. doors) or refreshing the screen (eg. via sound stone), sectors that don't match its tileset info will be hidden (displayed as tile 0, and no NPCs will appear)
 
