@@ -63,7 +63,3 @@ Select the desired preset and click-drag it across the map to apply the collisio
 ### Visual Reference for Collision Presets:
 
 ![](https://media.discordapp.net/attachments/1124548029974839368/1323629983750422538/image.png?ex=677535fb&is=6773e47b&hm=cfdcdb88e59b35776955a6d39fdfaf2806b3dce8dff8a105c807acdf8dbe36f1&=&format=webp&quality=lossless)  
-
----
-
-This version should be more professional, clear, and concise, with an appropriate level of complexity for an adult audience.
