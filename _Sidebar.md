@@ -42,6 +42,8 @@
 * [[Map Music]]
 
 ### Map Editing
+* [[Tile Data]]
+  * [[Graphical Animations]]
 * [[EBME]]
    * [[Project]]
    * [[Map Editor]]
@@ -84,8 +86,6 @@
 
 ### Obsolete
 * [[EB Project Editor]]
-* [[Tile Data]]
-  * [[Graphical Animations]]
 * [[Old Tile Editor]]
 * [[Collision Data]]
 * [[Adding Map Palettes]]
