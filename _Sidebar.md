@@ -60,6 +60,7 @@
       * [[View Game]]
    * [[Tile Editor]]
    * [[Palette Editor]]
+   * [[Settings & Debug Output]]
 
 ### Battle Data
 * [[Actions | Tutorial: Actions]]
