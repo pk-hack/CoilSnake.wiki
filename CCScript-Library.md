@@ -49,6 +49,15 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * This file defines the pointers for all RAM labels from ebsrc.
 * It's also got all the unused space documented.
 
+### [VSCode Build & Run](https://gist.github.com/Supremekirb/4e58babe60279f7908823da88cec2699) by SupremeKirb
+* For VSCode users, build and run your hacks with keyboard shortcuts.
+* You will need the source version of CoilSnake on your system.
+* Works for Windows and Linux.
+* Place in the `.vscode` folder and fill in `settings.json` to use it!
+  * You will need to install [this extension](https://marketplace.visualstudio.com/items?itemName=discretegames.f5anything) for running the hack.
+  * By default, Ctrl+Shift+B to build and F5 to run.
+* To use in a collaborative space, upload to the repo once, then add it to the gitignore.
+
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
 
