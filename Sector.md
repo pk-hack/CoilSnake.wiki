@@ -17,7 +17,7 @@ Defines some other behavior of the sector. Each entry is pretty self-explanatory
 * "Indoors and butterflies" is not functional in-game.
 
 ### PSI Teleport
-Pretty simple - just if you can or can't use PSI teleport in this sector. Usually enabled in caves and buildings.
+Pretty simple - just if you can or can't use PSI teleport in this sector. Usually disabled in caves and buildings.
 
 ### Town Map Data
 Eventually there will be a tool to automate all this.
