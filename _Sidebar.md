@@ -43,6 +43,7 @@
 
 ### Map Editing
 * [[Tile Data]]
+  * [[Palette Animations]]
   * [[Graphical Animations]]
   * [[Collision Data]]
 * [[EBME]]
