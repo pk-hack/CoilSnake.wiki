@@ -44,6 +44,9 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ### [VSCode Syntax Highlights for CCScript](https://marketplace.visualstudio.com/items?itemName=joelday.coilsnake-vscode) by Joel Day
 * If you're using VSCode, this adds syntax highlighting for .ccs files to it. Add it in the Extensions panel.
 
+### [Vim Syntax Highlights for CCScript](https://github.com/pk-hack/ccscript_vim) by kiij
+* If you're a turbo nerd, this adds syntax highlighting for .ccs files to Vim. If you're using Vim then you probably know how to add it.
+
 ### [RAM defines](https://gist.github.com/Supremekirb/33089ef23ef1e3677d80f38479e4cb2e) by SupremeKirb
 * Now that ebsrc doesn't have pointers commented, it's hard to get RAM values.
 * This file defines the pointers for all RAM labels from ebsrc.
