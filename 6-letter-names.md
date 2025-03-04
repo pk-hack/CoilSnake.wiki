@@ -1,6 +1,8 @@
 ## I want to make a name longer than 5 letters, how can I do it?
 
-This is one of the most frequently asked questions when it comes to EarthBound hacking. Unfortunately, despite a lot of attempts over the years, nobody's been able to create a hack that successfully loads and stores names longer than 5 letters. But there is a very common workaround that many hackers use with great success, accomplished by creating a new letter in the font that is visually a combination of two letters.
+This is one of the most frequently asked questions when it comes to EarthBound hacking.
+
+There are two methods. Using a [script](https://gist.github.com/Rickisthe1/61d0167c0f32009841ab00db15b62ff2) that expands the character limit (has a few flaws when needing to load characters with long widths. Improvements are needed) or faking 6 letters. How do you fake them? By creating a new letter in the font that is visually a combination of two letters.
 
 Consider, for example, the name Ninten. It's six letters long and can't be entered in EarthBound's naming screen! Well, lets make a brand new character in the font that combines two of the letters. We'll go with the `i` and `n`, since `i` is a small character which means our new character won't be very big. Follow the instructions on the main page about [Fonts](https://github.com/pk-hack/CoilSnake/wiki/Fonts), and we should end up with:
 
