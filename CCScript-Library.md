@@ -64,6 +64,9 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
 
+### [6 letter names](https://gist.github.com/Rickisthe1/61d0167c0f32009841ab00db15b62ff2) by Vittorio, Chaz, and D-Man
+* One of the most sought after modifications since the PK Hack community started. This let's you have 6 letter names without any cheating or faking.
+* There are a few flaws like needing to print characters with longer widths. This only happens when naming characters nothing buy "WWWWWW" or something stupid like that, so it isn't too much of an issue. 
 ### [CCExpand](https://github.com/charasyn/CCExpand/) by cooprocks123e
 * Use this to write your own control codes in ASM
 * To use, write an ASM function and then add it as a new control code in the `CodeTable` section in the `ccexpand.ccs` file
