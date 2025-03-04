@@ -2,9 +2,13 @@
 
 This is one of the most frequently asked questions when it comes to EarthBound hacking.
 
-There are two methods. Using a [script](https://gist.github.com/Rickisthe1/61d0167c0f32009841ab00db15b62ff2) that expands the character limit (has a few flaws when needing to load characters with long widths. Improvements are needed) or faking 6 letters. How do you fake them? By creating a new letter in the font that is visually a combination of two letters.
+For YEARS, it was considered impossible. Back in the JHack days a patch was made that supposedly expanded names to 6 letters, but it was actually totally broken, and scrubbed off the internet to prevent people from using it. Ever since then, most people would use a workaround where they would create a new letter in the font that is visually a combination of two letters. But finally, in 2025, a properly functioning patch was made that works! You can find it here: [6 Letter Names](https://gist.github.com/Rickisthe1/61d0167c0f32009841ab00db15b62ff2). This patch has a few limitations, namely problems that come from really long names such as "WWWWWW". Improvements will be made in the future.
 
-Consider, for example, the name Ninten. It's six letters long and can't be entered in EarthBound's naming screen! Well, lets make a brand new character in the font that combines two of the letters. We'll go with the `i` and `n`, since `i` is a small character which means our new character won't be very big. Follow the instructions on the main page about [Fonts](https://github.com/pk-hack/CoilSnake/wiki/Fonts), and we should end up with:
+As big a breakthrough as this patch is, it only allows 6 letters. If you want an even longer name, you can still use the old method!
+
+## Old Method:
+
+Consider, for example, the name Ninten. It's six letters long and can't be entered in EarthBound's naming screen! Well, let's make a brand new character in the font that combines two of the letters. We'll go with the `i` and `n`, since `i` is a small character which means our new character won't be very big. Follow the instructions on the main page about [Fonts](https://github.com/pk-hack/CoilSnake/wiki/Fonts), and we should end up with:
 
 ![Image of the font sheet with a custom character "in" at the bottom](https://github.com/pk-hack/CoilSnake/assets/77080742/77690808-1546-44c0-8015-ccc2d4839119)
 
