@@ -15,7 +15,7 @@ In order for your new palette to work, you must also modify all the sprites that
 Fortunately, a tool has been created to automate this process and make things much easier! The **Spritegroup Palette Manipulator** was created by Chaz and can help you modify palettes while managing which sprites use them.
 
 You can access the tool here:  
-[[Spritegroup Palette Manipulator](https://www.compnode.net/coilsnake/spritegroup-palettes.html)](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
+[Spritegroup Palette Manipulator](https://www.compnode.net/coilsnake/spritegroup-palettes.html)
 
 #### How to Use the Tool:
 
