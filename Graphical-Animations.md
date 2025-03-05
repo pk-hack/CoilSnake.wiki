@@ -23,6 +23,11 @@ CoilSnake and EB Project Editor currently do not have any built-in support for e
 
 ## Modifying Graphical Animations
 
+HEY this page is a bit of a work in progress and needs a lot of rewriting but in the meantime here's the CCS files for the two tables mentioned throughout the article:
+[animated_tile_graphic_table.ccs](https://gist.github.com/BossCrafty/6d241253a0ac4e0acf5647778d55dfd9)
+
+[animated_tile_configuration_table.ccs](https://gist.github.com/BossCrafty/ab9aa147ea4f9b5b2121c0269ccf0301)
+
 The two main parts of animated tiles are the graphics (clusters) and a configuration controlling how they animate. There are also two tables that contain pointers to these two pieces of data.
 
 _The Tile Cluster Pointer Table_ is located at `$2F11CB` in the ROM, and is 80 bytes long. There are 20 entries (one for each tileset) and each entry is simply a 4 byte pointer to a tile cluster. See the table at the end of this document with a list of all the entries. The tile cluster graphics are compressed in the rom, just like regular map tiles. You can easily decompress them for editing with Exhal, and reinsert them with Inhal, using the pointers provided in the tile cluster pointer table, which I’ve included at the end of this page. You can edit the decompressed graphics in a tile editor such as YY-CHR. Keep in mind that if your modified graphic cluster is larger than the original, you’ll have to move it to some free space
