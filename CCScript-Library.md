@@ -244,6 +244,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 ### [Change the AI of Temporary Party Members](https://gist.github.com/BossCrafty/4d3b51b7ca5548c9fdf99716d3d45df4) by Crafty++
 * Lets you change the properties of temporary party members like Tony, the Flying Men, or Teddy Bears
 
+### Modify Overworld Animated Tiles by Crafty++
+* Made up of two tables: the [Animated Tile Graphic Table](https://gist.github.com/BossCrafty/6d241253a0ac4e0acf5647778d55dfd9) and the [Animated Tile Configuration Table](https://gist.github.com/BossCrafty/ab9aa147ea4f9b5b2121c0269ccf0301).
+* Requires asm65816
+
 ### [Edit the EarthBound logo's letters' movement](https://gist.github.com/Supremekirb/6b9ba5e28403178b8b0ed9f088581d57) by JTolmar and SupremeKirb
 * Lets you change the positioning and movement of the letters.
   * For ActionScript experts, you can also make brand new scripts for them.
