@@ -8,6 +8,8 @@ _List of files used:_
 
 The enemies' in-battle sprites can be found in the `BattleSprites/` directory. The filenames correspond with the numbers that identify them. You can change the color palette to any 15 colors, plus one color the game will use as transparency.
 
+For more information, see the [Battle Sprites](battle-sprites) page.
+
 ## Enemy Statistics
 
 Here's an example entry from `enemy_configuration_table.yml`:
