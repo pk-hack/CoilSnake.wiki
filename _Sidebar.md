@@ -40,6 +40,7 @@
 * [[Music Directory]]
 * [[EBMusEd]]
 * [[Map Music]]
+* [[Sound Effects & Sound Driver]]
 
 ### Map Editing
 * [[Tile Data]]
