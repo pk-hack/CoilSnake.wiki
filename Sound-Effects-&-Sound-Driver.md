@@ -1,7 +1,7 @@
 > [!WARNING]
-> Until CoilSnake is updated, the sound driver CANNOT be made any larger. CoilSnake expects the song table's location to never change, but since it's the last thing in the driver, it will move if any additions are made before it, and therefore break.
+> In CoilSnake 4.2, the sound driver CANNOT be made any larger. CoilSnake 4.2 expects the song table's location to never change, but since it's the last thing in the driver, it will move if any additions are made before it, and therefore break.
 >
-> This means that sound effects shouldn't be any larger than the ones they replace. That said, you can change which ID refers to which sound effect by reorganising the SFX table at `L_16C7` in main.asm.
+> For creating new SFX in this version, unless you can guarantee that they overwrite one that is larger, add them at the bottom of `main.asm` and place their pointers in the `SFX_Table`.
 
 EarthBound's sound effects are baked into its sound driver, so if you want to edit them, you'll need to go through that driver. Ever since CoilSnake 4.2, the sound driver is included in projects.
 
@@ -22,7 +22,7 @@ When you're ready to compile, open a terminal and type `asar main.asm engine.bin
 Onto sound effect editing. You're probably here just for that. It's best to draft sound effects in EBMusEd. Remember: you're limited to up to two channels, and only the instruments loaded at the time. Sound effects play in channels 6 and 7 (only 7 if it's a one-channel sound), so when writing music, make sure to keep that in mind too.
 
 All the sound effects are helpfully stored in `sfx_sequences.asm`.  
-The sound effect format is actually quite different from regular music, but shares a few key similarities. Here is an example of a sound effect:
+The sound effect format is actually quite different from regular music, but shares a few key similarities. There are also several different formats of sound effects. Here is an example of a single note, single channel sound effect:
 
 ```asm
 ; $183A - Cursor move
@@ -40,7 +40,7 @@ SFX_03:         db $04, $02           ; Note length, hold length
 - Panning seems to be increased by `$C0` compared to what you might be used to in music editing, but it seems that the outcome is the same both ways.
 - Unsure about detune, but I assume it's the inverse of the finetune command (decreasing pitch instead of increasing it).
 
-The first byte is the header byte, and it defines the rest of the format. The pointer of the sound effect (in the SFX table at `L_16C7` in main.asm) should reference *directly after* the header byte.
+The first byte is the header byte, and it defines the rest of the format. The pointer of the sound effect (in the `SFX_Table` in `main.asm`) should reference *directly after* the header byte.
 
 This table documents header bytes and their following formats:
 
@@ -72,9 +72,12 @@ TODO: check if you can play SFX of other types as the second channel.
 
 ## Note lengths
 
-Note lengths use a unique format. Instead of directly writing the amount of ticks a note lasts for, it references a table which lists the note length and how long the key should be held during that note. This data is at `L_1068` in main.asm.
+Note lengths use a unique format. Instead of directly writing the amount of ticks a note lasts for, it references a table which lists the note length and how long the key should be held during that note. This data is at `SFX_Note_Table` in main.asm.
 
 This table helps you convert from music note lengths to SFX note lengths (indexed by note length).
+
+> [!TIP]
+> It should be possible to customise these or even add new entries up to index `$FF`.
 
 | Note length | Hold length | SFX note length byte |
 | --- | --- | --- |
