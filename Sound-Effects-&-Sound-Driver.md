@@ -72,7 +72,7 @@ TODO: check if you can play SFX of other types as the second channel.
 
 ## Note lengths
 
-Note lengths use a unique format. Instead of directly writing the amount of ticks a note lasts for, it references a table which lists the note length and how long the key should be held during that note. This data is at `SFX_Note_Table` in main.asm.
+Note lengths use a unique format. Instead of directly writing the amount of ticks a note lasts for, it references a table which lists the note length and how long the key should be held during that note. This data is in the `SFX_Note_Table` in `main.asm`.
 
 This table helps you convert from music note lengths to SFX note lengths (indexed by note length).
 
