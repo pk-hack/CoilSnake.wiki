@@ -1,5 +1,5 @@
 > [!WARNING]
-> In CoilSnake 4.2, the sound driver CANNOT be made any larger. CoilSnake 4.2 expects the song table's location to never change, but since it's the last thing in the driver, it will move if any additions are made before it, and therefore break.
+> In CoilSnake 4.2, new additions to the sound driver must be added at the bottom of the code. CoilSnake 4.2 expects the song table's location to never change, but since it's the last thing in the driver, it will move if any additions are made before it, and therefore break.
 >
 > For creating new SFX in this version, unless you can guarantee that they overwrite one that is larger, add them at the bottom of `main.asm` and place their pointers in the `SFX_Table`.
 
