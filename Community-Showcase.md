@@ -22,6 +22,7 @@ TODO: Screenshots and blurbs?
 
 ## Technical
 - [Debug Menu Localization](http://www.romhacking.net/hacks/2644)
+- [New Debug Menu](https://www.romhacking.net/hacks/8368/)
 
 ## Translations
 - [Spanish](https://forum.starmen.net/forum/Community/PKHack/EarthBound-Spanish-translation/first)
