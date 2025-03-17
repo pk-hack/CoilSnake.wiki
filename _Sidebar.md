@@ -82,6 +82,9 @@
 * [[Staff Credits | Tutorial: Staff Credits]]
 * [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
 
+### CoilSnake Development Guide
+* [[PyCharm IDE Setup | Dev:PyCharm-Setup]]
+
 ### Advanced
 
 * [[Action Script]]
