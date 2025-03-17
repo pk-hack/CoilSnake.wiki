@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/3865ca6b-49bf-41bb-85b5-583731382155" width=50% height=50%>
+<img src="https://github.com/user-attachments/assets/3865ca6b-49bf-41bb-85b5-583731382155" width=75%>
 
 PyCharm is a great and free Python IDE that makes CoilSnake development easy. Here's how to set it up.
 
