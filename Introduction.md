@@ -27,7 +27,7 @@ Once you have the ROM and emulator, you can start experimenting. You can either:
 ## What About Mother and Mother 3?  
 
 While **EarthBound Beginnings** (Mother) and **Mother 3** have also been hacked to some extent, they are less explored compared to EarthBound. Reasons include:  
-- **Mother**: Its NES-based engine is less appealing for modders.  
+- **Mother**: Its NES-based engine is less appealing for modders. (There's been some progress lately though!)
 - **Mother 3**: Its ROM structure is challenging to modify.  
 
 For resources and tools related to these titles, visit the [PK Hack board’s tool index](https://forum.starmen.net/forum/Community/PKHack/The-Catchall-Resources-Hacks-Index-Thread/first). These tools are not covered in this guide.  
@@ -38,9 +38,10 @@ For resources and tools related to these titles, visit the [PK Hack board’s to
 
 1. **Operating System**:  
    - **CoilSnake** and **EarthBound Patcher** are cross-platform and compatible with Windows, macOS, and Linux.  
-   - **EbProjEdit** (map editor) requires Java and works across platforms.  
-   - **EBMusEd**, **PSI Animation Editor**, and **EarthBound Save State Editor** are Windows-only but may run on Linux and macOS with **Mono** or **Wine**.  
-   - See the [DEVELOPMENT.md guide](https://github.com/mrtenda/CoilSnake/blob/master/DEVELOPMENT.md) for Mac/Linux instructions.
+     - See the [DEVELOPMENT.md guide](https://github.com/mrtenda/CoilSnake/blob/master/DEVELOPMENT.md) for Mac/Linux instructions for CoilSnake.
+   - **EBProjEdit** (old map editor) requires Java and works across platforms.
+   - **EBME** (new map editor) is cross-platform and there are binaries available for Windows and Linux. macOS users can run it from source.
+   - **EBMusEd**, **PSI Animation Editor**, and **EarthBound Save State Editor** are Windows-only but run fine on Linux and macOS with **Mono** or **Wine**.  
 
 2. **Text Editor**:  
    Use a modern editor like:  
@@ -52,10 +53,11 @@ For resources and tools related to these titles, visit the [PK Hack board’s to
 
 3. **Image Editor**:  
    Recommended options include:  
-   - **Photoshop** (industry standard, but costly).  
-   - **GraphicsGale** (free, ideal for pixel art).  
-   - **Aseprite** (popular but paid).  
-   - **GIMP** (free alternative to Photoshop).  
+   - **Photoshop** (industry standard, but costly)  
+   - **GraphicsGale** (free, ideal for pixel art)
+   - **Aseprite** (popular but paid - you can compile it yourself for free though!)  
+   - **Libresprite** (a free but slightly older version of Aseprite)
+   - **GIMP** (free alternative to Photoshop)
 
    _Tip: Ensure you use the latest version of GIMP to avoid compatibility issues with CoilSnake._
 
