@@ -16,9 +16,9 @@ This section provides an overview of the project directory and its structure. De
   This file is the cornerstone of the project, providing CoilSnake with metadata about the project. It includes information about resource file locations, the ROM type (e.g., EarthBound), and the CoilSnake version compatibility. Direct modification of this file is not required or recommended.  
 
 - **YML Files**  
-  These files are among the most prevalent in the project directory and define various game settings. For example, the `dont_care_names.yml` file contains the default name options for characters. Written in [[YAML](http://yaml.org/)](http://yaml.org/) format, these files feature a straightforward syntax. However, should you encounter any confusion, extensive documentation is available online.  
+  These files are among the most prevalent in the project directory and define various game settings. For example, the `dont_care_names.yml` file contains the default name options for characters. Written in [YAML](http://yaml.org/) format, these files feature a straightforward syntax. However, should you encounter any confusion, extensive documentation is available online.  
 
-  Within these files, you’ll often see references to data pointers, such as `0x82ab` or `$ef8543`. These pointers direct EarthBound to the corresponding resources in the ROM.  
+  Within these files, you’ll often see references to data pointers, such as `0x82ab` or `$ef8543`. These pointers direct EarthBound to the corresponding resources in the ROM.
 
 ---
 
