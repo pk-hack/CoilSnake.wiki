@@ -40,7 +40,6 @@
 * [[Music Directory]]
 * [[EBMusEd]]
 * [[Map Music]]
-* [[Sound Effects & Sound Driver]]
 
 ### Map Editing
 * [[Tile Data]]
@@ -90,6 +89,7 @@
 * [[Action Script]]
 * [[Assembly hacking]]
 * [[Used RAM]]
+* [[Sound Effects & Sound Driver]]
 
 ### Obsolete
 * [[EB Project Editor]]
