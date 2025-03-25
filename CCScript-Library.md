@@ -16,7 +16,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * [Debugging and bug fixes](#Debugging-and-bug-fixes)
 
 ## Essentials
-### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by H.S
+### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by Mr. Accident
 * Reference this in your ccs files to do ASM magic
 ### [jsl_rts.ccs](https://gist.github.com/tolmar/1d4c73349d4404791e0ea82369b08fdc) by Catador
 * Macros that allow asm code to JSL into functions that return via RTS
