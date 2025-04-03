@@ -35,7 +35,7 @@ Finally, if the command returns any values (as opposed to simply executing some 
 | CCS         | MSG | Control code |
 | ----------- | --- | ------------ |
 | `linebreak` | `↓` | `00`         |
-Moves text printing to the following line. This will not move if the current line is blank. To always start a new line, even if the current line is blank, use [`newline`](#newline-new-line).
+Moves text printing to the following line. This will not move if the current line is blank. To always start a new line, even if the current line is blank, use [`newline`](#newline---new-line).
 
 ### `newline` - New line
 | CCS       | MSG | Control code |
