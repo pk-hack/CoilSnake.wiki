@@ -69,6 +69,16 @@ Because `Type` and `Argument` depend on each other, let's deal with them togethe
 | 58 | Requires a sector property to be set. Each map sector has an item attribute, and items of this type must match that attribute to be used. When flag 73 is set, it acts like the item attribute is the Bicycle. | - | - | - | - |
 | 59 | Unusable items. Their only functions are Help! text, or an NPC checking for them. | - | - | - | - 
 
+All the items with type >= 48 are meant to be "Used" and check usability flags depending on the person. Other items don't go through that check ([OVERWORLD_USE_ITEM](https://github.com/Herringway/earthbound/blob/25315d8d9b88bd1cb1c0733df616a9e3b60bdc6b/source/earthbound/bank01.d#L5693-L5740)).
+
+48 is used by various healing items that the player can "eat" or "drink," as well as the Ruler and Protractor.
+
+52 prints "The [item] can't be used here" whenever you try to use it in the overworld, no matter where you are. Battle-only item.
+
+53 would probably be the same as 52. They both seem to be battle-only items. The difference between 52 and 53 is not yet known ([battle menu](https://github.com/Herringway/earthbound/blob/25315d8d9b88bd1cb1c0733df616a9e3b60bdc6b/source/earthbound/bank01.d#L6531)).
+
+All items with type >= 56, they seem to have their action replaced with action 2 ("[user] used the [item]. But nothing happened"). Overworld-only items.
+
 Item types 32, 36, 40, and 44 act differently. Their first argument determines their function:
 | Argument | Effect |
 | :------: | :----: |
