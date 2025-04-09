@@ -392,11 +392,6 @@ _Note - The following changes are required in order for this script to work prop
 * Requires asm65816, cc_asmcall, and movscr_codes (see example folder in repo).
 * This is outdated and needs to be edited to use the latest movement script stuff.
 
-### [Edit the warp styles table](https://gist.github.com/Supremekirb/19848c8323386c1afc1278cca7db0853) by Supremekirb
-* All of the warp styles in the one file so you can edit them.
-* [Warp styles](https://github.com/pk-hack/CoilSnake/wiki/Warp-Styles) are used when going through doors, or warping with the teleport destination table.
-* Please note that this is not a table expansion. Do not add more on the end.
-
 ### [Palette tint fix](https://gist.github.com/tolmar/f748339da8482ba35a11c35352293e39) by JTolmar
 * Changes the sprite palette tint system so that sprite colors don't depend on map palette 1 (Twoson)
 * You probably want this if you're using a normal Earthbound art style and have edited the maps.
