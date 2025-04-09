@@ -132,6 +132,10 @@ These scripts make it so you can add new entries to several tables! Please note 
 * You know, like how it says different stuff for trash cans, chests, and actual presents.
 * This way you only need to put in three bits of text, instead of thinking about all the edge cases.
 
+### [Warp Styles DX](https://gist.github.com/Supremekirb/09f9f7843d87d6ebd3086eb3a673f559) by Supremekirb
+* The game normally has 34 warp styles (the way the screen fades and what sounds play when warping). You can now add more.
+* Also, this script adds support for fading the screen to a colour besides black or white!
+
 ### [EB++ Disassembly v1.1](https://gist.github.com/D-Programming-Man/a5f0ceea5a8ff52905a436ff048f9d93) by the_kirby
 * EB++ does various things:
   - adds more event flags to the game
@@ -262,6 +266,12 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Normally, there are many control codes in EarthBound that are difficult to write out in CCScript, because you need to manually write out hex for them. This can be error-prone and difficult to read, especially when dealing with numbers split across multiple bytes (like needing to write `23 01` for 0x0123, or 291 in decimal).
 * This script contains CCScript `command`s representing every control code in the game. So instead of `[03]`, you can say `promptw`, and instead of `[19 22 01 02 64 00]`, you can say `get_dir_from_char(1, TO_NPC, 100)` ("get direction from party character 1 to NPC 100").
 * There are two download options. You probably only want the second one, `stdext_only_new_commands.ccs`, for your own hack.
+
+### [Fade tools](https://gist.github.com/Supremekirb/1c527b3798b91cadf2b996c238170fde) by Supremekirb
+* Adds CCScript commands to fade the screen in and out at any point.
+* The duration, palette masking, if Actionscripts should run, and even the colour can be specified.
+* Also, adds some standardised ASM functions to perform fades, which are equally configurable.
+* You can also use its documentation as a reference and write your own fade logic.
 
 ## New gameplay features
 
