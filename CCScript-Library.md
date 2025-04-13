@@ -417,6 +417,10 @@ _Note - The following changes are required in order for this script to work prop
 * Party members, funky music, status effects, dumb jokes, even the secret of a diorama world! If you can script it, it can appear in the box!
 * **Breaks the game's existing money presents** -- see the beginning of the file for instructions on how to fix this
 
+### [Better text speeds](https://gist.github.com/charasyn/3801d7cd6a10ab43b78c85b1e0a60b00) by cooprocks123e
+* This patch allows you to configure text speeds in units of 1/256 characters per frame. Also allows for conveniently changing the HP/PP roll-down speed and the delay when `wait` is used in battles.
+* This can be used to allow for a faster text speed, without using instant text.
+
 ## Experimental
 
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
