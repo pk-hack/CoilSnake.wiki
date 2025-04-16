@@ -1,3 +1,3 @@
-When editing maps and you'd like to look for areas to add rooms, do not under any circumstance edit these sectors as they are used during [1F 21 XX] screen warps and when the photo guy in the Cast/Credits scenes. 
+When editing maps and you'd like to look for areas to add rooms, do not under any circumstance edit these sectors as they are used during [1F 21 XX] screen warps and when the photo guy appears in the Cast/Credits scenes. 
 
 ![](https://media.discordapp.net/attachments/1124458198993211403/1362167478846885908/sectors.png?ex=680168d2&is=68001752&hm=7d40a1cfff53b401e08b78ffc7ff335f8a889978bb885dbb07c5741f27a25175&=&format=webp&quality=lossless)
