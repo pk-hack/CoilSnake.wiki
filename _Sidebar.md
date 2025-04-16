@@ -101,6 +101,7 @@
 * [[Enemy Placement | Tutorial: Enemy Editor]]
 * [[Hotspots | Tutorial: Hotspot Editor]]
 
-### CoilSnake Tech Support
-* [[Error Library]] 
+### Errors and Issues
+* [[Errors]] 
 * [[Troubleshooting]]
+* [[Stuff to Avoid]]
