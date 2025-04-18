@@ -59,7 +59,9 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * Place in the `.vscode` folder and fill in `settings.json` to use it!
   * You will need to install [this extension](https://marketplace.visualstudio.com/items?itemName=discretegames.f5anything) for running the hack.
   * By default, Ctrl+Shift+B to build and F5 to run.
-* To use in a collaborative space, upload to the repo once, then add it to the gitignore.
+#### IMPORTANT INFORMATION FOR USING IN A GIT REPOSITORY
+* After adding the files, `settings.json` should be ignored as every user will configure it for their own system.
+* To do so, run the following in the project folder: `git update-index --skip-worktree .vscode/settings.json`
 
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
