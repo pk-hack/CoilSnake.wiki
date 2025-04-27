@@ -57,7 +57,7 @@ By separating the ROM into these files, CoilSnake allows easy editing and reduce
 ### Find Ness's bedroom
 1. Press the "Open" button and navigate to the folder where you decompiled your project to.
 2. Once it's loaded, go to the "Map Editor" tab along the top.
-3. Navigate to Ness's bedroom. You can pan the map by middle-clicking (it's along the right edge of the map) or press Ctrl+G and enter the coordinates (8070, 1100).
+3. Navigate to Ness's bedroom. You can pan the map by middle-clicking (it's along the right edge of the map) or press Ctrl+Shift+G and enter the coordinates (8070, 1100).
 
 ### Add the NPC
 1. Enter NPC Mode by pressing the button on the sidebar or F3.
