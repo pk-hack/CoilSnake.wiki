@@ -67,6 +67,19 @@
 * [[Actions | Tutorial: Actions]]
 * [[Enemies | Tutorial: Enemies]]
 
+### Patching
+* [[Creating Patches]]
+* [[Applying Patches]]
+
+### Advanced
+* [[Action Script]]
+* [[Assembly hacking]]
+* [[Used RAM]]
+* [[Sound Effects & Sound Driver]]
+
+### CoilSnake Development Guide
+* [[PyCharm IDE Setup | Dev:PyCharm-Setup]]
+
 ### Fan Translation Tutorial
 * [[Introduction | Tutorial: Translating EarthBound]]
 * [[Translating The Main Text | Tutorial: Translating Main Text]]
@@ -80,16 +93,6 @@
 * [[Cast Credits | Tutorial: Cast Credits]]
 * [[Staff Credits | Tutorial: Staff Credits]]
 * [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
-
-### CoilSnake Development Guide
-* [[PyCharm IDE Setup | Dev:PyCharm-Setup]]
-
-### Advanced
-
-* [[Action Script]]
-* [[Assembly hacking]]
-* [[Used RAM]]
-* [[Sound Effects & Sound Driver]]
 
 ### Obsolete
 * [[EB Project Editor]]
