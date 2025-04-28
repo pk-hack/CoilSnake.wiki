@@ -147,6 +147,9 @@ Tile Graphic Cluster Pointer Table (located at $2F11CB in the ROM):
 
 The Entry column shows the original bytes as they exist in the rom. The number on the left naturally represents which tileset it’s for. The Pointer column simply rearranges that into a single pointer. These pointers are used within SNES mapping space, which has `$C00000` added to everything. The numbers under the “ROM Address” column are the actual offsets from the start of the rom, and are what you put into Exhal when decompressing. This is likely the column you’d get the most use out of, I only included the others for reference in case you wind up wanting
 them for something.
+
+For animated tiles that need to use the foreground layer, add 512 `(0x200)` to the tile number.
+
 ```
 Entry Resulting Pointer ROM Address
 0 43 C2 DF 00 $DFC243 FC243
