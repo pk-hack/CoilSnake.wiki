@@ -19,7 +19,7 @@
    * [[Sound Stone Graphics]]
 * [[Fonts]]
    * [[6 Letter Names]]
-* [[Animations]]
+* [[Layer 3 Animations]]
 * [[Swirls]]
 
 ### Characters and Dialogue
