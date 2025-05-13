@@ -10,21 +10,21 @@ _List of files and folders used:_
 # Title Screen
 **The title says it all...**
 
-![](https://media.discordapp.net/attachments/788839194872119349/1036782599642808421/Reference.png)
-![](https://media.discordapp.net/attachments/788839194872119349/1036782600087408750/00.png)
+![The fully rendered title screen for the "Magical Warrior Girl Okay Nessa" hack video](https://github.com/user-attachments/assets/27fc3a67-a5b4-409b-a793-1adbffc1d091)
+![The title screen background for the "GarfBound" hack video](https://github.com/user-attachments/assets/b29876ad-553e-4321-8248-a9a85a315099)
 
 _(By BigSharkZ)_
 
-![](https://media.discordapp.net/attachments/788839194872119349/1036784599344357418/8114B9F5-F3CB-4E62-9F63-54D0496B2BA8.jpg)
+![The title screen for the (upcoming, as of writing this tutorial) "Ninten's Wacky Day" hack](https://github.com/user-attachments/assets/6334e870-288b-4198-9f6c-2111bcc89bb1)
 
 _(By Crafty++)_
 
-![](https://media.discordapp.net/attachments/1029240378869678141/1037002123755401317/unearthed-001.png)
+![The title screen for the (upcoming, as of writing this tutorial) "Unearthed" hack](https://github.com/user-attachments/assets/eef99eca-bd0f-464d-94b1-71666bbe92f6)
 
 _(By Gabbi)_
 ### Getting started
 Open your preferred sprite/image editing software (in this tutorial, it's GraphicsGale) and open the "Reference.png" file inside the "background" folder. This is the only frame you should care about when first making changes. Since ver 4.1, more VRAM space is available for unique tiles.
-![](https://media.discordapp.net/attachments/1029240378869678141/1038525468309192704/image.png) 
+![A screenshot of TitleScreen/Background/Reference.png open in GraphicsGale. Some advice in GraphicsGale: Use layers! Keep in mind the coordinates where your mouse is hovering, which is listed in the UI on the left! Mind the undo/redo actions list! Get very familiar with the palette listing on the right side of the screen! Note the zoomed-out preview of the whole image below the palette listing! Don't draw things in the bottom 32 pixels of the image -- they normally won't be visible in-game! And ignore GraphicsGale's animation feature, it won't be useful for this.](https://github.com/user-attachments/assets/be04d2a8-3d2c-4c3d-92ba-d57fdbf29084)
 
 _(`8x8` grid for mini tile reference.)_
 
@@ -38,12 +38,20 @@ _(`8x8` grid for mini tile reference.)_
 
 These are all important questions to ask because they all affect how your title screen will present itself.
 
+TODO: explain more clearly how all the other background images will only be used for their palettes / that everything that displays in-game is a palette swap of Reference.png (no individual graphics edits to them are necessary/are reflected in-game, only palette edits). This will also involve explaining CoilSnake's "Frame doesn't match reference" warnings
+
 ## Chars
-* Open the "Chars" folder and "Initial.png." ![](https://media.discordapp.net/attachments/1029240378869678141/1036999327962366053/unknown.png?width=1245&height=676) 
-Each letter has a `24x48` grid. You can either remove all the letters by changing every color in the palettes for **ALL** the pngs to RGB values `0,0,0` (so you can have all your letters on the background instead,) or you can change the letters to your liking. It is possible to add more letters, but there isn't an ASM script for that _yet._
+* Open the "Chars" folder and "Initial.png." ![A screenshot of TitleScreen/Chars/Initial.png open in GraphicsGale. The background of the letters is black, and the letters themselves are all white.](https://github.com/user-attachments/assets/ca7465be-f7d6-41e1-b68e-346d973164f2)
+Each letter has a `24x48` grid. You can either remove all the letters by drawing over *every* pixel in 00.png with the first color in the palette (making the letter sprites completely transparent, so you can have all your letters on the background instead), or you can change the letters to your liking. It is possible to add more letters, but there isn't an ASM script for that _yet._
+
+TODO: similar to the backgrounds and Reference.png, explain how all Chars images are treated as simple palette swaps of 00.png
+
+TODO: explain the format of TitleScreen/Chars/positions.yml and how to make letters not fit a strict 24x48 grid
+
+If you want to change how/where all of these sprites appear in the actual rendered title screen, that's handled by movement scripts. For most simple title screen edits in EarthBound's style, you can use JTolmar and SupremeKirb's [Edit the EarthBound logo's letters' movement](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#edit-the-earthbound-logos-letters-movement-by-jtolmar-and-supremekirb) script on the CCScript Library and just mess with the positions and speeds until you get a good result. (You can also use that script to just write completely custom movement scripts to animate the letters and palettes of the title screen however you want.) This tutorial doesn't include any advice for using those right now; see the instructions in the script itself and in the CCScript Library listing for more information.
 
 ## Patches
-Add these to a .ccs file in your ccscript folder. They'll be applied automatically when compiling your ROM.
-* Gas Station Skip (Disables Letter Slide Animation) - `ROM[0xC4DB33] = "[4C F9 DB]"`
-* To keep the Letter Slide Animation, add this - `ROM[0xc3f3d0] = STZ_a(0x9f75)`
+Add these to a .ccs file in your ccscript folder, with an `import asm65816` at the top of the file. They'll be applied automatically when compiling your ROM. (You can download asm65816.ccs on the CCScript Library.)
+* Gas Station Skip (Disables Letter Slide Animation) - `ROM[0xC4DB33] = JMP (0xDBF9)`
+* To keep the Letter Slide Animation, add this - `ROM[0xc3f3d0] = STZ_a (0x9F75)`
 * Attract Mode Skip - `ROM[0xC422E4] = "[09]"`
