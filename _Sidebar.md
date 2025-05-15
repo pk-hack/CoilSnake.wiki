@@ -94,6 +94,11 @@
 * [[Staff Credits | Tutorial: Staff Credits]]
 * [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
 
+### Errors and Issues
+* [[Errors]] 
+* [[Troubleshooting]]
+* [[Stuff to Avoid]]
+
 ### Obsolete
 * [[EB Project Editor]]
 * [[Old Tile Editor]]
@@ -103,8 +108,3 @@
 * [[Warp Styles]]
 * [[Enemy Placement | Tutorial: Enemy Editor]]
 * [[Hotspots | Tutorial: Hotspot Editor]]
-
-### Errors and Issues
-* [[Errors]] 
-* [[Troubleshooting]]
-* [[Stuff to Avoid]]
