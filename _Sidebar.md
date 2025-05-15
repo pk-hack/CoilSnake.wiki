@@ -72,6 +72,7 @@
 * [[Applying Patches]]
 
 ### Advanced
+* [[Hexadecimal basics]]
 * [[Action Script]]
 * [[Assembly hacking]]
 * [[Used RAM]]
