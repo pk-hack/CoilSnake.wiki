@@ -72,6 +72,7 @@
 * [[Applying Patches]]
 
 ### Advanced
+* [[Debugging]]
 * [[Hexadecimal basics]]
 * [[Action Script]]
 * [[Assembly hacking]]
