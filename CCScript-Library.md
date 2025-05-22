@@ -66,11 +66,6 @@ Things that aren't necessarily CCScript, but are still very useful.
 * After adding the files, `settings.json` should be ignored as every user will configure it for their own system.
 * To do so, run the following in the project folder: `git update-index --skip-worktree .vscode/settings.json`
 
-### [CCScript Debug Symbol Generator](https://gist.github.com/Supremekirb/5d04ed76455eec7976557f78320572aa) by SupremeKirb
-* For Mesen users, generates debug symbols from summary.txt which can be used in the debugger.
-* Run after building your hack, providing the path to summary.txt and the output file location.
-* Mesen will automatically load the symbols if the filename (excluding extension) is the same as the ROM, or you can do it manually.
-
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
 
@@ -485,6 +480,11 @@ Debug your own issues and debug vanilla bugs too!
 ### [Fix graphical corruption when only 1x 2BPP battle BG is used](https://gist.github.com/charasyn/d778caa0df3b90f96558b32f5394ab99) by cooprocks123e
 * Fixes bug where there can be graphical corruption when displaying a battle with only a single 2BPP background.
 * This will eventually be integrated into CoilSnake.
+
+### [CCScript Debug Symbol Generator](https://gist.github.com/Supremekirb/5d04ed76455eec7976557f78320572aa) by SupremeKirb
+* For Mesen users, generates debug symbols from summary.txt which can be used in the debugger.
+* Run after building your hack, providing the path to summary.txt and the output file location.
+* Mesen will automatically load the symbols if the filename (excluding extension) is the same as the ROM, or you can do it manually.
 
 ---
 
