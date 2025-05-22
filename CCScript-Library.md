@@ -16,6 +16,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * [Debugging and bug fixes](#Debugging-and-bug-fixes)
 
 ## Essentials
+Lots of scripts here rely on these, so you should include them in every project.
 ### [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) by Mr. Accident
 * Reference this in your ccs files to do ASM magic
 ### [jsl_rts.ccs](https://gist.github.com/tolmar/1d4c73349d4404791e0ea82369b08fdc) by Catador
@@ -25,6 +26,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * (Not really essential anymore, but a lot of older assembly patches require it.)
 
 ## Assembly macros
+Make tedious ASM tasks less tedious.
 ### [attack_script](https://gist.github.com/tolmar/605cf2ad11dc4456cd0cb12f432cf9bc) by JTolmar
 * Macros that allow making custom attacks without assembly knowledge
 * Looks like weird Lisp
@@ -38,6 +40,7 @@ Please upload them to [Gist](https://gist.github.com) using your GitHub account,
 * I sure hope you like weird Lisp
 
 ## Bonuses
+Things that aren't necessarily CCScript, but are still very useful.
 ### [Notepad++ Syntax Highlights for CCScript](https://gist.github.com/Supremekirb/0f6b1566094cb71b3c40114e9254db50) by JTolmar (additions by Supremekirb)
 * If you're using Notepad++, this adds syntax highlighting for .ccs files to it. Add it from Language -> User Defined Language -> Open User Defined Language folder.
 
@@ -158,7 +161,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 * `ebpp_std` creates more functions that would be useful for trying to write C++ code for fake ASM but it's actually CCScript, and a random number generator for that system
 
 ## Convenience
-
+Scripts that make it easier to edit things and replicate vanilla behaviours in your own scripts.
 ### [Edit EarthBound's Introduction](https://ssl-forum-files.fobby.net/forum_attachments/0035/5575/intro.ccs) by H.S
 * Allows easy access to editing EarthBound's introduction (flyover scene, meteor crash).
 * You can still change the intro without this; this just re-creates the vanilla flyovers and provides macros to change them.
@@ -280,8 +283,12 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Also, adds some standardised ASM functions to perform fades, which are equally configurable.
 * You can also use its documentation as a reference and write your own fade logic.
 
-## New gameplay features
+### [Better Battle Swirls](https://gist.github.com/PinkSwitch/516204ad9f96ee4544c603dc5c770b18) by Pink Switch
+* Allows enemy groups to have specifically set pre-battle swirls instead of boss swirls being hardcoded to entries above 448.
+* The swirl type will be determined by the Sound value of the first enemy in the battle group.
 
+## New gameplay features
+The coolest section. Possibly.
 ### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
 * Now you can have more than one boss enemy in battle and killing one will not destroy the other!
 
@@ -429,7 +436,7 @@ _Note - The following changes are required in order for this script to work prop
 * This can be used to allow for a faster text speed, without using instant text.
 
 ## Experimental
-
+Scripts that might even function properly.
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
 * Transcription of the MSU-1 patch into CCScript for use in CoilSnake project files
 * [Original patch](https://www.zeldix.net/t1695-earthbound-msu) created by Conn on zeldix.net
@@ -451,7 +458,7 @@ _Note - The following changes are required in order for this script to work prop
 * Not currently compatible with EbProjEdit, so generally only useful to modders willing to hand edit map data.
 
 ## Debugging and bug fixes
-
+Debug your own issues and debug vanilla bugs too!
 ### Y Button Spawn Control Patch by Chaz
 * This tiny patch puts control of all enemy spawn plates on your Y Button. When the Y Button is not held, all spawn plates are treated as 0%. If the Y Button _is_ held, all plates are treated as 100%. 
 * Include this single line in any CCS file: `ROM[0xc0282E] = "[AD 65 00 29 00 40 D0 03]"`
@@ -478,10 +485,6 @@ _Note - The following changes are required in order for this script to work prop
 ### [Fix graphical corruption when only 1x 2BPP battle BG is used](https://gist.github.com/charasyn/d778caa0df3b90f96558b32f5394ab99) by cooprocks123e
 * Fixes bug where there can be graphical corruption when displaying a battle with only a single 2BPP background.
 * This will eventually be integrated into CoilSnake.
-
-### [Better Battle Swirls](https://gist.github.com/PinkSwitch/516204ad9f96ee4544c603dc5c770b18) by Pink Switch
-* Allows enemy groups to have specifically set pre-battle swirls instead of boss swirls being hardcoded to entries above 448.
-* The swirl type will be determined by the Sound value of the first enemy in the battle group.
 
 ---
 
