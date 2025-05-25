@@ -71,35 +71,27 @@ However, the "PSI" prefix that accompanies this ability doesn't change at all, e
 
 So how can you modify what this part says?
 
-Well, there are two ways to tackle this.
+Well, there are two ways to tackle this, both in CCScript.
 First off, let's try to change "PSI" to "PK" for that ability in particular.
 The following code should handle that just fine:
 
-```/*Change PSI Rockin to PK Rockin */
-ROM[0xC1C415] = byte [0] 0x26
-ROM[0xC1FE3D] = byte [0] 0x80
-ROM[0xC1FE42] = byte [0] 0x7B
 ```
+/* Change PSI Rockin to PK Rockin */
+ROM[0xC1C415] = byte [0] 0x26 // GET_PSI_NAME: Change "favorite thing PSI" address from $7E9825 to $7E9826
+ROM[0xC1FE3D] = byte [0] "P"
+ROM[0xC1FE42] = byte [0] "K"
+```
+
+Simply create a new file in your CCScript folder and paste this code into it.
 
 But what if you don't want to remove the first letter, and want to keep all three but rename them to something else?
-That's simple as well, all you have to do is know what Hex value corresponds to the letter you want to overwrite, and then you are good to go with the following code:
+That's simple as well. You should be good to go with the following CCScript code instead:
 
-```/* Rename "PSI" for the Favorite thing to "MXN" (as an example) */
-ROM[0xC1FE38] = byte [0] 0x7D
-ROM[0xC1FE3D] = byte [0] 0x88
-ROM[0xC1FE42] = byte [0] 0x7E
+```
+/* Rename "PSI" for the Favorite thing to "MXN" (as an example) */
+ROM[0xC1FE38] = byte [0] "M"
+ROM[0xC1FE3D] = byte [0] "X"
+ROM[0xC1FE42] = byte [0] "N"
 ```
 
-In this code, each value after "byte [0]" is a particular character taken from the Font 0.png file.
-The original game uses "PSI", which in Hex values are:
-* 0x80 = P
-* 0x83 = S
-* 0x79 = I
-
-For this example, I replaced each letter with a different character from Font #0.
-Now the attack will say "MXN" instead of "PSI".
-* 0x7D = M
-* 0x88 = X
-* 0x7E = N
-
-Refer to the [Modifying Game Fonts](https://github.com/mrtenda/CoilSnake/wiki/Tutorial%3A-Modifying-Game-Fonts) section for further details!
+In this code, each piece of text after `byte [0]` should contain exactly one character. Refer to the [Modifying Game Fonts](Tutorial%3A-Modifying-Game-Fonts) section for further details on how to use additional/special characters!
