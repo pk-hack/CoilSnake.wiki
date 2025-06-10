@@ -2,7 +2,7 @@
 
 This is one of the most frequently asked questions when it comes to EarthBound hacking.
 
-For YEARS, it was considered impossible. Back in the JHack days a patch was made that supposedly expanded names to 6 letters, but it was actually totally broken, and scrubbed off the internet to prevent people from using it. Ever since then, most people would use a workaround where they would create a new letter in the font that is visually a combination of two letters. But finally, in 2025, a properly functioning patch was made that works! You can find it here: [6 Letter Names](https://gist.github.com/Rickisthe1/61d0167c0f32009841ab00db15b62ff2). This patch has a few limitations, namely problems that come from really long names such as "WWWWWW". Improvements will be made in the future.
+For YEARS, it was considered impossible. Back in the JHack days a patch was made that supposedly expanded names to 6 letters, but it was actually totally broken, and scrubbed off the internet to prevent people from using it. Ever since then, most people would use a workaround where they would create a new letter in the font that is visually a combination of two letters. But finally, in 2025, a properly functioning patch was made that works! You can find it here: [6 Letter Names](https://gist.github.com/Vittorioux/0c49a1ae1ef14d948050fcab857df147). This patch has a few limitations, namely problems that come from really long names such as "WWWWWW". Improvements will be made in the future.
 
 As big a breakthrough as this patch is, it only allows 6 letters. If you want an even longer name, you can still use the old method!
 
