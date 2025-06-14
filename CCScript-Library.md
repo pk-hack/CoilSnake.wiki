@@ -452,6 +452,11 @@ Scripts that might even function properly.
 * Configurable on a per-tileset basis.
 * Not currently compatible with EbProjEdit, so generally only useful to modders willing to hand edit map data.
 
+### [Platformer script](https://gist.github.com/Supremekirb/3430bf3b9548d685558c9d86f560b3ae) by SupremeKirb (based off JTolmar's work)
+* The scripts that made EarthGround! Rewrite of the player movement, collision, and animation code to create a 2D platformer out of the game.
+* There are two files: one with the actual logic and another which handles the animation side of things.
+* This conflicts with Warp Styles DX! If you are using that script, download this [compatible version](https://gist.github.com/Supremekirb/ab5ea12a78997458e4c2f48c4d5bada5) and follow the instructions in platformer.ccs to comment out the conflicting parts.
+
 ## Debugging and bug fixes
 Debug your own issues and debug vanilla bugs too!
 ### Y Button Spawn Control Patch by Chaz
