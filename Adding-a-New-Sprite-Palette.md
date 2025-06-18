@@ -41,6 +41,5 @@ You can access the tool here:
 
    ![Bad Palette Fix](https://github.com/pk-hack/CoilSnake/assets/77080742/1f4ff399-96db-461c-bc1c-62cb1d55b3aa)
 
-### Conclusion
-
-Using the **Spritegroup Palette Manipulator**, you can easily free up one of the 8 palettes and use it for your custom sprite. While you can't add more palettes to the game, this tool makes it simple to swap palettes and manage sprite color changes without much hassle.
+#### Using "Bad Palette" to your advantage
+The most efficient way to apply a custom palette is by replacing an existing palette by creating a "Bad Palette" and applying it like we discussed in Step 3 above. To do so, edit a sprite to use the custom palette you want (remember it still has to adhere to 15 colours plus transparency). Then, load your project in the palette manipulator tool, put the "Bad Palette" in the right box, and select the palette you want to overwrite in the left box. However, this will make all sprites using that palette change to your new one, which may make them look weird. If you are planning to use a custom sprite palette, it'll take a lot of planning and forethought because of this.
