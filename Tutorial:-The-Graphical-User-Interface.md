@@ -1,5 +1,3 @@
-# CoilSnake's Graphical User Interface
-
 If you're using Windows, double-click the EXE file to launch CoilSnake.
 
 On Linux or macOS, run the following command from a terminal after installation: `coilsnake`
