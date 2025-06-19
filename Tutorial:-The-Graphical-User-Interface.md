@@ -82,6 +82,10 @@ The **Settings** menu allows configuration of non-project-specific parameters:
 
 ---
 
+## Profiles
+
+Several of the tabs allow you to create profiles. Profiles will remember what you chose for the input boxes so you don't need to manually browse for files each time you use CoilSnake. Press "New" to create a new file, give it a name, fill in the fields, and then press "Save". It will now appear in the drop down list.
+
 ## Command Line Interface  
 
 Advanced users can access CoilSnake's command line interface via Linux or macOS by running the command `coilsnake-cli`
