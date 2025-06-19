@@ -31,5 +31,10 @@ It can be any of "person", "object" and "item". "Person" interacts with Talk to 
 You can leave some text here explaining what the NPC is for. It won't be compiled into the hack in any way - it's purely for your convenience.
 
 ***
+> [!TIP]
+> * Use the `Ctrl+F` Find tool to locate all instances of an NPC on the map. This is a good way to check if an NPC is unused too.
+> * You can toggle NPC IDs, outline rectangles, and collision rectangles under the View menu. You can also toggle if NPCs will interact with foreground tiles too.
+
+***
 
 ![NPC](https://github.com/user-attachments/assets/ce6f9aea-b09c-4f20-96da-7c05fe5a0469)
