@@ -1,24 +1,29 @@
-![](https://media.discordapp.net/attachments/1124548029974839368/1323619252586024990/image.png?ex=67752bfd&is=6773da7d&hm=c2c4b3765565c97987c55ecb934fcdd3cf97c50c7c79c30f2f88fb967886b192&=&format=webp&quality=lossless)
+Triggers, formerly known as doors, are objects that exist on an 8x8px grid and allow you to create interactions when the player steps on them and/or checks them, such as doors, stairs, ladders, and signs. You can add new triggers by right-clicking and selecting "New trigger".
 
-Triggers, aka Doors, are special 8x8 plates that kind of work like NPCs, but are more collision based and have multiple types.
+## Trigger types
+### ![triggerDoor](https://github.com/user-attachments/assets/f3c96296-f347-41fc-b053-7e5ee2cc4832) Door
+Optionally executes a script and then warps the player somewhere else. Can be "locked" with a flag. If you need to make a door that runs a script but doesn't move the player anywhere, set its destination to be immediately below itself.
+### ![triggerEscalator](https://github.com/user-attachments/assets/3708733c-f1a0-4f0b-93b8-e13f6654c269) Escalator
+When the player steps on these, they'll begin moving in the specified direction until they hit another escalator trigger. The terminus should have its direction set to "Nowhere".
+### ![triggerLadder](https://github.com/user-attachments/assets/084c8dcf-5170-44f7-ac03-0d85a9bfca36) Ladder
+If your map has a ladder, stack these vertically on the left side of the ladder.
+### ![triggerObject](https://github.com/user-attachments/assets/af77d731-ab48-4094-9d92-04f8af647632) Object
+These can be checked. Often used to make signs and stuff.
+### ![triggerPerson](https://github.com/user-attachments/assets/e36d41b5-f3e9-47f5-a411-b08c6c1b3d41) Person
+Like an object, but you use "Talk to" instead of checking them. Very situational, because usually an NPC is what you'll talk to instead.
+### ![triggerRope](https://github.com/user-attachments/assets/c0c0b561-0a9a-4618-8138-087088c37216) Rope
+Works exactly like ladder, but for rope climbing animations.
+### ![triggerStairway](https://github.com/user-attachments/assets/dad2ee8f-317e-4cd4-9da8-519e31ce6dda) Stairway
+Works exactly like escalator, but the player must walk up or down manually. Also, they're not usually one-way, unlike escalators.
+### ![triggerSwitch](https://github.com/user-attachments/assets/c7b59c05-ea8d-4b42-b306-3ab2f7e78b0d) Switch
+Will set a flag when walked on and can also trigger a script.
 
-![](https://media.discordapp.net/attachments/1124548029974839368/1323619586960134174/image.png?ex=67752c4d&is=6773dacd&hm=e4c3ca4c950a6438ad6037cafac2c1b8157300f74428122ccb2e0e046d40259c&=&format=webp&quality=lossless)
+***
+> [!TIP]
+> * Some trigger types require certain collision flags, or they won't work. EBME will notify you if they aren't placed on the correct collision and provide a button to quickly fix the problem.
+> * You can set a door's destination by clicking on the map when you use the "Set destination" button. You can also jump to it.
+> * When you right-click, you can quickly add a generic trigger, rope, or ladder by pressing T, L, and R respectively.
 
-- Door
-> These are what warp the player to specific pixel-based coordinates.
-- Escalator
-> These work by having two escalator triggers somewhere on the map and assigning where their target positions should be (to each other.) Then assign the directions each one should have the player face.
-- Ladder
-> If your map has a ladder, stack these plates vertically on the left side of the ladder.
-- Object
-> If you want to have signs, use this and attach your desired text pointer.
-- Person
-> This is very situational, but if you have a person in your map's tileset data and want them to have dialogue, you attach one of these to it and give it a text pointer. It's functionality is making the text pointer call if you use "Talk to".
-- Rope
-> Works exactly like ladder, but for rope climbing animations.
-- Stairway
-> Works exactly like escalator.
-- Switch
-> Will set a flag when walked on and can have text pointers. 
+***
+![image](https://github.com/user-attachments/assets/00bd1fc7-c0ba-4c2f-8d7f-3b83bf49dd94)
 
-_**Pay attention to the collision data wherever you're placing a trigger!**_
