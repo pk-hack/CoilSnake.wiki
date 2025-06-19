@@ -5,7 +5,24 @@ You can grab the latest release [here](https://github.com/Supremekirb/EBME/relea
 
 If Windows bugs you about it being a virus, do the same as you did with CoilSnake to get past: Right click -> Properties -> Unblock.
 
-![](https://media.discordapp.net/attachments/1124548029974839368/1323340062305554574/image.png?ex=677427f9&is=6772d679&hm=e18fa134d62f3af2033df75b82e01349245f43b1c17a304991f334c07fa47197&=&format=webp&quality=lossless&width=925&height=676)  
+## Navigating EBME
+![image](https://github.com/user-attachments/assets/3bf2ee2a-0035-404e-b68d-6cac864f76f5)
+
+When you open EBME, you'll be welcomed by the Project screen. Here are the various parts of the interface:
+
+1. Menu bar - Like many programs, you can find settings, tools, and help up here. In EBME, the contents of the menu bar will change depending on the editing screen. On the Project screen, there isn't a lot to do, so you only have File and Help.
+
+2. Editor tabs - You can access different editing screens by changing tabs here. However, until you load a project, the others will be greyed out. Also, if you're ever tired of map editing, go to the coffee tab to take a break.
+
+3. Data management - You can open, save, and reload your projects here. To get started, choose "Open" and navigate to a CoilSnake project folder.
+
+4. Recent projects - Up to 32 projects you edited recently will show up here. Double-click to open them.
+
+5. Project information - After you've loaded a project, you can edit its metadata here to add a title, author, and description. This data is not included in your hack, but is useful to stay organised and good for if you share your project. Additionally, below the editing boxes you can find information on what CoilSnake version the project is for, and where it can be found on your computer.
+
+6. Changelog - Version history of EBME. You can also check for updates by pressing the button. You should read the changelog after updating to see what's new.
+
+When you're ready to start editing, press "Open" and choose your CoilSnake project's folder. The other tabs will become available to you. You can use the wiki's sidebar to check out the pages on each of these.
 
 ### Essential Shortcuts  
 
