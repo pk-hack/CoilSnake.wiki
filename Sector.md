@@ -9,7 +9,7 @@ The three fields here define the tileset, palette group, and palette of the sect
 If an item's type is 58, then it can only be used in sectors where this field matches that item's ID. This is used for the Piggy nose, for example. For more info on item types, see [[Items]].
 
 ### Music
-This isn't a song ID, it's an ID of the map music configuration entry to use. You can hit "Edit" next to this field to see what it's all about. There is also more info on the [[Map Editor]] page, under Tools.
+This isn't a song ID, it's an ID of the map music configuration entry to use. You can hit "Edit" next to this field to see what it's all about. Read more about it on the [[Map Music]] page.
 
 ### Properties
 Defines some other behavior of the sector. Each entry is pretty self-explanatory. Some aren't:
