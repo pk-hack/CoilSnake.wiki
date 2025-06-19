@@ -7,6 +7,9 @@ If you're using EBME, read on. If you're not, scroll down to find the old way.
 
 When you've selected a/some sector(s), you'll notice that the Music field has an "edit" button next to it. This'll take you to an editor for the music-changing logic. This editor is a graphical representation of map_music.yml.
 
+![image](https://github.com/user-attachments/assets/98817c0d-82f8-45a9-bf74-695a9305c446)
+
+
 Each entry here contains a list of tracks and the conditions under which they'll play. Starting from the first track, if the condition is true, the specified song will be played. Otherwise, it'll check the next condition, and so on. The final track should check for flag 0, which will make it always play if no other conditions are true.
 
 The condition is an event flag in the game. If it is marked as inverted, it will check for the flag being clear. If it is not marked as inverted, it will check for the flag being set.
