@@ -10,10 +10,12 @@ Other than sectors, it's all pretty straightforward. Left click to place tiles! 
 
 Keep in mind that the tile you place will still obey the sector configuration it's in. To make sure the sidebar matches what you want to place, Ctrl+click on a tile in the sector you want to edit, or select sectors with right click.
 
-## Tips
-* It's handy to use the grid in this mode. Use Ctrl+G to toggle it. You can choose between four grid styles in the View menu.
-* If you want to see the numerical ID of tiles, use Ctrl+T to toggle this.
-* Don't forget to zoom in and out for a better view.
+***
+
+> [!TIP]
+> * It's handy to use the grid in this mode. Use Ctrl+G to toggle it. You can choose between four grid styles in the View menu.
+> * If you want to see the numerical ID of tiles, use Ctrl+T to toggle this.
+> * Don't forget to zoom in and out for a better view.
 
 ***
 
