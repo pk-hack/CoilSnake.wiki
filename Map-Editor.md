@@ -10,6 +10,20 @@ There are some things that you can do regardless of the mode:
 
 ***
 
+## Modes
+* [[Tile]] - Place tiles on the map
+* [[Sector]] - Edit sector properties individually or en masse
+* [[NPC]] - Place, move, edit, and delete NPCs
+* [[Trigger]] - Create doors, stairways, ladders, and other things that should occur when you step in a certain place
+* [[Enemy]] - Place and edit enemy spawn plates.
+* [[Hotspot]] - Change the size and location of hotspots
+* [[Warp & TP]] - Edit warp and PSI Teleport destinations
+* [[Collision]] - Draw collision properties of tiles directly onto the map
+* [[View All]] - Get an overview of all the map objects at once
+* [[View Game]] - Get an idea of what things will look like when playing
+
+***
+
 ## Tools
 There are five tools in the Map Editor. You can access them under the Tools item in the menu bar up top.
 
