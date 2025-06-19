@@ -1,5 +1,5 @@
 A sector is an 8x4 tile area (256x128 pixels) that defines various attributes of a map, such as its music, tileset, palette, and more.  
-When entering a sector via a warp (e.g., doors) or when refreshing the screen (e.g., by using the Sound Stone), any sectors that do not match the current sector’s tileset information will be hidden. These mismatched sectors will display filled with tile 0, with no NPCs visible. Be careful with the design of tile 0, as it should be perfectly tileable. If you can't guarantee that tile 0 will work as background everywhere in the area (eg. in Winters in the vanilla game), then add a buffer space that the player can't access, and use game mode to make sure.
+When entering a sector via a warp (e.g., doors) or when refreshing the screen (e.g., by using the Sound Stone), any sectors that do not match the current sector’s tileset information will be hidden. These mismatched sectors will display filled with tile 0, with no NPCs visible. Be careful with the design of tile 0, as it should be perfectly tileable. If you can't guarantee that tile 0 will work as background everywhere in the area (eg. in Winters in the vanilla game), then add a buffer space that the player can't access, and use [[View Game]] to make sure the boundaries are hidden.
 
 ## Properties of sectors
 ### Palette data
