@@ -30,13 +30,16 @@ If anything other than None, it displays an arrow instead of the usual Ness head
 #### Icon position
 The location of the Ness or arrow icon on the map. I \*think\* it's pixel coordinates.
 
-## Tips
-* Unlike tile mode, you use *left* click to select a sector. All the usual shortcuts - Ctrl and double click - still apply the same, just with this mouse button instead.
-* When you right click, it opens a context menu. This lets you copy various attributes of the sector:
-  * Copy entirety - Copies tileset/palette data, tiles, and properties
-  * Copy data - Copies tileset/palette data and properties
-  * Copy palettes - Copies tileset/palette only
-* When you paste, it will paste from _roughly_ the top-left sector in the copied sectors.
+***
+
+> [!TIP]
+> * Unlike tile mode, you use *left* click to select a sector. All the usual shortcuts - Ctrl and double click - still apply the same, just with this mouse button instead.
+> * When you right click, it opens a context menu. This lets you copy various attributes of the sector:
+>   * Copy entirety - Copies tileset/palette data, tiles, and properties
+>   * Copy data - Copies tileset/palette data and properties
+>   * Copy palettes - Copies tileset/palette only
+> * When you paste, it will paste starting from the top-leftmost sector in the group you selected.
+
 ***
 
 ![sector](https://github.com/user-attachments/assets/8f0cbd79-179c-48cb-b40a-ea7e54a0acfe)
