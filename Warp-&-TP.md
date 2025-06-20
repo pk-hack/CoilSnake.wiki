@@ -1,10 +1,15 @@
-![](https://media.discordapp.net/attachments/1124548029974839368/1323629098328789002/image.png?ex=67753528&is=6773e3a8&hm=45d83f1dc8a3c55dc844afa5ae07bf4b770370d979caccceaad6f25b0a5a68c4&=&format=webp&quality=lossless)
+This mode is actually secretly two in one. But the two different things are extremely similar in concept, so they're both here.
 
-You can use warp styles in [Doors](https://github.com/pk-hack/CoilSnake/wiki/Trigger) and also with the [`warp()`](http://starmen.net/pkhack/ccscript/Reference.html#c_warp) command in CCScript.
+## ![warp](https://github.com/user-attachments/assets/effd07c7-d4e0-4750-aaed-844cfdc29378) Warps
+Warps are preset configurations of destinations and styles that the player can be moved to through the CCScript [`warp()`](http://starmen.net/pkhack/ccscript/Reference.html#c_warp) command, among other methods. You use the top half of the sidebar to edit these.
+
+## ![image](https://github.com/user-attachments/assets/fc167c6f-fa78-4aeb-b09f-828a5e288642) Teleports
+These are destinations for PSI Teleport. They have a direction, a flag to determine when they are unlocked, and a name. You use the bottom half of the sidebar to edit these.
+
+## About warp styles
+Warp styles dictate how the screen fades, what sounds will play, and if there are any special effects like the screen sliding or playing an animation when warping. As well as warps using warp styles, doors use them too. The best way to edit warps is to use the [Warp Styles DX script](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#warp-styles-dx-by-supremekirb). Below is a list of the vanilla warp styles and where they are used:
 
 (Adapted from [this enum](https://github.com/Herringway/ebsrc/blob/40e224a92680bc47d3c64fa7b6998a257980ab9a/src/enums.asm#L181) in the disassembly)
-
-
 
 | Warp Style  | Description 
 | ------------- | ------- |
