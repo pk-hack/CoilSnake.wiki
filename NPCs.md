@@ -3,11 +3,6 @@ Non-Playable Characters are a staple of the RPG genre, and EarthBound is obvious
 Before we begin, you have to remember (and this applies in almost every case) that there is no way to add new objects directly. In the case of NPCs, each time you want to add a new one, be it a phone, a character, or
 anything else, you have to edit an existing entry and overwrite it with your new data. So before you start creating new things, make sure your hack can do away with at least one object which the player won't need to enjoy your hack.
 
-_List of files used:_
-- `SpriteGroups/`
-- `npc_config_table.yml`
-- `sprite_groups.yml`
-
 ## NPC Sprites
 
 All the NPC sprites CoilSnake can extract from EarthBound are located within the `SpriteGroups` directory. Each sprite group is composed of 16 "slots" for sprites, some of them being unused (since not all NPCs use all of their possible animations). Each individual sprite represents a possible position for the NPC, such as sideways, forward-facing, and so on. Sprite groups are identified by their filename, when they are used in other files produced by CoilSnake; for example, `079.png` would be identified by `79`.
@@ -44,6 +39,9 @@ However, configuration of sprite groups is obviously insufficient to place new N
 steps are required.
 
 ## NPC Configuration
+
+> [!IMPORTANT]
+> Hey! The following information is outdated. If you're using EBME, you don't need to touch `npc_config_table.yml` at all. Simply do it all within the map editor. See the EBME [[NPC]] page for more information.
 
 The configuration associated with NPCs can be found in the `npc_config_table.yml` file. Each entry defines a specific NPC (such as a Tenda bystander or an aggressive Shark), with appropriate behavior. Let's take a look at a definition for one of the non-aggressive bag-wielding ladies, of ID `82`:
 
