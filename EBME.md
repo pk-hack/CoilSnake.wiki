@@ -12,7 +12,7 @@ When you open EBME, you'll be welcomed by the Project screen. Here are the vario
 
 1. Menu bar - Like many programs, you can find settings, tools, and help up here. In EBME, the contents of the menu bar will change depending on the editing screen. On the Project screen, there isn't a lot to do, so you only have File and Help.
 
-2. Editor tabs - You can access different editing screens by changing tabs here. However, until you load a project, the others will be greyed out. Also, if you're ever tired of map editing, go to the coffee tab to take a break.
+2. Editor tabs - You can access different editing screens by changing tabs here. However, until you load a project, the others will be greyed out. Also, if you're ever tired of map editing, go to the coffee[ ](https://github.com/pk-hack/CoilSnake/wiki/Gnat-Attack-Super-Player-Tips)tab to take a break.
 
 3. Data management - You can open, save, and reload your projects here. To get started, choose "Open" and navigate to a CoilSnake project folder.
 
