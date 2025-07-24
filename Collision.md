@@ -1,4 +1,6 @@
-![](https://media.discordapp.net/attachments/1124548029974839368/1323632946556698655/image.png?ex=677538be&is=6773e73e&hm=b9a9a597be6dbe309f6fb9bb6200dac5b4094fff465618068d6bdff50a0a7281&=&format=webp&quality=lossless&width=1423&height=676)
+![EBME open in View All mode, in which the collision of Onett is visible.](https://github.com/user-attachments/assets/d8b7adf5-729e-4999-aa68-8c8c7370e7ef)
+
+(TODO: update this section to list things out as EBME presents them, instead of EB Project Editor)
 
 In *EarthBound* (or *MOTHER 2*), each 32x32 map tile is divided into smaller 8x8 tiles, each of which can have its collision properties independently configured. These properties, referred to as *surface flags* in some contexts, are represented as bit flags. Each individual bit in a collision entry corresponds to a specific function. Below is an explanation of each bit, presented first in hexadecimal format (as used in the *EB Project Editor*), followed by its binary equivalent:
 
@@ -60,4 +62,4 @@ Select the desired preset and click-drag it across the map to apply the collisio
 
 ### Visual Reference for Collision Presets:
 
-![](https://media.discordapp.net/attachments/1124548029974839368/1323629983750422538/image.png?ex=677535fb&is=6773e47b&hm=cfdcdb88e59b35776955a6d39fdfaf2806b3dce8dff8a105c807acdf8dbe36f1&=&format=webp&quality=lossless)  
+![The list of default collision options available in EBME: None (black), Solid (red), Trigger (yellow), Solid Trigger (magenta), Water (blue), Deep Water (dark blue), Sunstroke (orange), Foreground Bottom Half (green), Foreground Full (lime), Talk Through (slightly darker pink), Foreground Water (dark purple), Foreground Full Water (light purple), Foreground Water Damage Bottom (cyan), and Foreground Water Damage Full (darker teal)](https://github.com/user-attachments/assets/76b81427-ea5a-428c-9644-0e19b8156329)
