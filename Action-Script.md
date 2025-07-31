@@ -1,5 +1,16 @@
 Action script, formerly known as Movement script and still abbreviated to movscr, is the language used (primarily) for controlling NPC and sprite movement in EarthBound. Its syntax is somewhat comparable to assembly, so it helps but is not necessary to have prior knowledge of that language.
 
+### Brief overview of the entity system
+Action script is an entity/object system that is also used in other various HAL games, like Kirby's Adventure, Kirby Super Star and HyperZone. It provides an asynchronous scripting system that is split into three main parts - the entity, the script, and the callbacks.
+
+Each entity owns several properties, including their position, velocities, ten user-data variables, and various callback pointers. There can be 30 entities at a time in EB, though the final 6 slots are strictly reserved for the party, so effectively 24. Entities run one main script.
+
+Scripts are the logic that controls most their parent entity's behavior. Instructions are executed sequentially, and the script should either terminate in an infinite loop or an `m_halt` command. Each script can create sub-scripts known as tasks. Tasks will also execute asynchronously, but they will all read and modify the entity's data. Tasks are processed after the main script, and the main script has the power to terminate them at any time in the reverse order that they were started (ie. delete the last task). There can be 70 scripts, but this limit is so generous that it isn't something you really have to worry about.
+
+The callbacks are ASM functions that are executed without async capabilities at key events, such as when the entity is ticked, drawn, or repositioned. The default ones are serviceable for most cases. TODO: write more about some useful ones.
+
+### Get started
+
 To get started with making your own scripts, grab [the three files here](https://gist.github.com/CataLatas/76700c2781bcfade26953ef4cc827862) (yes there are three, but they display stacked).
 
 This page will not cover all the functions you'll commonly be using, so it's a good idea to read through `movscr_codes.ccs` as well to understand what you can and can't do.
