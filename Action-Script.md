@@ -65,7 +65,7 @@ Here are all the functions which move your objects:
 * `m_zerovel` - Sets velocities on all axis to 0.
 
 ### Basic Automation
-* `m_set_speed` `(spd)` - Sets the object's speed (for automated moving, see later commands) to this value. The object will move `speed/256` pixels every frame.
+* `m_set_speed` `(spd)` - Sets the object's speed (for automated moving, see later commands) to this value. The object will move `speed/256` pixels every frame. If you write it in hex, the upper byte will be the pixel value and the lower byte will be the subpixel value (eg. `0x0100` is one px/f)
 * `m_move_until_at` `(x, y)` - Makes the object walk to this location, measured in pixels. Uses the speed value. Also halts script execution until the object reaches its destination.
 * `m_start_walk` `(dir)` - Starts the object walking in this direction. Uses the speed value.
 
@@ -78,7 +78,7 @@ Here are all the functions which move your objects:
 * `m_set_dest_leader` - Sets the object's destination to the party leader (or, centre of the screen).
 * `m_set_dest_party_tail` - Sets the object's destination to the tail of the party.
 * `m_set_dest_radius` `(radius)` - Sets the radius which the object will use to check if it has arrived at its destination. For fast-moving objects, make sure to increase this value accordingly as to not overshoot the destination. Measured in pixels.
-* `m_set_default_dest_radius` - Sets the destination radius to the lowest possible value based on the movement speed. (**CURRENTLY BROKEN, DO NOT USE**)
+* `m_set_default_dest_radius` - Sets the destination radius to the lowest possible value based on the movement speed.
 * `m_walk_to_dest` - Finally, makes the object walk to its set destination at its set speed, halting script execution until it is within the previously-set radius of arrival.
 * `m_walk_to_leader` - A macro which sets the destination to the party leader and then walks there. 
 
