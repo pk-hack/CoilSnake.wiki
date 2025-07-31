@@ -117,7 +117,7 @@ Each action script has a 16-bit main register (RESULT) which is used to pass arg
 6. X of destination
 7. Y of destination
 
-If you aren't using the functions that look at these variables, don't worry about using them. You can also read and write to RAM with `m_get_mem16(address)`, `m_set_mem8(address)`, and `m_set_mem16(address)`.
+If you aren't using the functions that look at these variables, feel free to use them. Conversely, you can use this knowledge to do things like dynamically modify a set destination. You can also read and write to RAM with `m_get_mem16(address)`, `m_set_mem8(address)`, and `m_set_mem16(address)`.
 
 Also, RESULT will pass to A when using `m_asmcall`, and A will be returned in RESULT when an `m_asmcall`'s function ends.
 
