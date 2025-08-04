@@ -70,7 +70,7 @@ For resources and tools related to these titles, visit the [PK Hack board’s to
 
 ## Acknowledgments  
 
-This tutorial draws heavily from [Lyrositor](https://github.com/lyrositor)'s **[EB Hacking 101](https://www.lyros.net/files/EBHack101Latest.pdf)** guide, used with permission. While the original guide is outdated, it served as a valuable foundation for this resource.
+This tutorial draws heavily from [Lyrositor](https://github.com/lyrositor)'s **[EB Hacking 101](http://starmen.net/pkhack/documentation/EBHack101Latest.pdf)** guide, used with permission. While the original guide is outdated, it served as a valuable foundation for this resource.
 
 ---
 
