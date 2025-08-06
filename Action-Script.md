@@ -3,7 +3,7 @@ Action script, formerly known as Movement script and still abbreviated to movscr
 ### Brief overview of the entity system
 Action script is an entity/object system that is also used in other various HAL games, like Kirby's Adventure, Kirby Super Star and HyperZone. It provides an asynchronous scripting system that is split into three main parts - the entity, the script, and the callbacks.
 
-Each entity owns several properties, including their position, velocities, eight user-data variables, and various callback pointers. There can be 30 entities at a time in EB, though the final 6 slots are strictly reserved for the party, so effectively 24. Entities run one main script.
+Each entity owns several properties, including their position, velocities, eight user-data variables, and various callback pointers. There can be 30 entities at a time in EB, though the final 6 slots are strictly reserved for the party, and another for controlling the party, so effectively 23. Entities run one main script.
 
 Scripts are the logic that controls most their parent entity's behavior. Instructions are executed sequentially, and the script should either terminate in an infinite loop or an `m_halt` command. Each script can create sub-scripts known as tasks. Tasks will also execute asynchronously, but they will all read and modify the entity's data. Tasks are processed after the main script, and the main script has the power to terminate them at any time in the reverse order that they were started (ie. delete the last task). There can be 70 scripts, but this limit is so generous that it isn't something you really have to worry about.
 
