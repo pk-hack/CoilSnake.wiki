@@ -24,9 +24,9 @@ CoilSnake and EB Project Editor currently do not have any built-in support for e
 ## Modifying Graphical Animations
 
 HEY this page is a bit of a work in progress and needs a lot of rewriting but in the meantime here's the CCS files for the two tables mentioned throughout the article:
-[animated_tile_graphic_table.ccs](https://gist.github.com/BossCrafty/6d241253a0ac4e0acf5647778d55dfd9)
+[animated_tile_graphic_table.ccs](https://gist.github.com/doublepluscrafty/6d241253a0ac4e0acf5647778d55dfd9)
 
-[animated_tile_configuration_table.ccs](https://gist.github.com/BossCrafty/ab9aa147ea4f9b5b2121c0269ccf0301)
+[animated_tile_configuration_table.ccs](https://gist.github.com/doublepluscrafty/ab9aa147ea4f9b5b2121c0269ccf0301)
 
 The two main parts of animated tiles are the graphics (clusters) and a configuration controlling how they animate. There are also two tables that contain pointers to these two pieces of data.
 
