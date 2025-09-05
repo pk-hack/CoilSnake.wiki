@@ -358,7 +358,7 @@ _Note - The following changes are required in order for this script to work prop
 
 ![0.png](https://ssl-forum-files.fobby.net/forum_attachments/0047/1768/0.png)
 
-### [New Controls](https://github.com/ShadowOne333/MaternalBound-Redux/blob/master/ccscript/asm_controls.ccs) by ShadowOne333.
+### [New Controls](https://github.com/ShadowOne333/MaternalBound-Redux/blob/a4d4df72c99a1b5ea098295ee516a7c1b449ee5a/Project/ccscript/asm_controls.ccs) by Herringway, ShadowOne333, and cooprocks123e.
 * [Original/Old hack](https://www.romhacking.net/hacks/1111/) made by Herringway, rewritten for CoilSnake by ShadowOne333
 * Script reworked by cooprocks123e for CoilSnake's new Expanded NPC Config Table.
 * A Button can now check objects and talk to people. The L Button can also be used for this.
