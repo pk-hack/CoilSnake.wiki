@@ -27,6 +27,8 @@ This will make the game skip straight from the HALKEN logo to the title screen. 
 ## Attract Mode credits: Presented/Produced By
 TODO this whole section, though I'm not sure what exactly needs to be said. they each appear to use a single 2bpp palette.
 
+Also they can only have a maximum of 64 unique tiles, if you have more they will simply be ignored and display as blank in game. 
+
 ## Sound Stone
 See [Sound Stone Graphics](https://github.com/pk-hack/CoilSnake/wiki/Sound-Stone-Graphics)
 
