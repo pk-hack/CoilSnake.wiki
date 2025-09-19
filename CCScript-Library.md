@@ -492,6 +492,15 @@ Debug your own issues and debug vanilla bugs too!
 * Run after building your hack, providing the path to summary.txt and the output file location.
 * Mesen will automatically load the symbols if the filename (excluding extension) is the same as the ROM, or you can do it manually.
 
+### [Fix the Check Area Glitch](https://gist.github.com/PhoenixBound/4f023e4a845452f0ccf74a64da34b1c7) by PhoenixBound
+* Fixes a bug where trying to check out of bounds leads the game to search for "map objects" or "triggers" at impossible positions, and sometimes find some and go crazy displaying their text
+* This glitch is also known as the "Threed tent glitch," since that corner of the tent in Threed is one of the easiest locations to trigger the glitch in for a casual player.
+* If you're reading this, tell PhoenixBound to work on his writeup for this bug.
+
+### [Make the Brain Stone Useful](https://gist.github.com/PhoenixBound/475aee86c44bc4a4f673325a0f1d26f2) by PhoenixBound
+* The Brain Stone does nothing in the vanilla game, despite its "Help!" description claiming that it prevents its holder from being "unable to concentrate." This script splices a check for the Brain Stone item into the code for inflicting that status effect.
+* If you're making your own battle action that inflicts that status, with its own custom code, then this script might not be helpful to you.
+
 ---
 
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
