@@ -431,6 +431,11 @@ _Note - The following changes are required in order for this script to work prop
 * This patch allows you to configure text speeds in units of 1/256 characters per frame. Also allows for conveniently changing the HP/PP roll-down speed and the delay when `wait` is used in battles.
 * This can be used to allow for a faster text speed, without using instant text.
 
+### [Full Heal Level Up](https://gist.github.com/EpicSignal/08d9bcdfd762ab3cc88a5a5c93460872) by EpicSignal
+* This script fully restores a party member whenever they level up. (Both HP and PP)
+* Built off of JTolmar's original Per level message [script](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#per-level-message-by-jtolmar).
+* Requires asm65816.ccs and jsl_rts.cc.
+
 ## Experimental
 Scripts that might even function properly.
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
