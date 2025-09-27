@@ -283,6 +283,11 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * Allows enemy groups to have specifically set pre-battle swirls instead of boss swirls being hardcoded to entries above 448.
 * The swirl type will be determined by the Sound value of the first enemy in the battle group.
 
+### [Fallible Money Giving Commands](https://gist.github.com/PhoenixBound/6da220aa0eda7a26442ad519d0800b5c) by PhoenixBound
+* This script adds commands that make it possible to give money to the player (as with the `givemoney` command) in more reliable/complex ways.
+* For example, you can refuse to give the player money unless they can receive the whole sum, or send the part they can't hold to their bank account.
+* Requires asm65816 and CCExpand. See the Setup Instructions at the top of the file for details.
+
 ## New gameplay features
 The coolest section. Possibly.
 ### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
