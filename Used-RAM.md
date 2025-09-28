@@ -2,12 +2,14 @@ More advanced scripts may need to make use of RAM. Luckily, there is some free s
 
 If you are making a script that utilises RAM space, here are locations that are already in use by other scripts. If you make a distributable script, add your locations here for future programmers, and make sure to update "Next free space".
 
-* `0x31C2` through `0x31C9` - BowSpr
-* `0x31CA` through `0x3241` - Movscr
+
+* `0x31C2` through `0x31CF` - [BowSpr](https://github.com/charasyn/bowspr/blob/main/Bowspr.ccs)
+* `0x31D0` through `0x3247` - [movscr_codes](https://github.com/charasyn/bowspr/blob/main/movscr_codes.ccs), a fork of the [original](https://gist.github.com/CataLatas/76700c2781bcfade26953ef4cc827862#file-movscr_codes-ccs)
+* `0x0720` through `0x07FF` and `0x3248` through `0x3298` - [batscr_codes](https://github.com/D-Programming-Man/AnimateEnemy/blob/main/batscr_codes.ccs)
 
 ***
 
-* Next free space in this block: `0x3242`
+* Next free space in this block: `0x3299`
 * Last byte of free space: `0x3329`
 
 ***
