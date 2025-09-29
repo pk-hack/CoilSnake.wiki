@@ -288,6 +288,15 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * For example, you can refuse to give the player money unless they can receive the whole sum, or send the part they can't hold to their bank account.
 * Requires asm65816 and CCExpand. See the Setup Instructions at the top of the file for details.
 
+### [Check for Character in Party](https://gist.github.com/Supremekirb/a7ed2d3285a164cf957ce4133b012fa4) by SupremeKirb
+* Adds a control code to check for a character's presence and position in the party.
+* Normally, the game relies on flags to check if somebody is present. This can get out of sync if you're not careful. This addresses the problem by adding an explicit check.
+* Requires CCExpand. See file for setup instructions.
+
+### [Get Item Quantity](https://gist.github.com/Supremekirb/2c5e729dc67a8d8a36a7744c5c84ab5a) by SupremeKirb
+* Adds a control code that gets the total amount of a particular item that all current party members are carrying.
+* Requires CCExpand. See file for setup instructions.
+
 ## New gameplay features
 The coolest section. Possibly.
 ### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
@@ -441,6 +450,17 @@ _Note - The following changes are required in order for this script to work prop
 * Built off of JTolmar's original Per level message [script](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#per-level-message-by-jtolmar).
 * Requires asm65816.ccs and jsl_rts.cc.
 
+### [Item Determiners](https://gist.github.com/Supremekirb/458f454f046d17666b3fd4e5aed46ab0) by SupremeKirb
+* Adds support for items to have words such as "an", "the", and "some", instead of just "a".
+* This is done via a table matching the order of the item configuration table.
+* Also conveniently patches the present-opening text to use the new control codes, as that's where you'll see it the most.
+* Requires CCExpand. See file for instructions.
+
+### [Improved Condiment Search](https://gist.github.com/Supremekirb/27cdceeb056692ebd3292593bc6716a9) by SupremeKirb
+* Condiments are kind of useless in vanilla EB because it just grabs the first condiment in your inventory, even if it's a bad match.
+* Adds a new algorithm for searching for condiments: Good condiments first, then delisauce, then bad condiments.
+* Also hardcodes delisauce to be always considered good, freeing up a second good match slot in the condiment table!
+
 ## Experimental
 Scripts that might even function properly.
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
@@ -511,6 +531,13 @@ Debug your own issues and debug vanilla bugs too!
 * The Brain Stone does nothing in the vanilla game, despite its "Help!" description claiming that it prevents its holder from being "unable to concentrate." This script splices a check for the Brain Stone item into the code for inflicting that status effect.
 * If you're making your own battle action that inflicts that status, with its own custom code, then this script might not be helpful to you.
 
+### ["Other" Category PSI Fix](https://gist.github.com/Supremekirb/535743462c313f15cc31677ba1c9b85e) by SupremeKirb
+* PSI in the "Other" category is normally hardcoded to trigger PSI Teleport's effects when selected.
+* This script allows PSI to exist in the "Other" category without this happening.
+
+### [Diagonal Running Fix](https://gist.github.com/Supremekirb/d3db27d0ef45cc47f92d88a15aa19d3b) by SupremeKirb
+* If you use the run button (or a skip sandwich) while moving diagonally, you'll notice that the party's spacing does not always update.
+* This implements a new algorithm for calculating when to update spacing while moving diagonally that addresses the issue.
 ---
 
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
