@@ -10,6 +10,7 @@ Known usage by scripts:
 * `0x31D0` through `0x3247` - [movscr_codes](https://github.com/charasyn/bowspr/blob/main/movscr_codes.ccs), a fork of the [original](https://gist.github.com/CataLatas/76700c2781bcfade26953ef4cc827862#file-movscr_codes-ccs)
 * `0x3248` through `0x3298` - [batscr_codes](https://github.com/D-Programming-Man/AnimateEnemy/blob/main/batscr_codes.ccs)
 * `0xB600` through `0xB69C` - [expand_flags](https://gist.github.com/charasyn/629e9fa8ed7d6bbb6fa90b2e7745530a)
+  * A subsection of this is used by the [six_letters](https://gist.github.com/Vittorioux/0c49a1ae1ef14d948050fcab857df147) name expansion patch - either `0xB630 - 0xB64B` or `0xB680 - 0xB69B` depending on the configuration.
 
 ***
 
