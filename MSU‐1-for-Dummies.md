@@ -8,18 +8,31 @@
 <li><code inline="">wav2msu.exe</code>: The file that actually converts 44khz (or lower) wavs to PCM.</li>
 </ul>
 <h3>What is MSU? Is it EBMused 2?</h3>
-<p>Nope, since ebmused is pretty much irreplacable. However, you can just make music in whatever dinky program you want, and then convert it to PCM and have it playback on real hardware!</p> 
-<p>Documentation is admittedly scarce, and has led to confusion on how to properly use MSU in earthbound, which is the reason for the creation of this page.</p>
+<p>Nope, since EBMused is pretty much irreplacable. However, you can just make music in whatever dinky program you want, and then convert it to PCM and have it playback on real hardware!</p> 
+<p>Documentation is admittedly scarce, and has led to confusion on how to properly use MSU in Earthbound, which is the reason for the creation of this page.</p>
 <!--StartFragment--><html><head></head><body><h3>Notable Examples of MSU Romhacks:</h3>
 <ul>
 <li><code inline="">Rootbound</code>: The one to use them exclusively over EBMused tracks.</li>
 <li><code inline="">Ericbound</code>: ..yeah. That one.</li>
 <li><code inline="">That one Earthbound Hip-Hop hack</code>: I can't find where that's at, but it's pretty nice from what I remember.</li>
 </ul>
-<p>Let’s start by editing Ness's sprite, <code inline="">001.png</code>. Your screen should look like the following:</p>
-<p><img src="https://github.com/pk-hack/CoilSnake/assets/13182187/0f687ce9-0ecd-486c-a19b-9169bf80cffc" alt="Ness's sprite open in GraphicsGale"></p>
-<p>Feel free to edit this sprite as needed. If you're working on a playable character, make sure to add diagonal sprites. Note that NPCs do not require diagonal sprites.</p>
-<p>It’s important to stick to the predefined color palettes for sprites. CoilSnake does not use the palette information stored in the PNG files themselves. Instead, the colors are defined in <code inline="">sprite_group_palettes.yml</code>. While it’s possible to modify these palettes, doing so can be cumbersome, as changes require you to update all corresponding PNG files to avoid any inconsistencies during compilation. (A future tutorial will cover how to make this process easier.)</p>
+<p>Attached below will the crucial wav2msu.exe program. It is safe, just be careful.</p>
+--------------------------------------
+
+Click [This][here] for wav2msu.exe.
+
+[here]: https://cdn.discordapp.com/attachments/788839500532023346/1363602901758513315/wav2msu.exe?ex=68dc34aa&is=68dae32a&hm=b26569b66665657d77945a73bc250f6ffb787330d7a7a3ff7475cf01f6d04772&
+</p>
+
+Click [This][msu] for msu1.ccs
+
+[msu]: https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9
+</p>
+
+<h3>Setup</h3>
+
+<p>Starting with the setup, download msu1.ccs and wav2msu.exe for your project. msu1.ccs will need to be placed inside the CCScript folder, while wav2msu.exe can be placed in whatever folder you'd like.</p>
+<p> You will need to create a dummy file, start by making a text file, and rename the .txt to .msu instead. The file name WILL need to match the name of the rom, so if your ROM is entitled "Test1.smc", this file will be called "Test1.msu". This same principle will apply to each and every PCM file you have. <code inline="">sprite_group_palettes.yml</code>. This would mean you could have Test1-92.PCM as your PCM file (after conversion).</p>
 <h3>Changing Sprite Dimensions</h3>
 <p>The valid canvas sizes for sprites are as follows: <code inline="">(16x16)</code>, <code inline="">(24x16)</code>, <code inline="">(32x16)</code>, <code inline="">(48x16)</code>, <code inline="">(16x24)</code>, <code inline="">(16x32)</code>, <code inline="">(24x24)</code>, <code inline="">(16x32)</code>, <code inline="">(32x32)</code>, <code inline="">(48x32)</code>, <code inline="">(24x40)</code>, <code inline="">(16x48)</code>, <code inline="">(32x48)</code>, <code inline="">(48x48)</code>, <code inline="">(64x48)</code>, <code inline="">(64x64)</code>, and <code inline="">(64x80)</code>.</p>
 <p>To demonstrate, let’s make Ness’s sprite taller. To save time, we’ll use an existing sprite, such as the tree in a pot, and overwrite Ness’s sprite.</p>
