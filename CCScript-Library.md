@@ -489,6 +489,11 @@ Scripts that might even function properly.
 * There are two files: one with the actual logic and another which handles the animation side of things.
 * This conflicts with Warp Styles DX! If you are using that script, download this [compatible version](https://gist.github.com/Supremekirb/ab5ea12a78997458e4c2f48c4d5bada5) and follow the instructions in platformer.ccs to comment out the conflicting parts.
 
+### [Four frame animations](https://gist.github.com/Vittorioux/6938bac8c2f75865e60308f8369737eb) by Vittorio
+* This script allows you to have 4 frame animations for party members, creating an extra sprite table that is checked half of the time instead of the default one. All of your sprites should share the same size or palette to avoid glitches.
+* You can find a version that is compatible with running sprites [here](https://gist.github.com/Vittorioux/8166376f7cc05d45acef7e768ce8a209); to use it you need to make the run button patch toggle an event flag depending on whether you're running or not.
+* To change the vanilla animation speeds use [this other simple script](https://gist.github.com/Vittorioux/f7776ef361ed73678f5a9bcfe7d346e5).
+
 ## Debugging and bug fixes
 Debug your own issues and debug vanilla bugs too!
 ### Y Button Spawn Control Patch by Chaz
