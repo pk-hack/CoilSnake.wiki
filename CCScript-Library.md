@@ -69,9 +69,10 @@ Things that aren't necessarily CCScript, but are still very useful.
 ## Expansion scripts
 These scripts make it so you can add new entries to several tables! Please note that they will overwrite their `.yml` cousins. (There are EB++ related scripts here as well.)
 
-### [6 letter names](https://gist.github.com/Vittorioux/0c49a1ae1ef14d948050fcab857df147) by Vittorio, Chaz, and D-Man
-* One of the most sought after modifications since the PK Hack community started. This let's you have 6 letter names without any cheating or faking.
-* There are a few flaws like needing to print characters with longer widths. This only happens when naming characters nothing but "WWWWWW" or something stupid like that, so it isn't too much of an issue. 
+### [Six letter names](https://gist.github.com/Vittorioux/0c49a1ae1ef14d948050fcab857df147) by Vittorio, Chaz, and D-Man
+* One of the most sought after modifications since the PK Hack community started. This script lets you have 6 letter names without any cheating or faking.
+* It works by sticking the characters in the HP/PP boxes closer, which may not look the best for certain names or combinations of symbols.
+* Since this script shares a portion in RAM with the `expand_flags` script, make sure to set up the right block inside this file, depending on whether you're also using `expand_flags` or not (thanks, cooprocks123e!).
 ### [CCExpand](https://github.com/charasyn/CCExpand/) by cooprocks123e
 * Use this to write your own control codes in ASM
 * To use, write an ASM function and then add it as a new control code in the `CodeTable` section in the `ccexpand.ccs` file
