@@ -227,6 +227,10 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 ### [Item Auto Revive Party](https://gist.github.com/IamRifki/58e112ba0ec7885b80a2e69d85d6a636) by D-Man
 * Makes an item revive one of your party members automatically.
 
+### [Title Window](https://gist.github.com/D-Programming-Man/03866662811d14787c01bf6056da924f) by D-Man
+* A simple rewrite of an old script I made for [MaternalBound Redux](https://github.com/ShadowOne333/MaternalBound-Redux/tree/7e56545e91581afc872d3ae61f0ac7fd4358d9a7). With this you should be able to title windows with names or whatever text you want.
+* Requires JTolmar's [menu_macros](https://gist.github.com/tolmar/e0e7bfa431b95456d0c9e59edadf343f) and Catador's [cc_asmcall](https://github.com/charasyn/CCExpand/blob/main/quick-start/cc_asmcall.ccs) scripts.
+
 ### [Fast Overworld Movement](https://gist.github.com/tolmar/e4dddab489033215a134695103f53311) by jtolmar
 * Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
 
