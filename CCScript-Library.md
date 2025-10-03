@@ -346,7 +346,8 @@ _(Encouraged that you download the [zip file](https://drive.google.com/file/d/1L
 * Created for Mother Tensei, for some of that trademark Shin Megami Tensei difficulty
 * NOTE: read the comments in the version 1.2 in the file (scroll down, you'll see it), they are important.
 
-### [Animating and Floating Enemy Battle Sprites](https://github.com/D-Programming-Man/Battle-Hack-Scripts) by D-Man
+### [Animating and Floating Enemy Battle Sprites](https://github.com/D-Programming-Man/AnimateEnemy) by D-Man
+* IMPORTANT: This is a rewrite of an old enemy sprite animation script. If you do happen to have my old `Animate_Enemy_...` and `Enemy_FLoat_...` files from this [repo](https://github.com/D-Programming-Man/Battle-Hack-Scripts), I **HIGHLY RECOMMEND** you delete them and use this one instead.
 * This repo contains scripts to animate enemy battle sprites as well as making them float, if you want to.
 * Contains a folder with template images on how the enemy sprite animation flows.
 
