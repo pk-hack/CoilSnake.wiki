@@ -84,7 +84,7 @@ Item types 32, 36, 40, and 44 act differently. Their first argument determines t
 | :------: | :----: |
 | 0 | Restore HP (value * 6, varied by 25%. 0 is full heal) |
 | 1 | Restore PP (Varied by 25%. 0 is full heal) |
-| 2 | Restore HP+PP (first argument is HP, second is PP. Same rules as above.) |
+| 2 | Restore HP+PP (Same rules as above. HP will be value * 6, and PP will just be the value. It's not possible to separate them. |
 | 3 | Increase random stat |
 | 4 | Increase IQ |
 | 5 | Increase Guts |
