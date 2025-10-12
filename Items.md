@@ -82,9 +82,9 @@ All items with type >= 56, they seem to have their action replaced with action 2
 Item types 32, 36, 40, and 44 act differently. Their first argument determines their function:
 | Argument | Effect |
 | :------: | :----: |
-| 0 | Restore HP |
-| 1 | Restore PP |
-| 2 | Restore HP+PP |
+| 0 | Restore HP (value * 6, varied by 25%. 0 is full heal) |
+| 1 | Restore PP (Varied by 25%. 0 is full heal) |
+| 2 | Restore HP+PP (first argument is HP, second is PP. Same rules as above.) |
 | 3 | Increase random stat |
 | 4 | Increase IQ |
 | 5 | Increase Guts |
