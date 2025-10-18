@@ -61,7 +61,7 @@ Because `Type` and `Argument` depend on each other, let's deal with them togethe
 | 32 | "Eat" foods | SEE BOTTOM | Increase for Ness, Paula, and Jeff | Increase for Poo | Skip Sandwich timer increase |
 | 36 | "Drink" foods | SEE BOTTOM | Increase for Ness, Paula, and Jeff | Increase for Poo | Skip Sandwich timer increase |
 | 40 | Condiments (Eaten by themselves) | SEE BOTTOM | Increase for Ness, Paula, and Jeff | Increase for Poo | Skip Sandwich timer increase |
-| 44 | Large pizza (Applies the effect to everybody) | SEE BOTTOM | Increase for Ness, Paula, and Jeff | Increase for Poo | Skip Sandwich timer increase |
+| 44 | "Eat" foods (No condiments) | SEE BOTTOM | Increase for Ness, Paula, and Jeff | Increase for Poo | Skip Sandwich timer increase |
 | 48 | Misc | - | - | - | - |
 | 52 | Misc | - | - | - | - | 
 | 53 | Misc | - | - | - | - |
@@ -79,11 +79,13 @@ All the items with type >= 48 are meant to be "Used" and check usability flags d
 
 All items with type >= 56, they seem to have their action replaced with action 2 ("[user] used the [item]. But nothing happened"). Overworld-only items.
 
-Item types 32, 36, 40, and 44 act differently. Their first argument determines their function:
+## Foods
+
+Food items (types 32, 36, 40, and 44) need to have their actions set to either 249 (eat food) or 250 (food for everyone). Their first argument determines their function:
 | Argument | Effect |
 | :------: | :----: |
 | 0 | Restore HP (value * 6, varied by 25%. 0 is full heal) |
-| 1 | Restore PP (Varied by 25%. 0 is full heal) |
+| 1 | Restore PP (value Varied by 25%. 0 is full heal) |
 | 2 | Restore HP+PP (Same rules as above. HP will be value * 6, and PP will just be the value. It's not possible to separate them. |
 | 3 | Increase random stat |
 | 4 | Increase IQ |
@@ -94,7 +96,9 @@ Item types 32, 36, 40, and 44 act differently. Their first argument determines t
 | 9 | Healing α |
 | 10 | Cure poison
 
-The subsequent arguments determine how much. Also, the Skip Sandwich timer increase is measured in 10ths of a second, or 6 frames.
+For HP/PP/stat foods, the second argument determines the value for Ness, Paula, and Jeff, while the third argument determines the value for Poo.
+
+The fourth argument determines the Skip Sandwich timer increase, which is measured in 10ths of a second, or 6 frames per.
 
 ## Condiments
 
