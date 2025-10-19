@@ -127,28 +127,25 @@ Check the song tab one last time to see if it plays back properly!
 
 ## Custom Instrument Packs
 
-**NOTE: The instructions here are still relevant, but the instrument packer is now built into Coilsnake directly, meaning you can skip using the instrument packer yourself!**
+Thanks to livvy94 and H.S's research, custom instrument packs are now relatively easy!
 
-Thanks to Olivia, custom instrument packs are now relatively easy! To start, download the Instrument Packer from [this page!](https://github.com/livvy94/EarthBound-Instrument-Packer)
+Before you start using the program, however, there's some setup you need to do. 
 
-Before you start using the program, however, there's some setup you need to do. The SNES' instrument samples come in a file format called .BRR, so the sounds you want to use need to be in that format. [Here is a tutorial on SMWCentral that explains in detail how to make your own BRRs.](https://smwc.me/1532373) You can find [collections of BRR files from many games](https://www.smwcentral.net/?p=section&s=brrsamples) there too.
+SNES instrument samples are stored in the BRR file format, so you have to convert from WAV to BRR. [Here is a tutorial on SMWCentral that explains in detail how that works.](https://smwc.me/1532373) You can find [collections of BRR files from many games](https://www.smwcentral.net/?p=section&s=brrsamples) there too.
 
-Once you have your samples, you'll need to make a config file. This is a simple text file that includes which instrument pack number you want to replace in the game, technical information about where to insert the files into the ROM, and a list with each sample's name and ADSR/tuning information. The Instrument Packer's GitHub page has some examples, take a look at them to see how they're structured.
+Once you have your BRR files, you'll need to make a config file. This is a simple text file that includes which instrument pack number you want to replace in the game, technical information about where to insert the files into the ROM, and a list with each sample's name and ADSR/tuning information. The Instrument Packer's GitHub page has some examples, take a look at them to see how they're structured.
 
 **"But wait! What the heck is ADSR, and how do I know what numbers to put there?"** Well, ADSR is what's known as an "Envelope," which controls how the sample is played. Notice how different instruments have different characteristics. Some fade in slowly, some start loud and instantly but fade away over time. ADSR is a thing outside SNES music, it applies to all of real world music composition, and is outside the scope of this tutorial (or at least, outside of how much I'm willing to write here, someone else please add info if you feel like it). If you find BRR files online, they will likely come with this information as well, so you can copy and paste it without worrying too much about it. (This paragraph is getting rather long, but if you really want to make your own sample with your own ADSR, Livvy also posted a [convenient calculator on her website!](https://livvy94.neocities.org/cool/ADSR))
 
-Once you have your samples and your config.txt, ~~using this tool couldn't be easier~~ Guess what? It got easier. Instead of using the instrument packer, you can simply put your samples and config inside of the music folder in your coilsnake project, as described in the [Music Directory](https://github.com/pk-hack/CoilSnake/wiki/Music-Directory) page!
-
-Here are the old instructions though in case you still want to use the standalone packer for some reason: All you do is take a folder with your custom instrument samples on it, and drag it onto the EXE! If everything goes correctly, a .CCS file will be made. All you have to do now is take that CCS file, put it into the ccscript folder of your project, and compile it! Now if you open the ROM in EBMusEd, you can select your brand new instrument pack using the number you specified in the config!
+Once you have your samples and your config.txt, put your samples and config inside of the music folder in your CoilSnake project, as described in the [Music Directory](https://github.com/pk-hack/CoilSnake/wiki/Music-Directory) page!
 
 **Some things to note:**
 
 There's a limit to how much can be loaded into the SPC700 at one time. (TODO: what is it exactly?). Obviously, this means you can't use super huge, realistic instrument samples, but it also means that there's a limit to how much you can have before you run out of room for echo. The instrument packer will tell you how much room is left over for echo when it's done.
 
-Common sound effects, like door and telephone sounds, are also instruments in the packs, meaning if you want door, phone, bird chirp, or other such sounds in the same area as your song plays, you'll need to include those sounds in your pack, and they need to be the right numbers. (TODO: Uh, I'll find more about this and report specifics)
+Common sound effects, like door and telephone sounds, are also instruments in the packs, meaning if you want door, phone, bird chirp, or other such sounds in the same area as your song plays, you'll need to include those sounds in your pack, and they need to be the right numbers (usually starting at 1A, the start of the secondary pack).
 
-Here's an ancient relic from a time before the Instrument Packer, kept here for the sake of preserving history:)
-Pinci made [this tutorial](https://www.dropbox.com/s/coch12g7cyejn1x/MrPinci%27s%20Custom%20Sample%20Tutorial.html?dl=0) a while back, try it if you dare
+Here's [an ancient relic](https://www.dropbox.com/s/coch12g7cyejn1x/MrPinci%27s%20Custom%20Sample%20Tutorial.html?dl=0) from a time before CoilSnake could edit music packs. It was written by Pinci, the same person who made the BRR conversion tutorial linked above.
 
 ## Listening to your masterpiece
 Load up the ROM in [SNES9X](https://github.com/snes9xgit/snes9x/releases), [BSNES Plus](https://github.com/devinacker/bsnes-plus/releases), or whatever you like using! Not zsnes though. zsnes sucks
