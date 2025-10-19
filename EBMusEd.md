@@ -3,8 +3,6 @@
 ## Loading a ROM
 To load a copy of the game into EBMusEd properly, you'll need an identical copy of it, named something like Reference.smc. This is required to let you save your changes.
 
-You can use CoilSnake to expand the base ROM. It has to be least 3 MB, and make sure you've got a header on your ROM. You can add a header to your ROM with CoilSnake.
-
 ## Instrument packs
 
 **[Here is a list of all of the instrument packs in EarthBound and what they contain.](https://gist.github.com/livvy94/cb70ddd4c5309c0c52e662f985d6648b)**
