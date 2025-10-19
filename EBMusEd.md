@@ -131,7 +131,7 @@ Check the song tab one last time to see if it plays back properly!
 
 Thanks to Olivia, custom instrument packs are now relatively easy! To start, download the Instrument Packer from [this page!](https://github.com/livvy94/EarthBound-Instrument-Packer)
 
-Before you start using the program, however, there's some setup you need to do. The SNES' instrument samples come in a file format called .BRR, so the sounds you want to use need to be in that format. (TODO: Include information about making BRR samples) For now, you can try googling a tutorial, or search for BRR sounds that other people have made. [smwcentral.net](https://www.smwcentral.net/?p=section&s=brrsamples) has quite a few you can look through!
+Before you start using the program, however, there's some setup you need to do. The SNES' instrument samples come in a file format called .BRR, so the sounds you want to use need to be in that format. [Here is a tutorial on SMWCentral that explains in detail how to make your own BRRs.](https://smwc.me/1532373) You can find [collections of BRR files from many games](https://www.smwcentral.net/?p=section&s=brrsamples) there too.
 
 Once you have your samples, you'll need to make a config file. This is a simple text file that includes which instrument pack number you want to replace in the game, technical information about where to insert the files into the ROM, and a list with each sample's name and ADSR/tuning information. The Instrument Packer's GitHub page has some examples, take a look at them to see how they're structured.
 
