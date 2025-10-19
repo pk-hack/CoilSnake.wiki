@@ -159,4 +159,4 @@ Do you like how the echo sounds?
 Do you hear any signs of low Audio RAM? (instruments cutting out, unholy screeching, the SPC700 having a heart attack) If so, you probably used too much echo. Generally, this happens if too many samples are loaded at once, or if you go over an echo value of `03`.
 
 ## Inaccessible Music
-Some songs aren't editable in EBMusEd because they are loaded for the majority of gameplay, and stored differently. To edit these songs, find them in the music pack and import them over a different song just to get them to open. When you're done, export the .EBM file back out to where it's stored in your CoilSnake project.
+Some songs aren't editable in EBMusEd because they are loaded for the majority of gameplay, and stored differently. To edit these songs, find out which song pack they're in, locate the .EBM file in your coilsnake project, and import it over a different song just to get it to open. When you're done, export the .EBM file back out to where it's stored in your CoilSnake project.
