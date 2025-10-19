@@ -156,7 +156,7 @@ EBMusEd displays the number you'll need to put into the Debug Menu as both a hex
 
 Do you like how the echo sounds?
 
-Do you hear any signs of low Audio RAM? (instruments cutting out, unholy screeching, the SPC700 having a heart attack) If so, you probably used too much echo. Generally, this happens if too many samples are loaded at once.
+Do you hear any signs of low Audio RAM? (instruments cutting out, unholy screeching, the SPC700 having a heart attack) If so, you probably used too much echo. Generally, this happens if too many samples are loaded at once, or if you go over an echo value of `03`.
 
 ## Inaccessible Music
 It is now possible to edit certain songs that EBMusEd can't normally modify thanks to Gabbi (Rickisthe1.) You can download the patch here: [EB_Inaccessible_Music_Patch](https://github.com/Rickisthe1/EB_Inaccessible_Music_Patch/releases/tag/v1.0)
