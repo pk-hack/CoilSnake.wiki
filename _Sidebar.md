@@ -8,6 +8,10 @@
 * [[Project Directories]]
 * [[Your First Hack | Tutorial: Your First Hack]]
 
+### Finishing Up
+* [[Publishing Your Hack]]
+* [[Playing Hacks]]
+
 ### Sprites and Graphics
 * [[Overworld Sprites]]
    * [[Adding a New Sprite Palette]]
@@ -66,10 +70,6 @@
 ### Battle Data
 * [[Actions | Tutorial: Actions]]
 * [[Enemies | Tutorial: Enemies]]
-
-### Patching
-* [[Creating Patches]]
-* [[Applying Patches]]
 
 ### Advanced
 * [[Debugging]]
