@@ -467,6 +467,10 @@ _Note - The following changes are required in order for this script to work prop
 * Adds a new algorithm for searching for condiments: Good condiments first, then delisauce, then bad condiments.
 * Also hardcodes delisauce to be always considered good, freeing up a second good match slot in the condiment table!
 
+### [Illegal Names](https://gist.github.com/Supremekirb/f15d4d96fa793c712726b29f44b0f5c7) by SupremeKirb
+* Adds the feature of making it illegal to input certain names for player characters.
+* A customisable message will be displayed when an illegal name is chosen.
+
 ## Experimental
 Scripts that might even function properly.
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
