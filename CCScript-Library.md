@@ -553,6 +553,11 @@ Debug your own issues and debug vanilla bugs too!
 ### [Diagonal Running Fix](https://gist.github.com/Supremekirb/d3db27d0ef45cc47f92d88a15aa19d3b) by SupremeKirb
 * If you use the run button (or a skip sandwich) while moving diagonally, you'll notice that the party's spacing does not always update.
 * This implements a new algorithm for calculating when to update spacing while moving diagonally that addresses the issue.
+
+### [Fix Sneaking Up on Enemies Without Ness](https://gist.github.com/PhoenixBound/b644ca34137a00f20e35abdfcd88a210) by PhoenixBound
+* When you play as Jeff in Winters, sneaking up on enemies and getting a green or red swirl (representing player and enemy advantage at the beginning of the battle, respectively) is broken when you're the one to walk into the enemy, rather than the enemy walking into you.
+* This script fixes it to use the position of someone in the party every time, instead of always using Ness's position.
+
 ---
 
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
