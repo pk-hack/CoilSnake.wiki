@@ -1,7 +1,7 @@
 # Temporary Party Members
 Besides the main Chosen Four, who you control in battle, you may recall EarthBound has several characters who join you only for a short time. Some help you on your quest (Tony), some fight for you (Dungeon Man, Flying Man), some protect you (Teddy Bears) and some are quite useless (Pokey).
 
-In total, there are 9 temporary party members (not including the duplicate flying men) who follow you around but cannot be controlled in battle, instead they act all on their own. These party members are controlled with a special small table, which Coilsnake currently does not decompile, so for now you can grab [this CCS file](https://gist.github.com/BossCrafty/4d3b51b7ca5548c9fdf99716d3d45df4) to modify them.
+In total, there are 9 temporary party members (not including the duplicate flying men) who follow you around but cannot be controlled in battle, instead they act all on their own. These party members are controlled with a special small table, which Coilsnake currently does not decompile, so for now you can grab [this CCS file](https://gist.github.com/doublepluscrafty/4d3b51b7ca5548c9fdf99716d3d45df4) to modify them.
 
 * * *
 
