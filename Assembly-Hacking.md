@@ -28,7 +28,7 @@ MyNewCode: {
 
 This will insert your code in an arbitrary bit of free space. Your code won't be run by default. You'll have to have your patched code jump to your inserted code.
 
-You can find addresses using [Earthbound ROM Explorer](https://earthbound-rom-explorerr.herokuapp.com/rom_map). There is also a better commented and labeled version at [ebsrc](https://github.com/Herringway/ebsrc/tree/master/src), but unfortunately it doesn't include addresses. The best strategy is usually to find what you want to modify in ebsrc, then look up the function in ROM Explorer and find the actual address. It's a little annoying, but it's what we have.
+You can find addresses using the .txt outputs from [ebsrc-to-listing](https://github.com/charasyn/ebsrc-to-listing/releases), based off [ebsrc](https://github.com/Herringway/ebsrc/tree/master/src). For this, simply open the file containing all the data in the relevant bank (e.g. `bank02.txt` in the `US` folder, corresponding to EarthBound) and search the address or label you need.
 
 ## What are the commands? ##
 
@@ -124,7 +124,7 @@ I dunno lol. Step through it in a debugger. bsnes-plus and Mesen-S have debuggin
 
 * **If things exploded horribly**: Look at the end of your patch and see if the code *after* your patch is the same as it was beforehand. Because SNES instructions take a variable number of bytes, it's possible for it to end up misaligned and end up halfway into a command, reading a bunch of garbage until it falls over. Your patch needs to be exactly same size as the code you replaced.
 
-* **Things exploded horribly after an RTS**: Did you JSL into a function that returns with RTS? That doesn't work. TODO: Get Catador to put JSL_with_RTS into the CCScript library so I can link it here.
+* **Things exploded horribly after an RTS**: Did you JSL into a function that returns with RTS? That doesn't work, unless you use the stack tricks provided in [jsl_rts.ccs](https://gist.github.com/tolmar/1d4c73349d4404791e0ea82369b08fdc) which pull that off.
 
 * **If things just didn't do what you want**: Watch the values of the registers as you step through your patch, and make sure they do what you think they should be doing. You may have to go through several times for it to sink in.
 
