@@ -104,7 +104,7 @@ And here's an example of an npc_config_table entry!
 
 As you can see, the `Event Flag` field here can only accept numbers, at least in the current version... But elsewhere, notice how I'm referring to flags using their descriptive names from `flags.ccs`! This technique can be a real game-changer.
 
-There are a total of 1024 event flags that you can use, with the flags numbered 977 up to 1024 being completely unused in the original game's script and tables. This means that, if messing with the flags the game **does** use for its normal story progression is a problem, you can freely use this range without worries; if you ever need to surpass this limit, though, you can find a handy script by cooprocks123e that expands the limit and adds tons of new flags [here](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#expand_flagsccs-by-cooprocks123e).
+There are a total of 1024 event flags that you can use, with the flags numbered 977 (`0x3d1`) up to 1024 (`0x400`) being completely unused in the original game's script and tables. This means that, if messing with the flags the game **does** use for its normal story progression is a problem, you can freely use this range without worries; if you ever need to surpass this limit, though, you can find a handy script by cooprocks123e that expands the limit and adds tons of new flags [here](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#expand_flagsccs-by-cooprocks123e).
 
 ## Noteworthy flags from the vanilla game
 
