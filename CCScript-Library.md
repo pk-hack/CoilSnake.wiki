@@ -116,7 +116,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 * Extends how many letters PSI can use (alpha, beta, gamma, etc), so you can add your favorite Greek letters
 * Requires D-Man's Extended PSI Ability Table
 
-### [Extended Window Table](https://gist.github.com/charasyn/26027b350fd9dd84c0420f7de469c616) by cooprocks123e
+### [Extended Window Table (expand_text_windows.ccs)](https://gist.github.com/charasyn/26027b350fd9dd84c0420f7de469c616) by cooprocks123e
 * Normally, there are 53 different window types in the game, with different locations and sizes on screen.
 * This expands it so that there can now be 106 different window types.
 * No longer will you have to overwrite a pre-existing window type!
