@@ -124,7 +124,7 @@ I drafted this sequence in EBMusEd, then I ported it over and used the note leng
 ; Custom sound effect
                 ; header byte - sequenced, single channel
                 db $04
-                ; Instrument, volume, pan, note
+                ; Instrument, volume, pan, detune
 ; pointer label goes here, after the header byte
 SFX_CSTM:       db $0E, $B4, $CA, $00
                 ; set note length (06 length, 05 hold)
