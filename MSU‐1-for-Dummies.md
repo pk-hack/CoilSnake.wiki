@@ -1,6 +1,8 @@
-### **What is MSU-1? Is it a robot?**
+<img width="634" height="800" alt="CoilsnakeforDummies2" src="https://github.com/user-attachments/assets/97486124-9abe-452b-854d-5b58c190f063" />
 
-No, but it would be a really cool robot that could play 44.1khz audio instead of regular tracked music!
+### **What is MSU-1? Is it a Robot?**
+
+No, but it would be a really cool robot that could play 44.1khz audio instead of regular sequenced music!
 In this guide, you will learn how to use high quality audio instead of the regular tracks that are in the game.
 
 ===============================================================================================================
