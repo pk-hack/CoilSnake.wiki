@@ -133,7 +133,7 @@ However, if you're having issues, I have a simple troubleshooting section for yo
 
 What's hacking without things not working at all?
 
-If your song is NOT playing, verify the following before wasting your time.
+### If your song is NOT playing, verify the following before wasting your time.
 
 **1.** The **msu1.ccs** file was in the ccscript folder, and still is, and you just compiled a fresh copy of your ROM.
 
