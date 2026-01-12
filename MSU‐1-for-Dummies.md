@@ -6,11 +6,17 @@ No, but it would be a really cool robot that could play 44.1khz audio instead of
 In this guide, you will learn how to use high quality audio instead of the regular tracks that are in the game.
 
 --> What you will need:
+
 -Wav2MSU
+
 -Audacity (Or similar, I guess idc)
+
 -A Windows-like computer
+
 -A Song you would like to convert
+
 -Patience
+
 -A few other things
 
 ========================================
