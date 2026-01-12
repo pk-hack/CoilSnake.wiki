@@ -98,10 +98,15 @@ _This is assuming that you have a fresh project. If you already have all the fil
 
 In a fresh project (or your current one without MSU), do the following;
 **1.** Grab the msu1.ccs file from here https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9 and put this in your CCScript folder.
+
 **2.** In the folder you're currently on, where the rom is also located, create a .txt file and name it **(romname).msu** _(press yes if Windows asks if changing this file's extension may make it unusable)._
+
 **3.** With the ROM compiled with the **msu1.ccs** script first (MUST DO), and the **.msu file** in the same folder, place your new PCM in this same folder too. You will call this new file **(romname)-(decimal number of EBMused entry).PCM**.
+
 **3 1/2.** If you don't know what the decimal number is of the song you're replacing, open EBMused and locate the song in the entry list. EBMused will list these song IDs as Hex, but you MUST convert that number into decimal. The title screen is **175**, but in EBMused it will be "**AF**". DO NOT use **AF** instead of **175**.
+
 **4.** Once you have verified that A) the rom was compiled with **msu1.ccs**, B) the **.msu** file, **.PCM** file, and **ROM** file are in the same folder, then load up your compatible emulator of choice. Definitely recommend that you try 175 first as it's the fastest way to check that your song works.
+
 **5.** After testing, you win, congrats! Yay!
 
 However, if you're having issues, I have a simple troubleshooting section for you.
@@ -115,18 +120,28 @@ What's hacking without things not working at all?
 If your song is NOT playing, verify the following before wasting your time.
 
 **1.** The **msu1.ccs** file was in the ccscript folder, and still is, and you just compiled a fresh copy of your ROM.
+
 **2.** The **.msu** file, **.PCM** file, and **ROM** file are in the same folder together, unobstructed, not seperated in different directories.
+
 **3.** The PCM file you have is an actual PCM file from wav2msu, as renaming a WAV file is not enough.
+
 **4.** The emulator you used is **LISTED** as having MSU-1 support. If it doesn't, try SNES9X on the latest version.
+
 **5.** You didn't do a brain fart and listed the wrong song number from EBMused (like **176** instead of **175**).
 
 If you verified all these have been checked and there's nothing wrong with any of these, here's what you can do;
 
 **1.** Create a FRESH and BRAND NEW project, and import the latest versions of the relevant scripts if needed.
+
 **2.** Rename any PCM file to **(romname)-175.pcm** to test.
+
 **3.** Verify the emulator is actually MSU-1 compatible.
+
 **4.** If this works, figure out what was different in your original project.
-**5.** If this doesn't work, make 100% sure you have converted the WAV correctly, that you have a compatible emulator, and that the rom was recently compiled with an MSU-1 patch.
+
+**5.** If this doesn't work, make 100% sure you have converted the WAV correctly, that you have a compatible emulator, and that the rom was recently 
+compiled with an MSU-1 patch.
+
 **6.** Anything further? Ask in PKHack's Hacking Help section.
 
 There's a lot of things that could go wrong, and that's why we stick to what we know until we've verified what we have really works.
