@@ -25,6 +25,9 @@ https://drive.google.com/file/d/1yl3F2ScfnYAB6T-34h7qSiwrhbJJ96Ew/view
 Also, if you just want to follow my tutorial, _just download the tool yourself from here_;
 https://www.smwcentral.net/?p=section&a=details&id=4872
 
+And download the MSU1.ccs file from here too;
+https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9
+
 ===============================================================================================================
 
 ## **Step 2: Grab a Compatible Emulator/Hardware-Capable Device (SD2SNES, etc)**
@@ -90,6 +93,8 @@ Yeah, that sucks, but the good news is that the wav2msu program you have is able
 _This is assuming that you have a fresh project. If you already have all the files in the project, skip to the part where we actually use the MSU file._
 
 Congrats, you're almost done!
+
+<img width="334" height="57" alt="image" src="https://github.com/user-attachments/assets/a3a8bf6c-f58f-4726-a732-a6231de8ee9d" />
 
 In a fresh project (or your current one without MSU), do the following;
 1. Grab the msu1.ccs file from here https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9 and put this in your CCScript folder
