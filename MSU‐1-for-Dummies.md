@@ -24,14 +24,17 @@ In this guide, you will learn how to use high quality audio instead of the regul
 ## **Step 1: Grab the MSU-1 Tool.**
 
 This part, I borrowed from the original MSU-1 tutorial from https://forum.starmen.net/forum/Community/PKHack/MSU1-A-sort-of-tutorial-showcasing/page/1
+
 You should totally download their test ZIP too, **as it's premade**, and gives you an idea what you can make too.
 
 https://drive.google.com/file/d/1yl3F2ScfnYAB6T-34h7qSiwrhbJJ96Ew/view
 
 Also, if you just want to follow my tutorial, _just download the tool yourself from here_;
+
 https://www.smwcentral.net/?p=section&a=details&id=4872
 
 And download the MSU1.ccs file from here too;
+
 https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9
 
 ========================================
