@@ -88,10 +88,15 @@ Yeah, that sucks, but the good news is that the wav2msu program you have is able
 _(the Wav2MSU program is essentially just an .exe that will not do anything on its own.)_
 
 **1.** Open Command Prompt; Admin not required (but generally suggested).
+
 **2.** Drag wav2msu.exe onto the command prompt.
+
 **3.** Press the Space Bar.
+
 **4.** Drag the newly created WAV onto the command prompt.
+
 **5.** Choose between -l 0 (loop at beginning of song), -l 236544 (example of sample count for where you'd like it to loop), -i (introsonghere).wav (basically play this other WAVfirst before the song like an intro), or -l 0xlooppoint (hex version).
+
 **6.** Press enter, and locate the new PCM that was just made (it'll be next to where your WAV was).
 
 <img width="1111" height="622" alt="image" src="https://github.com/user-attachments/assets/d5f5a618-fb86-4024-bdf2-1c23dce8e06e" />
