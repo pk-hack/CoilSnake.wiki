@@ -97,6 +97,7 @@ _This is assuming that you have a fresh project. If you already have all the fil
 <img width="334" height="57" alt="image" src="https://github.com/user-attachments/assets/a3a8bf6c-f58f-4726-a732-a6231de8ee9d" />
 
 In a fresh project (or your current one without MSU), do the following;
+
 **1.** Grab the msu1.ccs file from here https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9 and put this in your CCScript folder.
 
 **2.** In the folder you're currently on, where the rom is also located, create a .txt file and name it **(romname).msu** _(press yes if Windows asks if changing this file's extension may make it unusable)._
@@ -129,7 +130,7 @@ If your song is NOT playing, verify the following before wasting your time.
 
 **5.** You didn't do a brain fart and listed the wrong song number from EBMused (like **176** instead of **175**).
 
-If you verified all these have been checked and there's nothing wrong with any of these, here's what you can do;
+### If you verified all these have been checked and there's nothing wrong with any of these, here's what you can do;
 
 **1.** Create a FRESH and BRAND NEW project, and import the latest versions of the relevant scripts if needed.
 
