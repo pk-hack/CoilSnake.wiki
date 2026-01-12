@@ -44,6 +44,7 @@
 * [[Music Directory]]
 * [[EBMusEd]]
 * [[Map Music]]
+* [[MSU-1-for-Dummies]]
 
 ### Map Editing
 * [[Tile Data]]
