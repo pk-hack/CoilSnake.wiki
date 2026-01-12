@@ -65,6 +65,7 @@ For an example, say this is your music file. You want it to loop at this point r
 ### **No. In samples.**
 
 <img width="631" height="1284" alt="image" src="https://github.com/user-attachments/assets/189c590e-5044-4ab4-9d0d-b5e7d8068916" />
+
 Please don't make my mistake and forget this, _this is imperative_ if you want your music to actually loop.
 
 Now that you've got that, all good, right? _You can just export as a regular wav, or at worst, just rename the .wav to a PCM?_
