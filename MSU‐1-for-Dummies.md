@@ -28,7 +28,7 @@ https://www.smwcentral.net/?p=section&a=details&id=4872
 And download the MSU1.ccs file from here too;
 https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9
 
-===============================================================================================================
+========================================
 
 ## **Step 2: Grab a Compatible Emulator/Hardware-Capable Device (SD2SNES, etc)**
 
