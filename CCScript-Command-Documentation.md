@@ -158,6 +158,7 @@ Special integers for identifying entity types for use with [`get_dir_from_char`]
 ## Command list
 Commands that map to singular control codes.
 
+***
 ### `linebreak` - Line break
 
 | CCS         | MSG | Control code |
@@ -166,6 +167,7 @@ Commands that map to singular control codes.
 
 Moves text printing to the following line. This will start a new line even if the current line is blank. To only start a new line if the current line is not blank, use [`newline`](#newline---line-break-if-not-blank).
 
+***
 ### `newline` - Line break if not blank
 
 | CCS       | MSG | Control code |
@@ -174,6 +176,7 @@ Moves text printing to the following line. This will start a new line even if th
 
 Moves text printing to the following line only if the current line is not blank (ie. the text cursor is not at X position 0). To always begin a new line, use [`linebreak`](#linebreak---line-break).
 
+***
 ### `eob` - End of block
 
 | CCS   | MSG         | Control code |
@@ -182,6 +185,7 @@ Moves text printing to the following line only if the current line is not blank 
 
 Marks the end of a text block, returning to the caller if it was [`call`](#call---call-text-subroutine)ed or ending text parsing altogether if at the top of the call stack. Restores the state of the text processor backed up by [`back_up_text_rendering_state`](#back_up_text_rendering_state---back-up-the-current-windows-text-rendering-state).
 
+***
 ### `promptw` - Weak prompt (wait for input with blinking triangle)
 
 | CCS       | MSG      | Control code |
@@ -195,6 +199,7 @@ When outside of battle, acts the same as [`prompt`](#prompt---wait-for-input-wit
 
 To always display the blinking triangle in battle, use [`prompt`](#prompt---wait-for-input-with-blinking-triangle) instead.
 
+***
 ### `set` - Set event flag
 
 | CCS         | MSG           | Control code |
@@ -207,6 +212,7 @@ To always display the blinking triangle in battle, use [`prompt`](#prompt---wait
 
 Sets the event flag of ID `flag`.
 
+***
 ### `unset` - Clear event flag
 
 | CCS           | MSG           | Control code |
@@ -219,6 +225,7 @@ Sets the event flag of ID `flag`.
 
 Clears the event flag of ID `flag`.
 
+***
 ### `goto_if_flag` - Go to location if event flag set
 
 | CCS                          | MSG                       | Control code           |
@@ -232,6 +239,7 @@ Clears the event flag of ID `flag`.
 
 Moves text parsing to the location of `target` if the event flag of ID `flag` is set.
 
+***
 ### `isset` - Check status of event flag
 
 | CCS           | MSG           | Control code |
@@ -248,6 +256,7 @@ Moves text parsing to the location of `target` if the event flag of ID `flag` is
 
 Returns the status of the event flag of ID `flag`.
 
+***
 ### `call` - Call text subroutine
 
 | CCS            | MSG              | Control code     |
@@ -260,6 +269,7 @@ Returns the status of the event flag of ID `flag`.
 
 Moves text parsing to the location of `target`. Parses text there until an [`eob`](#eob---end-of-block) is reached, then returns and continues. This is commonly used to construct subroutines, with the registers used for passing arguments when necessary. The call stack is 10 frames deep; going deeper than this will cause the stack to wrap around.
 
+***
 ### `switch_goto` - Go to location based on result register
 
 | CCS                | MSG            | Control code |
@@ -273,6 +283,7 @@ Moves text parsing to the location of `target`. Parses text there until an [`eob
 
 Begin a switch statement. This should be followed by `num` instances of [`switch_entry`](#switch_entry---switch-statement-case). Based on the result register, one of the [`switch_entry`](#switch_entry---switch-statement-case) locations will be jumped to in the same manner as [`goto`](#goto---go-to-location) (ie. if the result register is 1, the first entry will be jumped to, if it is 2, the second entry will be jumped to, etc). This usually follows menu selections. If the result register is 0 or greater than `num`, nothing will happen.
 
+***
 ### `switch_entry` - Switch-statement case
 
 | CCS                    | MSG | Control code  |
@@ -287,6 +298,7 @@ An entry for [`switch_goto`](#switch_goto---go-to-location-based-on-result-regis
 
 This command is not an actual control code, rather a consequence of CCScript not supporting variadic arguments. In the MSG format, the entries are included directly in the switch statement, and the appropriate number of entries is interpreted by the compiler.
 
+***
 ### `goto` - Go to location
 
 | CCS            | MSG       | Control code     |
@@ -299,6 +311,7 @@ This command is not an actual control code, rather a consequence of CCScript not
 
 Moves text parsing to the location of `target`.
 
+***
 ### `result_is` - Result register equal to
 
 | CCS              | MSG        | Control code |
@@ -315,6 +328,7 @@ Moves text parsing to the location of `target`.
 
 Compares the value of the result register to the provided value `num`, and returns 1 if they match. If they do not match, it returns 0.
 
+***
 ### `result_not` - Result register not equal to
 
 | CCS               | MSG         | Control code |
@@ -331,6 +345,7 @@ Compares the value of the result register to the provided value `num`, and retur
 
 Compares the value of the result register to the provided value `num`, and returns 0 if they match. If they do not match, it returns 1.
 
+***
 ### `rtoarg` - Copy result register to argument register
 
 | CCS      | MSG           | Control code |
@@ -343,6 +358,7 @@ Compares the value of the result register to the provided value `num`, and retur
 
 Copies the value of the result register to the argument register. Overwrites whatever is in the argument register, and does not modify the result register.
 
+***
 ### `ctoarg` - Copy counter register to argument register
 
 | CCS      | MSG           | Control code |
@@ -355,6 +371,7 @@ Copies the value of the result register to the argument register. Overwrites wha
 
 Copies the value of the counter register to the argument register. Overwrites whatever is in the argument register, and does not modify the counter register.
 
+***
 ### `counter` - Set value of counter register
 
 | CCS            | MSG                 | Control code |
@@ -371,6 +388,7 @@ Copies the value of the counter register to the argument register. Overwrites wh
 
 Sets the counter register to value `num`. Note that this cannot reliably be used on its own to set the value of the counter register to zero, as providing zero reads from the argument register. Instead, ensure that the argument register is zero first, and then use this command, or use [`counter_zero`](#counter_zero---set-counter-register-to-zero).
 
+***
 ### `inc` - Increment value of counter register
 
 | CCS   | MSG      | Control code |
@@ -383,6 +401,7 @@ Sets the counter register to value `num`. Note that this cannot reliably be used
 
 Increments the value in the counter register by one. This is commonly used to construct simple loops of a fixed length.
 
+***
 ### `pause` - Pause text parsing temporarily
 
 | CCS          | MSG        | Control code |
@@ -395,6 +414,7 @@ Increments the value in the counter register by one. This is commonly used to co
 
 Pauses text parsing for `len` frames. Often simply used to create dramatic effect or natural flow in text printing. EarthBound runs at 60 frames per second, so `pause(30)` would pause for half a second. CCScript offers two shorthand aliases for this command: `\` and `|`, which pause for 5 and 15 frames respectively.
 
+***
 ### `do_menu` - Execute selection menu
 
 | CCS       | MSG       | Control code |
@@ -407,6 +427,7 @@ Pauses text parsing for `len` frames. Often simply used to create dramatic effec
 
 Creates a cancellable selection menu with the strings loaded by [`load_str`](#load_str---load-string-for-menu) and [`load_str_callonhover`](#load_str_callonhover---load-string-for-menu-with-hover-callback). Returns the index of the menu item the player chose (starting from 1) or 0 if the player pressed B to cancel. Generally a [`switch_goto`](#switch_goto---go-to-location-based-on-result-register) will be placed after this command to execute text associated with the selection.
 
+***
 ### `clearline` - Clear line
 
 | CCS         | MSG          | Control code |
@@ -415,6 +436,7 @@ Creates a cancellable selection menu with the strings loaded by [`load_str`](#lo
 
 Clears the text on the current line and moves the printing cursor back to the beginning of the line.
 
+***
 ### `wait` - Wait for input
 
 | CCS    | MSG        | Control code |
@@ -423,6 +445,7 @@ Clears the text on the current line and moves the printing cursor back to the be
 
 Waits for the player to press a button before continuing to parse text, without displaying the blinking triangle. This is commonly used at the end of dialogue, directly before a [`window_closeall`](#window_closeall---close-all-text-windows) (where needed) and an [`eob`](#eob---end-of-block).
 
+***
 ### `prompt` - Wait for input with blinking triangle
 
 | CCS      | MSG       | Control code |
@@ -431,6 +454,7 @@ Waits for the player to press a button before continuing to parse text, without 
 
 Waits for the player to press a button before continuing to parse text, and displays a blinking triangle in the bottom right of the window.
 
+***
 ### `comp1` - Print text from compressed text block 1
 
 | CCS            | MSG | Control code |
@@ -443,6 +467,7 @@ Waits for the player to press a button before continuing to parse text, and disp
 
 Prints text of entry number `entry` from the first compressed text block. This is not commonly used in decompiled CCScript as the compiler contains no compression capabilities and the decompiled script is automatically decompressed. The MSG compiler presumably added it automatically during compilation.
 
+***
 ### `comp2` - Print text from compressed text block 2
 
 | CCS            | MSG | Control code |
@@ -455,6 +480,7 @@ Prints text of entry number `entry` from the first compressed text block. This i
 
 Similar to [`comp1`](#comp1---print-text-from-compressed-text-block-1), but for the second compressed text block.
 
+***
 ### `comp3` - Print text from compressed text block 3
 
 | CCS            | MSG | Control code |
@@ -467,6 +493,7 @@ Similar to [`comp1`](#comp1---print-text-from-compressed-text-block-1), but for 
 
 Similar to [`comp1`](#comp1---print-text-from-compressed-text-block-1), but for the third compressed text block.
 
+***
 ### `window_closetop` - Close the topmost text window
 
 | CCS               | MSG        | Control code |
@@ -475,6 +502,7 @@ Similar to [`comp1`](#comp1---print-text-from-compressed-text-block-1), but for 
 
 Closes the topmost window. Windows are moved to the top of the stack when they are opened or when text is being parsed in them.
 
+***
 ### `window_open` - Open text window
 
 | CCS               | MSG         | Control code |
@@ -487,6 +515,7 @@ Closes the topmost window. Windows are moved to the top of the stack when they a
 
 Opens the window of ID `id`. Attempting to reopen an already opened window will raise and clear it.
 
+***
 ### `back_up_text_rendering_state` - Back up the current window's text rendering state
 
 | CCS                            | MSG           | Control code |
@@ -505,6 +534,7 @@ Upon restoring, if the backed-up focused window has since been closed, the data 
 
 One backup is kept per item in the script call stack, so using this command again within another subroutine will not cause its parent's backup to be overwritten.
 
+***
 ### `window_switch` - Switch to open text window
 
 | CCS                 | MSG               | Control code |
@@ -517,6 +547,7 @@ One backup is kept per item in the script call stack, so using this command agai
 
 Switches to the text window of ID `id`, transferring focus to it. If the window is not already open, undefined behaviour can occur when doing further actions such as printing text.
 
+***
 ### `window_closeall` - Close all text windows
 
 | CCS               | MSG           | Control code |
@@ -525,6 +556,7 @@ Switches to the text window of ID `id`, transferring focus to it. If the window 
 
 Closes all open text windows. Usually precedes the beginning of battles and cutscenes. It's not necessary to use at the end of NPC dialogue, as windows will automatically be closed when done talking to them.
 
+***
 ### `text_pos` - Move the printing cursor
 
 | CCS              | MSG          | Control code  |
@@ -538,6 +570,7 @@ Closes all open text windows. Usually precedes the beginning of battles and cuts
 
 Moves the printing cursor to location `(x, y)`. `y` is measured in text-height rows of 16 pixels from the top of the window. `x` is measured in pixels from the left edge of the window, provided the value of RAM address `$5E71` is nonzero, otherwise it is in tiles. The tile mode is off for most text printing, but is turned on in some menus such as the status screen.
 
+***
 ### `window_clear` - Clear text in current window
 
 | CCS            | MSG      | Control code |
@@ -546,6 +579,7 @@ Moves the printing cursor to location `(x, y)`. `y` is measured in text-height r
 
 Clears all text from the current window and moves the printing cursor to the top-left.
 
+***
 ### `compare_register` - Compare register to value
 
 | CCS                                                                                                             | MSG                   | Control code           |
@@ -563,6 +597,7 @@ Clears all text from the current window and moves the printing cursor to the top
 
 Compares the value `num` to a register. The argument `register` defines which to compare to: 0 for result, 1 for argument, and 2 for counter. CCScript also offers aliases for these in the form of `compare_result(num)`, `compare_argument(num)`, and `compare_counter(num)`. As `num` is `long`, very large numbers can be compared with this command. This command returns 0 if `num` < register, 1 if `num` = register, and 2 if `num` > register.
 
+***
 ### `do_menu_in_window_nocancel` - Execute selection menu in window, not cancellable
 
 | CCS                              | MSG     | Control code |
@@ -581,6 +616,7 @@ Behaves similarly to [`do_menu`](#do_menu---execute-selection-menu), but first s
 
 This command is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `do_menu_in_window` - Execute selection menu in window
 
 | CCS                              | MSG                  | Control code |
@@ -597,6 +633,7 @@ This command is unused in the vanilla game, so the MSG format equivalent is unkn
 
 Behaves similarly to [`do_menu`](#do_menu---execute-selection-menu), but first switches to the window of ID `id`. This window should be open before using this command.
 
+***
 ### `open_wallet` - Open wallet window
 
 | CCS                            | MSG             | Control code |
@@ -605,6 +642,7 @@ Behaves similarly to [`do_menu`](#do_menu---execute-selection-menu), but first s
 
 Opens the wallet window and displays the cash on hand in it. This does not move focus into that window. The value displayed in the window will not be updated in real-time, but using this command when it is already open will refresh the value. CCScript offers `show_wallet` as an alias to this command.
 
+***
 ### `show_status` - Show player character status
 
 | CCS                 | MSG       | Control code  |
@@ -621,6 +659,7 @@ The final byte of the control code should always be `01`. This appears to be rem
 
 This command is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `load_str` - Load string for menu
 
 | CCS             | MSG     | Control code   |
@@ -633,6 +672,7 @@ This command is unused in the vanilla game, so the MSG format equivalent is unkn
 
 Prepares a string for use in a menu. The string should not contain any other commands, only text. In the MSG format, text strings are placed between angle brackets to use this command.
 
+***
 ### `load_str_callonhover` - Load string for menu with hover callback
 
 | CCS                                   | MSG     | Control code               |
@@ -650,6 +690,7 @@ This command is unused in the vanilla game, so the MSG format equivalent is unkn
 
 When writing a hover callback, the callback must return focus to the window with the menu. The easiest way to do this is to use [`back_up_text_rendering_state`](#back_up_text_rendering_state---back-up-the-current-windows-text-rendering-state) at the beginning of the callback; the [`eob`](#eob---end-of-block) will handle returning the focus.
 
+***
 ### `unload_strings` - Unload all menu strings
 
 | CCS              | MSG          | Control code |
@@ -658,6 +699,7 @@ When writing a hover callback, the callback must return focus to the window with
 
 Clears all loaded menu strings. This happens automatically upon executing a menu, except when using [`do_menu_nounload_nocancel`](#do_menu_nounload_nocancel---execute-selection-menu-without-clearing-loaded-strings-not-cancellable) and [`do_menu_nounload`](#do_menu_nounload---execute-selection-menu-without-clearing-loaded-strings).
 
+***
 ### `inflict_status` - Inflict character with status effect
 
 | CCS                                                                      | MSG                                 | Control code     |
@@ -672,6 +714,7 @@ Clears all loaded menu strings. This happens automatically upon executing a menu
 
 Inflicts a player character with a status effect. CCScript offers an alias for this command which combines the `group` and `status` into a single `short`.
 
+***
 ### `get_char_at_pos` - Get player character at party position
 
 | CCS                         | MSG                           | Control code |
@@ -688,6 +731,7 @@ Inflicts a player character with a status effect. CCScript offers an alias for t
 
 Gets the ID of a player character based on their current position in the party. For example, if Ness is dead and Paula has become the party leader, `get_char_at_pos(1)` will return `2`.
 
+***
 ### `get_name_letter` - Get a single letter from a character's name
 
 | CCS                     | MSG                      | Control code |
@@ -705,6 +749,7 @@ Gets the ID of a player character based on their current position in the party. 
 
 Gets a single letter from a player character's name, based on the counter register. This can be printed with [`letter`](#letter---print-single-character) after using [`rtoarg`](#rtoarg---copy-result-register-to-argument-register) or [`swap`](#swap---swap-values-of-result-and-argument-registers). Combine with a simple loop to do things like how Giygas brokenly says Ness's name.
 
+***
 ### `get_next_storage_item` - Get Escargo Express carrier item and increment counter register
 
 | CCS                     | MSG            | Control code |
@@ -722,6 +767,7 @@ Gets a single letter from a player character's name, based on the counter regist
 
 Gets the item in Escargo Express carrier storage based on the value of the counter register. If there is no item, it returns 0. Also, the counter register is incremented by one when using this command.
 
+***
 ### `get_status` - Get party member status in group
 
 | CCS                       | MSG                         | Control code  |
@@ -739,6 +785,7 @@ Gets the item in Escargo Express carrier storage based on the value of the count
 
 Gets the status in status group `group` that a player character is currently inflicted with. If they are not suffering from any status in the group, it will return 0. Only returns the status, not the group.
 
+***
 ### `get_levelup_exp` - Get player character experience to level up
 
 | CCS                     | MSG                    | Control code |
@@ -755,6 +802,7 @@ Gets the status in status group `group` that a player character is currently inf
 
 Gets the amount of experience needed to reach the next level for player character `char`. Use [`number`](#number---print-number) to print it. This is used when calling Dad over the phone.
 
+***
 ### `get_inventory_item` - Get item from inventory slot
 
 | CCS                              | MSG                             | Control code  |
@@ -772,6 +820,7 @@ Gets the amount of experience needed to reach the next level for player characte
 
 Gets the ID of an item in index `slot` of player character `char`'s inventory. If there is no item in that slot, 0 will be returned.
 
+***
 ### `get_storage_item` - Get Escargo Express inventory item
 
 | CCS                      | MSG                      | Control code |
@@ -788,6 +837,7 @@ Gets the ID of an item in index `slot` of player character `char`'s inventory. I
 
 Gets the item in Escargo Express inventory at index `slot`. If there is no item in that slot, it returns 0.
 
+***
 ### `count_loaded_strings` - Get amount of loaded strings in a window
 
 | CCS                         | MSG                  | Control code |
@@ -804,6 +854,7 @@ Gets the item in Escargo Express inventory at index `slot`. If there is no item 
 
 Gets the amount of strings loaded by [`load_str`](#load_str---load-string-for-menu) or [`load_str_callonhover`](#load_str_callonhover---load-string-for-menu-with-hover-callback) in window ID `win`. If `win` is 0, then the currently-focused window will be used instead.
 
+***
 ### `queue_item` - Queue item for Escargo Express pickup
 
 | CCS                      | MSG                            | Control code  |
@@ -817,6 +868,7 @@ Gets the amount of strings loaded by [`load_str`](#load_str---load-string-for-me
 
 Removes an item from player character `char`'s inventory at slot `slot` and adds it to Escargo Express carrier storage. If `char` is -1, Escargo Express inventory will be used instead. Up to three items can be queued at a time - adding any more will result in the item being lost.
 
+***
 ### `get_queued_item` - Get information about queued Escargo Express carrier item
 
 | CCS                                                     | MSG                               | Control code  |
@@ -837,6 +889,7 @@ Gets information about an item queued in Escargo Express carrier storage at inde
 
 The second byte of the control code, if nonzero, will free the spot in the queue. CCScript does not expose this byte - use `remove_queued_item` instead.
 
+***
 ### `get_delta` - Get delta of last change
 
 | CCS         | MSG           | Control code |
@@ -849,6 +902,7 @@ The second byte of the control code, if nonzero, will free the spot in the queue
 
 Returns the delta of the last stat-changing effect. This includes things like dealing damage, healing, and even stat increases at level-up. There is also a shorthand way to print this: the [`delta`](#delta---print-delta-of-last-change) command.
 
+***
 ### `get_action_arg` - Get argument of last battle action
 
 | CCS              | MSG            | Control code |
@@ -861,6 +915,7 @@ Returns the delta of the last stat-changing effect. This includes things like de
 
 Returns the argument of the most recently-used battle action.
 
+***
 ### `get_party_size` - Get size of party
 
 | CCS              | MSG              | Control code |
@@ -873,6 +928,7 @@ Returns the argument of the most recently-used battle action.
 
 Returns the current size of the party, ie, the amount of characters in it.
 
+***
 ### `get_food_type` - Get category of food item
 
 | CCS                   | MSG                    | Control code |
@@ -897,6 +953,7 @@ Gets the category of food-type item `item`. The result may not be useful if the 
 | 3     | `FOODTYPE_CONDIMENT` | Items that can be sprinkled over others to enhance the flavour and effect. |
 
 
+***
 ### `get_dir_from_char` - Get direction from character to object
 
 | CCS                                     | MSG                                   | Control code     |
@@ -915,6 +972,7 @@ Gets the category of food-type item `item`. The result may not be useful if the 
 
 Find the direction from player character `char` to an object. The `to_type` determines what kind of object will be searched for. The `obj` is the ID of the object, with respect to what type it is. Undefined behaviour if either the source or target cannot be found.
 
+***
 ### `get_dir_from_npc` - Get direction from NPC to object
 
 | CCS                                   | MSG                                | Control code     |
@@ -933,6 +991,7 @@ Find the direction from player character `char` to an object. The `to_type` dete
 
 Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-character-to-object), but searches from an NPC of ID `npc` instead. Undefined behaviour if either the source or target cannot be found.
 
+***
 ### `get_dir_from_sprite` - Get direction from generated sprite to object
 
 | CCS                                         | MSG                                       | Control code     |
@@ -951,6 +1010,7 @@ Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-charact
 
 Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-character-to-object), but searches from a sprite of ID `sprite` instead. Undefined behaviour if either the source or target cannot be found.
 
+***
 ### `find_condiment` - Get first condiment, if applicable
 
 | CCS                    | MSG                | Control code |
@@ -967,6 +1027,7 @@ Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-charact
 
 This command is intended to be used during a player's battle action. Given an item of ID `item`, searches that player's inventory for the first condiment. If the item is not a food item or there are no condiments in the player's inventory, 0 will be returned. This is used to print the name of the condiment to be used, not to apply its effect. If this is used outside of battle, the resuly may not be useful.
 
+***
 ### `set_respawn_point` - Set respawn point to current location
 
 | CCS                           | MSG                           | Control code |
@@ -979,6 +1040,7 @@ This command is intended to be used during a player's battle action. Given an it
 
 Sets the respawn point that the player will return to after a game over to the current location. `teleport` is the ID of a PSI Teleport destination, but goes unused, as the current location will be used instead. The argument is a remnant of the scrapped Teleport Box item.
 
+***
 ### `get_stat` - Get statistic
 
 | CCS              | MSG       | Control code |
@@ -1091,6 +1153,7 @@ Gets the value of a statistic, or if the statistic is text, the three-byte point
 94. Poo's base guts
 95. Poo's base luck
 
+***
 ### `get_stat_letter` - Get one letter of text-based stat
 
 | CCS                     | MSG                   | Control code |
@@ -1108,6 +1171,7 @@ Gets the value of a statistic, or if the statistic is text, the three-byte point
 
 For text-based stats like player names, get a singular letter based on the counter register. Stat IDs can be found at [`get_stat`](#get_stat---get-statistic). Place it in a loop with the counter register to print the entire stat. For most non-text-based stats, the result will not be useful.
 
+***
 ### `select_char_nocancel` - Execute player character selection menu, not cancellable
 
 | CCS                                          | MSG       | Control code                                               |
@@ -1134,6 +1198,7 @@ When writing a hover callback in `mode` 1, the callback must return focus to the
 
 This is unused within the vanilla game, so the MSG equivalent is unknown.
 
+***
 ### `select_char` - Execute player character selection menu
 
 | CCS                                          | MSG                             | Control code                                               |
@@ -1154,6 +1219,7 @@ This is unused within the vanilla game, so the MSG equivalent is unknown.
 
 Similar to [`select_char_nocancel`](#select_char_nocancel---execute-player-character-selection-menu-not-cancellable), but the menu can be cancelled with the B button, which will return 0.
 
+***
 ### `do_menu_nocancel` - Execute selection menu, not cancellable
 
 | CCS                | MSG       | Control code |
@@ -1167,6 +1233,7 @@ Similar to [`select_char_nocancel`](#select_char_nocancel---execute-player-chara
 Similar to [`do_menu`](#do_menu---execute-selection-menu), but the player cannot cancel by pressing the B button.
 This is unused in the vanilla game, so the MSG format equivalent is unknown
 
+***
 ### `show_inventory` - Show player character's inventory
 
 | CCS                            | MSG                               | Control code  |
@@ -1180,6 +1247,7 @@ This is unused in the vanilla game, so the MSG format equivalent is unknown
 
 Creates window of ID `window` and then displays the player character `char`'s inventory in it. If the currently-focused window is window 1, it will first be closed. This is used in the vanilla game as a callback for menus to display player inventories while selecting a character.
 
+***
 ### `show_shop` - Open shop menu and make selection
 
 | CCS             | MSG                  | Control code |
@@ -1196,6 +1264,7 @@ Creates window of ID `window` and then displays the player character `char`'s in
 
 Clears the current window, displays a shop menu, and allows the player to make a selection of an item to purchase. The shop ID is an entry in CoilSnake's `store_table.yml`. It returns the ID of the item chosen to purchase or 0 if the player pressed B.
 
+***
 ### `show_storage_items` - Open Escargo Express storage menu
 
 | CCS                  | MSG                | Control code |
@@ -1208,6 +1277,7 @@ Clears the current window, displays a shop menu, and allows the player to make a
 
 Opens the Escargo Express storage inventory and allows the player to make a selection of an item to withdraw. It returns the slot of the item chosen to withdraw or 0 if the player pressed B. Acts strangely if there are no items in Escargo Express storage.
 
+***
 ### `do_menu_nounload_nocancel` - Execute selection menu without clearing loaded strings, not cancellable
 
 | CCS                         | MSG       | Control code |
@@ -1221,6 +1291,7 @@ Opens the Escargo Express storage inventory and allows the player to make a sele
 Similar to [`do_menu_nocancel`](#do_menu_nocancel---execute-selection-menu-not-cancellable), but it doesn't automatically clear the strings loaded with [`load_str`](#load_str---load-string-for-menu) and [`load_str_callonhover`](#load_str_callonhover---load-string-for-menu-with-hover-callback), so they can be reused in a later menu.
 This goes unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `do_menu_nounload` - Execute selection menu without clearing loaded strings
 
 | CCS                | MSG       | Control code |
@@ -1233,6 +1304,7 @@ This goes unused in the vanilla game, so the MSG format equivalent is unknown.
 
 Similar to [`do_menu_nounload_nocancel`](#do_menu_nounload_nocancel---execute-selection-menu-without-clearing-loaded-strings-not-cancellable), but the menu can be cancelled by pressing B.
 
+***
 ### `phone_call` - Make phone call
 
 | CCS          | MSG                | Control code |
@@ -1245,6 +1317,7 @@ Similar to [`do_menu_nounload_nocancel`](#do_menu_nounload_nocancel---execute-se
 
 Opens the phone menu and allows the player to make a phone call. If the player selects a number to call, its script (as defined in CoilSnake's `telephone_contacts_table.yml`) will be [`call`](#call---call-text-subroutine)ed. Additionally, the result register will be set to the ID (entry number in that table) of the number called, or 0 if the player pressed B to cancel.
 
+***
 ### `do_teleport_locations_menu` - Select PSI Teleport destination
 
 | CCS                          | MSG       | Control code |
@@ -1257,6 +1330,7 @@ Opens the phone menu and allows the player to make a phone call. If the player s
 
 Opens the PSI Teleport destination menu and allows the player to select a destination. The ID (in CoilSnake's `psi_teleport_dest_table.yml`) will be returned, or 0 if the player pressed B to cancel. This is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `store_registers` - Back up registers locally
 
 | CCS               | MSG           | Control code |
@@ -1271,6 +1345,7 @@ Opens the PSI Teleport destination menu and allows the player to select a destin
 
 The value of the result, argument, and counter registers are copied to the current window's local backup. They can be restored with [`load_registers`](#load_registers---restore-registers-from-local-backup).
 
+***
 ### `load_registers` - Restore registers from local backup
 
 | CCS              | MSG           | Control code |
@@ -1285,6 +1360,7 @@ The value of the result, argument, and counter registers are copied to the curre
 
 The value of the result, argument, and counter registers are restored from the local backup created by [`store_registers`](#store_registers---back-up-registers-locally).
 
+***
 ### `goto_if_false` - Go to if result register is 0
 
 | CCS                     | MSG                   | Control code        |
@@ -1298,6 +1374,7 @@ The value of the result, argument, and counter registers are restored from the l
 
 Checks the value of the result register and moves text parsing to the location of `target` if it is 0.
 
+***
 ### `goto_if_true` - Go to if result register is not 0
 
 | CCS                    | MSG                  | Control code        |
@@ -1311,6 +1388,7 @@ Checks the value of the result register and moves text parsing to the location o
 
 Checks the value of the result register and moves text parsing to the location of `target` if it not zero.
 
+***
 ### `swap` - Swap values of result and argument registers
 
 | CCS    | MSG       | Control code |
@@ -1324,6 +1402,7 @@ Checks the value of the result register and moves text parsing to the location o
 
 Transfers the values of the result and argument register between each other, such that no data is overwritten.
 
+***
 ### `store_registers_global` - Back up registers globally
 
 | CCS                      | MSG                  | Control code |
@@ -1338,6 +1417,7 @@ Transfers the values of the result and argument register between each other, suc
 
 The value of the result, argument, and counter registers are copied to the global backup. They can be restored with [`load_registers_global`](#load_registers_global---restore-registers-from-global-backup). The global backup can be accessed by any window. Note that the counter register's global backup is only 8 bits wide.
 
+***
 ### `load_registers_global` - Restore registers from global backup
 
 | CCS                     | MSG                  | Control code |
@@ -1352,6 +1432,7 @@ The value of the result, argument, and counter registers are copied to the globa
 
 The value of the result, argument, and counter registers are restored from the global backup created by [`store_registers_global`](#store_registers_global---back-up-registers-globally). The global backup can be accessed by any window.
 
+***
 ### `text_color` - Set text colour
 
 | CCS               | MSG       | Control code |
@@ -1377,6 +1458,7 @@ Changes the colour of text. More specifically, changes text to use a different p
 
 Using colours outside of this range causes graphical corruption of the printed text. This command goes unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `stat` - Print statistic
 
 | CCS          | MSG              | Control code |
@@ -1389,6 +1471,7 @@ Using colours outside of this range causes graphical corruption of the printed t
 
 Prints the statistic `stat`. Stat listings can be found under [`get_stat`](#get_stat---get-statistic).
 
+***
 ### `name` - Print character name
 
 | CCS          | MSG               | Control code |
@@ -1401,6 +1484,7 @@ Prints the statistic `stat`. Stat listings can be found under [`get_stat`](#get_
 
 Prints the name of the party member `char`. Uniquely, setting `char` to -1 causes the value of the result register local backup to be used.
 
+***
 ### `letter` - Print single character
 
 | CCS                 | MSG                    | Control code |
@@ -1413,6 +1497,7 @@ Prints the name of the party member `char`. Uniquely, setting `char` to -1 cause
 
 Prints a singular character. Not very useful with a static argument, but when setting `character` to 0, the argument register is read from instead, which is useful for commands such as [`get_name_letter`](#get_name_letter---get-a-single-letter-from-a-characters-name).
 
+***
 ### `open_hp` - Display HP/PP cards
 
 | CCS         | MSG         | Control code |
@@ -1421,6 +1506,7 @@ Prints a singular character. Not very useful with a static argument, but when se
 
 Displays the HP/PP cards of the current party. Unlike [`open_wallet`](#open_wallet---open-wallet-window), they update in real-time as the values are changed.
 
+***
 ### `itemname` - Print item name
 
 | CCS              | MSG                | Control code |
@@ -1433,6 +1519,7 @@ Displays the HP/PP cards of the current party. Unlike [`open_wallet`](#open_wall
 
 Prints the name of item of ID `item`.
 
+***
 ### `teleportname` - Print PSI Teleport destination name
 
 | CCS                  | MSG       | Control code |
@@ -1445,6 +1532,7 @@ Prints the name of item of ID `item`.
 
 Prints the name of PSI Teleport destination of ID `dest`. This is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `print_strings_horizontal` - Display loaded strings horizontally
 
 | CCS                               | MSG                | Control code |
@@ -1457,6 +1545,7 @@ Prints the name of PSI Teleport destination of ID `dest`. This is unused in the 
 
 Prints strings loaded with [`load_str`](#load_str---load-string-for-menu) and [`load_str_callonhover`](#load_str_callonhover---load-string-for-menu-with-hover-callback) horizontally in the current window, automatically spacing them out. `count` is the amount of strings to display. This usually precedes menu commands, but can also be used just to display text. `count` should match the amount of strings that were loaded, otherwise strange issues will occur.
 
+***
 ### `gfx_text` - Print special text graphics
 
 | CCS                                    | MSG           | Control code |
@@ -1471,6 +1560,7 @@ Prints one of the special text graphics. Pass a value of 1 for "SMAAAASH!!" or p
 
 CCScript also offers two self-explanatory aliases for this command: `smash` and `youwon`, both of which automatically add two spaces afterwards for some reason.
 
+***
 ### `set_num_padding` - Set number padding
 
 | CCS                     | MSG       | Control code |
@@ -1485,6 +1575,7 @@ Configures number padding for the current window. If the most significant bit of
 
 This command goes unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `number` - Print number
 
 | CCS         | MSG           | Control code        |
@@ -1497,6 +1588,7 @@ This command goes unused in the vanilla game, so the MSG format equivalent is un
 
 Prints the number `n`  in decimal or the value in the argument register if `n` is zero.
 
+***
 ### `money` - Print number as money
 
 | CCS        | MSG       | Control code        |
@@ -1511,6 +1603,7 @@ Prints the number `n` in decimal or the value in the argument register if `n` is
 
 This command is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `print_strings_vertical` - Display loaded strings in columns
 
 | CCS                               | MSG                   | Control code |
@@ -1523,6 +1616,7 @@ This command is unused in the vanilla game, so the MSG format equivalent is unkn
 
 Similar to [`print_strings_horizontal`](#print_strings_horizontal---display-loaded-strings-horizontally), but instead of printing strings in one row, allows them to be laid out across several rows. The amount of columns is specified by `columns`, and cells are populated left to right, top to bottom.
 
+***
 ### `user` - Print user of action
 
 | CCS    | MSG            | Control code |
@@ -1531,6 +1625,7 @@ Similar to [`print_strings_horizontal`](#print_strings_horizontal---display-load
 
 Prints the name of the last user of an item, attack, PSI ability, guard, etc. Commonly used in battle action and item usage text.
 
+***
 ### `target` - Print target of action
 
 | CCS      | MSG            | Control code |
@@ -1539,6 +1634,7 @@ Prints the name of the last user of an item, attack, PSI ability, guard, etc. Co
 
 Prints the name of the last target of an item, attack, PSI ability, etc. Commonly used in battle action and item usage text.
 
+***
 ### `delta` - Print delta of last change
 
 | CCS     | MSG           | Control code |
@@ -1547,6 +1643,7 @@ Prints the name of the last target of an item, attack, PSI ability, etc. Commonl
 
 Prints the delta of the last stat-changing effect. See [`get_delta`](#get_delta---get-delta-of-last-change) for more information.
 
+***
 ### `zwsp_before_letter` - Insert new line if letter would cause overflow
 
 | CCS                     | MSG       | Control code |
@@ -1563,6 +1660,7 @@ Checks the width of letter `n`, and if printing it would cause the text cursor t
 
 While this command is used in the final game, it is not present in the localisation prototype, so the MSG format equivalent is unknown. In older versions of stdext, the command was `zwsp` and the argument was hardcoded to be 0.
 
+***
 ### `print_party_m2` - Print short party description (MOTHER 2 only)
 
 | CCS              | MSG             | Control code |
@@ -1573,6 +1671,7 @@ This command only exists in MOTHER 2. The EarthBound command that exists as the 
 
 Prints a short description of the party. If the party only has one alive character, it will print their name. If it has more characters, it will print the leader's name + たち (tachi), which is something like "-'s group". In EarthBound, this functionality is achieved entirely through script.
 
+***
 ### `psiname` - Print PSI ability name
 
 | CCS           | MSG            | Control code |
@@ -1585,6 +1684,7 @@ Prints a short description of the party. If the party only has one alive charact
 
 Prints the name of a PSI power. The ID of each PSI ability is from CoilSnake's `psi_ability_table.yml`.
 
+***
 ### `battle_animation` - Play battle animation
 
 | CCS                               | MSG                     | Control code  |
@@ -1658,6 +1758,7 @@ Animations are as follows:
 53. Blue shield, enveloping party - PSI Shield β/Ω
 54. Giygas's attack (expanding pink circle, directed at party)
 
+***
 ### `get_user_info` - Get information about action user
 
 | CCS                                                                       | MSG                | Control code |
@@ -1676,6 +1777,7 @@ Gets info about the actor who did the last action and their group, such as attac
 
 CCScript offers aliases for calling this command with the argument pre-filled, as `get_user_gender` and `get_user_and_cohort_count` for 1 and 2 respectively.
 
+***
 ### `get_target_info` - Get information about action target
 
 | CCS                     | MSG                 | Control code |
@@ -1692,6 +1794,7 @@ CCScript offers aliases for calling this command with the argument pre-filled, a
 
 Similar to [`get_user_info`](#get_user_info---get-information-about-action-user), except the information is about the target of the action and their group instead of the user of the action and their group.
 
+***
 ### `give` - Add item to player inventory
 
 | CCS                | MSG                    | Control code  |
@@ -1709,6 +1812,7 @@ Similar to [`get_user_info`](#get_user_info---get-information-about-action-user)
 
 Adds an item to a player character's inventory and returns the ID of the character who received the item. By passing -1 for `char`, the item will be added to the first available inventory slot, working through the current party. In either case, if there is no available inventory space, nothing will happen and 0 will be returned.
 
+***
 ### `take` - Remove item from player inventory
 
 | CCS                | MSG                     | Control code  |
@@ -1722,6 +1826,7 @@ Adds an item to a player character's inventory and returns the ID of the charact
 
 Removes an item from a player character's inventory based on an item ID. By passing -1 for `char`, the first occurrence of the item will be found in all current party members' inventories. In either case, if the item is not found, nothing will happen.
 
+***
 ### `arg_item_type_is_not` - Compare type of item in argument register
 
 | CCS                                                      | MSG                   | Control code |
@@ -1746,6 +1851,7 @@ Compares the type of the item ID stored in the argument register. Values for `ty
 
 CCScript offers `arg_item_type_is(type)`  as an alias for this command which inverts the result using the `not` keyword.
 
+***
 ### `get_item_receiver` - Check for open inventory slot
 
 | CCS                                                          | MSG                  | Control code |
@@ -1764,6 +1870,7 @@ Checks the player character `char`'s inventory for any open slot. If -1 is passe
 
 CCScript also offers `notfull(char)` as a functionally identical alias and `full(char)` which inverts the result using the `not` keyword.
 
+***
 ### `hasequipped` - Check if player has item equipped
 
 | CCS                       | MSG                    | Control code  |
@@ -1781,6 +1888,7 @@ CCScript also offers `notfull(char)` as a functionally identical alias and `full
 
 Checks if the player character `char` has the item of ID `item` equipped in any of their four equipment slots. Returns 0 if the item is not equipped, 1 otherwise.
 
+***
 ### `hasitem` - Check if item in inventory
 
 | CCS                   | MSG                   | Control code  |
@@ -1798,6 +1906,7 @@ Checks if the player character `char` has the item of ID `item` equipped in any 
 
 Checks if the player character `char` has the item of ID `item` in their inventory. If `char` is -1, then the inventories of all current party members will be searched. If the item is found, then the result register will be set to the ID of the character who has the item. If the item is not found, then the result register will be set to 0.
 
+***
 ### `deposit` - Add money to ATM balance
 
 | CCS            | MSG                        | Control code        |
@@ -1810,6 +1919,7 @@ Checks if the player character `char` has the item of ID `item` in their invento
 
 Adds $`amt` to the ATM balance. Please note that this does not remove the money from the wallet; [`takemoney`](#takemoney---remove-money-from-wallet) must be used to accomplish that. Also, the ATM balance will silently cap at $9,999,999.
 
+***
 ### `withdraw` - Remove money from ATM balance
 
 | CCS             | MSG                     | Control code        |
@@ -1826,6 +1936,7 @@ Adds $`amt` to the ATM balance. Please note that this does not remove the money 
 
 Removes $`amt` from the ATM balance. Please note that this does not add the money to the wallet; [`givemoney`](#givemoney---add-money-to-wallet) must be used to accomplish that. If the amount of money to withdraw is greater than `amt`, no money will be subtracted. Sets the result register to the same as `amt`.
 
+***
 ### `givemoney` - Add money to wallet
 
 | CCS              | MSG             | Control code  |
@@ -1842,6 +1953,7 @@ Removes $`amt` from the ATM balance. Please note that this does not add the mone
 
 Adds $`amt` to the wallet. The amount of cash in the wallet will silently cap at $99,999.
 
+***
 ### `takemoney` - Remove money from wallet
 
 | CCS              | MSG              | Control code  |
@@ -1858,6 +1970,7 @@ Adds $`amt` to the wallet. The amount of cash in the wallet will silently cap at
 
 Attempts to remove $`amt` from the wallet. If the amount of money to take is more than is in the wallet, then the result register will be set to 0. If successful, it will be set to 1.
 
+***
 ### `get_buying_price` - Get purchase price of item
 
 | CCS                      | MSG                       | Control code |
@@ -1874,6 +1987,7 @@ Attempts to remove $`amt` from the wallet. If the amount of money to take is mor
 
 Gets the purchase price of an item (ie. the price you need to pay to buy it from a shop).
 
+***
 ### `get_selling_price` - Get selling price of item
 
 | CCS                       | MSG                       | Control code |
@@ -1890,6 +2004,7 @@ Gets the purchase price of an item (ie. the price you need to pay to buy it from
 
 Gets the selling price of an item (ie. the money you receive when selling the item to a shop). This value is equal to half of the purchase price. Generally, items with a price of zero are treated as unsellable, and this is checked through text script.
 
+***
 ### `check_impediment_for_storing` - Check if item can currently be stored with Escargo Express
 
 | CCS                                        | MSG                    | Control code |
@@ -1916,6 +2031,7 @@ Checks if the item in `slot` of `char`'s inventory can be put into Escargo Expre
 
 Therefore, the item should only be added to storage if the return value is zero.
 
+***
 ### `character_has_status` - Check for status effect
 
 | CCS                                         | MSG                               | Control code     |
@@ -1934,6 +2050,7 @@ Therefore, the item should only be added to storage if the return value is zero.
 
 Checks if a player character has a status effect. Status effects are sorted into groups, where only one status effect in that group may be active at once. Returns 1 if the character has that status, or 0 if they do not.
 
+***
 ### `give_and_return_location` - Add item, return information about receiver
 
 | CCS                                    | MSG                           | Control code  |
@@ -1952,6 +2069,7 @@ Checks if a player character has a status effect. Status effects are sorted into
 
 Similar to [`give`](#give---add-item-to-player-inventory), but the slot that the item was added to is additionally returned in the argument register. Since slots index from 1 in text script, this doubles as the amount of items present in their inventory.
 
+***
 ### `take_from_location` - Remove item based on slot
 
 | CCS                              | MSG                            | Control code  |
@@ -1970,6 +2088,7 @@ Similar to [`give`](#give---add-item-to-player-inventory), but the slot that the
 
 Similar to [`take`](#take---remove-item-from-player-inventory), but removes an item based on slot instead of item ID. Additionally, the character and the ID of the item that was removed are returned in the argument register.
 
+***
 ### `item_at_location_is_equipped` - Check if item in slot is equipped
 
 | CCS                                        | MSG     | Control code  |
@@ -1989,6 +2108,7 @@ Checks if the item at `slot` in `char`'s inventory is equipped. Returns 1 if it 
 
 This command is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `can_equip_item_at_location` - Check if item in slot is able to be equipped
 
 | CCS                                      | MSG                                 | Control code  |
@@ -2006,6 +2126,7 @@ This command is unused in the vanilla game, so the MSG format equivalent is unkn
 
 Checks if the item at `slot` in `char`'s inventory is able to be equipped by that character. This takes into account if that character specifically is able to equip the item - for instance, Ness cannot equip Jeff's blasters. Returns 1 if the item may be equipped, 0 otherwise.
 
+***
 ### `take_from_location_and_store` - Take item and store with Escargo Express
 
 | CCS                                        | MSG                           | Control code  |
@@ -2019,6 +2140,7 @@ Checks if the item at `slot` in `char`'s inventory is able to be equipped by tha
 
 Removes the item at `slot` in `char`'s inventory and adds it to Escargo Express storage.
 
+***
 ### `give_and_unstore_item` - Give item and remove from Escargo Express
 
 | CCS                                 | MSG                            | Control code  |
@@ -2037,6 +2159,7 @@ Removes the item at `slot` in `char`'s inventory and adds it to Escargo Express 
 
 Removes the item at `slot` in Escargo Express storage and adds it to player character `char`'s inventory. If there is no inventory space to receive the item, the item will simply vanish from Escargot, and the result register will be set to 0.
 
+***
 ### `cannot_take_money` - Check if value exceeds wallet balance
 
 | CCS                                         | MSG             | Control code        |
@@ -2055,6 +2178,7 @@ Checks if `amt` is greater than the amount of money currently in the wallet.
 
 CCScript offers an alias for this command which inverts the result with the `not` keyword: `hasmoney`. The functionality then becomes "check if player has at least $`amt`".
 
+***
 ### `get_party_size_times` - Multiply value by party size
 
 | CCS                       | MSG                     | Control code  |
@@ -2071,6 +2195,7 @@ CCScript offers an alias for this command which inverts the result with the `not
 
 Returns value `n` multiplied by the current size of the party. This is often used to calculate bus fares and hotel stay prices, as they depend on the amount of characters in the party.
 
+***
 ### `cannot_withdraw` - Check if value exceeds ATM balance
 
 | CCS                    | MSG                  | Control code        |
@@ -2087,6 +2212,7 @@ Returns value `n` multiplied by the current size of the party. This is often use
 
 Checks if `amt` is greater than the amount of money currently in the ATM. CCScript does not offer an alias to invert this command, but the `not` keyword can be used.
 
+***
 ### `store_item` - Add item to Escargo Express storage
 
 | CCS                | MSG               | Control code |
@@ -2099,6 +2225,7 @@ Checks if `amt` is greater than the amount of money currently in the ATM. CCScri
 
 Adds item of ID `item` to Escargo Express storage. This command does not remove the item from any player's inventory. For example, this is used if Buzz Buzz tries to give you the Sound Stone while your inventory is full: it is added to Escargo Express instead. If there is no space left in Escargo, the command does nothing.
 
+***
 ### `party_size_smaller_than` - Check if size of party is smaller than value
 
 | CCS                             | MSG               | Control code |
@@ -2115,6 +2242,7 @@ Adds item of ID `item` to Escargo Express storage. This command does not remove 
 
 Checks if the current size of the party is smaller than `size`. If the size of the party is greater than or equal to `size`, then 0 is returned, otherwise 1.
 
+***
 ### `user_and_target_names_identical` - Check if action user and target are the same
 
 | CCS                               | MSG         | Control code |
@@ -2127,6 +2255,7 @@ Checks if the current size of the party is smaller than `size`. If the size of t
 
 Returns true if the current action's user and target are the same. This is useful for things like item usage text: If the character eats a food item, then it would make the most sense to say "[character] ate the [item]", but if it is used on somebody else, then it would make the most sense to say "[character a] took the [item] and [character b] ate it." Specifically, the game compares the *names* of the user and target, so if two characters have the same name then this may return true even if they are different battlers.
 
+***
 ### `random` - Get random number between zero and value
 
 | CCS           | MSG          | Control code |
@@ -2143,6 +2272,7 @@ Returns true if the current action's user and target are the same. This is usefu
 
 Returns a random value modulated by `max`. In other words, `max` is the exclusive maximum of the range.
 
+***
 ### `can_use_exit_mouse` - Check if the Exit Mouse can be used
 
 | CCS                  | MSG            | Control code |
@@ -2155,6 +2285,7 @@ Returns a random value modulated by `max`. In other words, `max` is the exclusiv
 
 Checks if the Exit Mouse can be used in the sector the player is currently in. This can also be used to approximate if the player is in a dungeon, as the MSG format name implies.
 
+***
 ### `get_equippable_item_type` - Get type of equippable item
 
 | CCS                              | MSG                   | Control code |
@@ -2178,6 +2309,7 @@ Checks if equippable item of ID `item` is offensive (weapon) or defensive (body,
 | 2     | `EQUIPPABLETYPE_DEFENSIVE` | Things equipped in the other slots |
 
 
+***
 ### `get_dad_deposit_money_base` - Get amount of money earned through battles
 
 | CCS                                                                                          | MSG                      | Control code |
@@ -2196,6 +2328,7 @@ Returns the amount of money earned through battles. If `reset2` is not 2, then t
 
 CCScript also offers two aliases for this command: `get_dad_deposit_money` and `clear_dad_deposit_money`. They function as passing 1 and 2 in `reset` respectively.
 
+***
 ### `heal_percent` - Increase HP by percentage of maximum HP
 
 | CCS                          | MSG                    | Control code  |
@@ -2209,6 +2342,7 @@ CCScript also offers two aliases for this command: `get_dad_deposit_money` and `
 
 Heals a character for `amount`% of their maximum HP. It follows the normal rolling HP rules - if the HP/PP windows are open, the heal will occur gradually, otherwise it will occur instantly.
 
+***
 ### `hurt_percent` - Decrease HP by percentage of maximum HP
 
 | CCS                          | MSG                      | Control code  |
@@ -2222,6 +2356,7 @@ Heals a character for `amount`% of their maximum HP. It follows the normal rolli
 
 Damages a character for `amount`% of their maximum HP. It follows the normal rolling HP rules (see [`heal_percent`](#heal_percent---increase-hp-by-percentage-of-maximum-hp)).
 
+***
 ### `heal` - Increase HP by value
 
 | CCS                  | MSG       | Control code  |
@@ -2237,6 +2372,7 @@ Heals a character for `amount` HP. It follows the normal rolling HP rules (see [
 
 This command is unused in the final game, so the MSG format equivalent is unknown.
 
+***
 ### `hurt` - Decrease HP by value
 
 | CCS                  | MSG       | Control code  |
@@ -2252,6 +2388,7 @@ Damages a character for `amount` HP. It follows the normal rolling HP rules (see
 
 This command is unused in the final game, so the MSG format equivalent is unknown.
 
+***
 ### `recoverpp_percent` - Increase PP by percentage of maximum PP
 
 | CCS                               | MSG                    | Control code  |
@@ -2265,6 +2402,7 @@ This command is unused in the final game, so the MSG format equivalent is unknow
 
 Recovers the PP of a character by `amount`% of their maximum PP.
 
+***
 ### `consumepp_percent` - Decrease PP by percentage of maximum PP
 
 | CCS                               | MSG                      | Control code  |
@@ -2278,6 +2416,7 @@ Recovers the PP of a character by `amount`% of their maximum PP.
 
 Reduces the PP of a character by `amount`% of their maximum PP.
 
+***
 ### `recoverpp` - Increase PP by value
 
 | CCS                       | MSG       | Control code  |
@@ -2293,6 +2432,7 @@ Increases a character's PP by `amount` points.
 
 This command is unused in the final game, so the MSG format equivalent is unknown.
 
+***
 ### `consumepp` - Decrease PP by value
 
 | CCS                       | MSG       | Control code  |
@@ -2308,6 +2448,7 @@ Reduces a character's PP by `amount` points.
 
 This command is unused in the final game, so the MSG format equivalent is unknown.
 
+***
 ### `change_level` - Set level of character
 
 | CCS                         | MSG                       | Control code  |
@@ -2321,6 +2462,7 @@ This command is unused in the final game, so the MSG format equivalent is unknow
 
 Changes a character's current level. Stats and known PSI abilities will be adjusted to match, but the after-battle level up script will not automatically occur. `level` can exceed 99, but graphical glitches may occur. Also, levels can be set to a lower value than they are currently, and stats will be changed accordingly.
 
+***
 ### `boost_experience` - Increase experience points of character
 
 | CCS                                                           | MSG                           | Control code           |
@@ -2337,6 +2479,7 @@ Increases the experience points of a character. If they are increased enough for
 > [!WARNING]
 > The CCScript command `boost_exp` is deprecated and should not be used. It mistakenly takes three bytes for `amount` instead of four, which causes major issues. Use `boost_experience` instead.
 
+***
 ### `boost_iq` - Increase IQ points of character
 
 | CCS                          | MSG                          | Control code           |
@@ -2350,6 +2493,7 @@ Increases the experience points of a character. If they are increased enough for
 
 Increases the IQ points of a character. If it is boosted beyond 255, it will be wrapped to 0. Therefore, adding signed (negative) numbers will work.
 
+***
 ### `boost_guts` - Increase Guts points of character
 
 | CCS                            | MSG                            | Control code           |
@@ -2363,6 +2507,7 @@ Increases the IQ points of a character. If it is boosted beyond 255, it will be 
 
 Increases the Guts points of a character. If it is boosted beyond 255, it will be wrapped to 0. Therefore, adding signed (negative) numbers will work.
 
+***
 ### `boost_speed` - Increase Speed points of character
 
 | CCS                             | MSG                             | Control code           |
@@ -2376,6 +2521,7 @@ Increases the Guts points of a character. If it is boosted beyond 255, it will b
 
 Increases the Speed points of a character. If it is boosted beyond 255, it will be wrapped to 0. Therefore, adding signed (negative) numbers will work.
 
+***
 ### `boost_vitality` - Increase Vitality points of character
 
 | CCS                                | MSG                             | Control code           |
@@ -2389,6 +2535,7 @@ Increases the Speed points of a character. If it is boosted beyond 255, it will 
 
 Increases the Vitality points of a character. If it is boosted beyond 255, it will be wrapped to 0. Therefore, adding signed (negative) numbers will work.
 
+***
 ### `boost_luck` - Increase Luck points of character
 
 | CCS                            | MSG                            | Control code           |
@@ -2402,6 +2549,7 @@ Increases the Vitality points of a character. If it is boosted beyond 255, it wi
 
 Increases the Luck points of a character. If it is boosted beyond 255, it will be wrapped to 0. Therefore, adding signed (negative) numbers will work.
 
+***
 ### `music` - Play  music track
 
 | CCS             | MSG             | Control code  |
@@ -2414,6 +2562,7 @@ Increases the Luck points of a character. If it is boosted beyond 255, it will b
 
 Plays a music track. IDs can be found using EBMusEd. If on the overworld, the music will return to normal when the player enters a new sector. The third byte is an unused argument that has no effect.
 
+***
 ### `stop_music` - Stop music track
 
 | CCS                          | MSG           | Control code |
@@ -2428,6 +2577,7 @@ Stops the current music track. If on the overworld, music will begin playing aga
 
 CCScript offers `music_stop` as an alias for this command. It was created earlier than `stop_music`. Both function identically, but `music_stop` sets the unused argument to 2 for an unknown reason. In the vanilla game, all instances of this command set the unused argument to 0.
 
+***
 ### `sound` - Play sound effect
 
 | CCS          | MSG        | Control code |
@@ -2572,6 +2722,7 @@ Plays the sound effect of ID `sfx`. Constants are provided, though many names ar
 | 128   | (No definition)     | Very short "blip"                                                                     |
 | 129   | (No definition)     | Like above but higher                                                                 |
 
+***
 ### `music_resume` - Play current sector's music
 
 | CCS            | MSG            | Control code |
@@ -2580,6 +2731,7 @@ Plays the sound effect of ID `sfx`. Constants are provided, though many names ar
 
 Plays the music dictated by the sector the player is currently in. Useful if the music has stopped or changed during a cutscene or similar event. Note that it is not a genuine pause/resume function - the music will start from the beginning.
 
+***
 ### `text_blips` - Change text-printing sound behaviour
 
 | CCS                                                                               | MSG                    | Control code |
@@ -2599,6 +2751,7 @@ Changes when a "blip" sound effect should be played when text is printing. As we
 | 3     | `TEXTBLIPS_OFF`     | Never play sound.                                                   | `text_blips_off`     |
 
 
+***
 ### `music_switching_off` - Prevent sectors changing music
 
 | CCS                   | MSG       | Control code |
@@ -2609,6 +2762,7 @@ After using and finishing script execution, walking into a new sector will not c
 
 This command is used in the final game, but cannot be found in the localisation script dump, so the MSG format equivalent is unknown.
 
+***
 ### `music_switching_on` - Allow sectors to change music
 
 | CCS                  | MSG       | Control code |
@@ -2619,6 +2773,7 @@ If [`music_switching_off`](#music_switching_off---prevent-sectors-changing-music
 
 This command is unused in the final game, so the MSG format equivalent is unknown.
 
+***
 ### `music_effect` - Apply effect to music
 
 | CCS                | MSG               | Control code |
@@ -2662,6 +2817,7 @@ Applies a special effect to the background music. Effects are as follows:
 | 27    | Set channel 7 volume to 90                         |
 | 28    | Set channel 7 volume to 40                         |
 
+***
 ### `party_add` - Add character to party
 
 | CCS               | MSG                | Control code |
@@ -2674,6 +2830,7 @@ Applies a special effect to the background music. Effects are as follows:
 
 Adds a character to the party. If the character is already present, nothing will happen. This doesn't automatically handle the fanfare and text.
 
+***
 ### `party_remove` - Remove character from party
 
 | CCS                  | MSG                | Control code |
@@ -2686,6 +2843,7 @@ Adds a character to the party. If the character is already present, nothing will
 
 Removes a character from the party. If the character is not present, nothing will happen. Take care never to remove all characters from the party.
 
+***
 ### `char_direction` - Make party member face direction
 
 | CCS                         | MSG                          | Control code  |
@@ -2699,6 +2857,7 @@ Removes a character from the party. If the character is not present, nothing wil
 
 Makes the sprite of a party member face in a certain direction. 
 
+***
 ### `party_direction` - Make party face direction
 
 | CCS                    | MSG                   | Control code |
@@ -2711,6 +2870,7 @@ Makes the sprite of a party member face in a certain direction.
 
 Makes the whole party face in a certain direction
 
+***
 ### `sprite2_spawn` - Generate Actionscript entity
 
 | CCS                                    | MSG                                     | Control code           |
@@ -2725,6 +2885,7 @@ Makes the whole party face in a certain direction
 
 Creates an Actionscript object with a specific sprite and spawns it with an appearance animation. `sprite` is the sprite group ID for the object to use, `script` is the ID of the Actionscript that it should run, and `style` is the appearance style.
 
+***
 ### `npc_direction` - Make NPC face in a direction
 
 | CCS                                                       | MSG                       | Control code     |
@@ -2738,6 +2899,7 @@ Creates an Actionscript object with a specific sprite and spawns it with an appe
 
 Makes the NPC of ID `npc` face in direction `dir`, from 0 to 7. Has no effect if the NPC is not present. CCScript offers a legacy alias for this command: `sprite_direction`.
 
+***
 ### `npc_spawn` - Generate Actionscript entity from NPC data
 
 | CCS                             | MSG                              | Control code           |
@@ -2752,6 +2914,7 @@ Makes the NPC of ID `npc` face in direction `dir`, from 0 to 7. Has no effect if
 
 Creates an Actionscript object with NPC data from the NPC of ID `npc`. This includes setting their sprite and position, and the entity will be compatible with all NPC-reliant commands and other code. The NPC will *not* persist in this location permanently.
 
+***
 ### `show_npc_float` - Generate floating emote near NPC
 
 | CCS                          | MSG                            | Control code     |
@@ -2765,6 +2928,7 @@ Creates an Actionscript object with NPC data from the NPC of ID `npc`. This incl
 
 Generates a floating emote near an entity with NPC ID `npc`. Has no effect if the NPC is not present. The emote can be removed with [`hide_npc_float`](#hide_npc_float---remove-floating-emotes-by-npc-id). CCScript offers a legacy alias for this command: `show_sprite_float`.
 
+***
 ### `hide_npc_float` - Remove floating emotes by NPC ID
 
 | CCS                                               | MSG                     | Control code  |
@@ -2777,6 +2941,7 @@ Generates a floating emote near an entity with NPC ID `npc`. Has no effect if th
 
 Deletes the emote near NPC of ID `npc`. Has no effect if the NPC is not present or the NPC does not currently have an attached emote. CCScript offers a legacy alias for this command: `hide_sprite_float`.
 
+***
 ### `show_char_float` - Generate floating emote near player character
 
 | CCS                            | MSG                               | Control code  |
@@ -2790,6 +2955,7 @@ Deletes the emote near NPC of ID `npc`. Has no effect if the NPC is not present 
 
 Generates a floating emote near the player character entity of ID `char`. Has no effect if the character is not present. The emote can be removed with [`hide_char_float`](#hide_char_float---remove-floating-emotes-by-party-member-id).
 
+***
 ### `hide_char_float` - Remove floating emotes by party member ID
 
 | CCS                     | MSG                       | Control code |
@@ -2802,6 +2968,7 @@ Generates a floating emote near the player character entity of ID `char`. Has no
 
 Deletes all emotes associated with player character entity of ID `char`. Has no effect if the character is not present or they do not currently have an attached emote.
 
+***
 ### `npc_delete` - Delete entity by NPC ID
 
 | CCS                                                   | MSG                      | Control code     |
@@ -2815,6 +2982,7 @@ Deletes all emotes associated with player character entity of ID `char`. Has no 
 
 Deletes the entity with NPC ID `npc`. Has no effect if the NPC is not present. Does not permanently remove the NPC; if the player leaves and returns to the NPC's set location then it will reappear. CCScript offers a legacy alias for this command: `hide_sprite`.
 
+***
 ### `sprite2_delete` - Delete entity by sprite ID
 
 | CCS                             | MSG                            | Control code     |
@@ -2828,6 +2996,7 @@ Deletes the entity with NPC ID `npc`. Has no effect if the NPC is not present. D
 
 Deletes the entity with sprite of ID `sprite`. Has no effect if no entity with that sprite is not present. If there are multiple entities with the sprite, only one will be deleted.
 
+***
 ### `teleport` - Begin PSI Teleport to location
 
 | CCS                     | MSG                      | Control code  |
@@ -2849,6 +3018,7 @@ Starts PSI Teleport to a given destination. `style` can be:
 | 4     | `TELEPORT_OMEGA` | Scripted, uncontrollable, no-collision PSI Teleport β                                                |
 | 5     | (No definition)  | PSI Teleport α during the tutorial sequence. Handles the cutscene after the successful teleportation |
 
+***
 ### `warp` - Move player to location with screen transition
 
 | CCS          | MSG           | Control code |
@@ -2861,6 +3031,7 @@ Starts PSI Teleport to a given destination. `style` can be:
 
 Performs a warp. The location and transition style is defined by the entry of ID `warp` in the warp destination table (`teleport_destination_table.yml` / Warp & TP mode in EBME).
 
+***
 ### `start_battle` - Begin scripted battle
 
 | CCS                   | MSG              | Control code |
@@ -2877,6 +3048,7 @@ Performs a warp. The location and transition style is defined by the entry of ID
 
 Begins a battle against the enemy group `group` (an index in `enemy_groups.yml`). As a scripted battle, neither side will start with an advantage, and other enemies on the overworld cannot join in. The return value will be 1 for player victory, and 0 for all other cases (game over, or the unused Clumsy Robot death and Teleport Box item)
 
+***
 ### `font_normal` - Set the font to the regular font
 
 | CCS           | MSG          | Control code |
@@ -2885,6 +3057,7 @@ Begins a battle against the enemy group `group` (an index in `enemy_groups.yml`)
 
 Changes the font to the normal font (ie. font 0)
 
+***
 ### `font_saturn` - Set the font to the Mr. Saturn font
 
 | CCS           | MSG           | Control code |
@@ -2893,6 +3066,7 @@ Changes the font to the normal font (ie. font 0)
 
 Changes the font to the Mr. Saturn font (ie. font 1)
 
+***
 ### `event` - Execute special event
 
 | CCS         | MSG         | Control code |
@@ -2930,6 +3104,7 @@ Runs one of several special events. Events are:
 | 17    | (No definition) | Attempt to inflict Homesickness. Returns 1 if successful, 0 if not                                           |
 | 18    | (No definition) | Attempt to get off the bicycle. If Ness was on the bike, returns 1, otherwise 0                              |
 
+***
 ### `disable_input` - Disable player input for text prompts
 
 | CCS             | MSG         | Control code |
@@ -2940,6 +3115,7 @@ Prevents the player from advancing through any text prompts that require input. 
 
 In normal play, hitting a text input prompt ([`promptw`](#promptw---weak-prompt-wait-for-input-with-blinking-triangle), [`prompt`](#prompt---wait-for-input-with-blinking-triangle), and [`wait`](#wait---wait-for-input)) will then cause the game to softlock. If debugging mode is enabled, it is possible to escape by pressing B and R at the same time. This is used in the vanilla game for Dad's phonecalls when you choose "End", though the ending of the game itself uses an infinite loop to achieve the same effect.
 
+***
 ### `enable_input` - Enable player input for text prompts
 
 | CCS            | MSG       | Control code |
@@ -2950,6 +3126,7 @@ Undoes the effect of [`disable_input`](#disable_input---disable-player-input-for
 
 This command is unused in the final game, so the MSG format equivalent is unknown.
 
+***
 ### `number_input` - Get a number input from the player
 
 | CCS                    | MSG              | Control code |
@@ -2967,6 +3144,7 @@ This command is unused in the final game, so the MSG format equivalent is unknow
 
 Creates a number selector with the specified amount of digits and waits until an input is confirmed. If the player cancels with B or Select, the amount returned will be zero and the argument register will also be set to 0. If the amount is confirmed with A or L (even if the value is zero), the argument register will not be changed.
 
+***
 ### `wait_input_timeout` - Wait for input with timeout
 
 | CCS                            | MSG               | Control code |
@@ -2979,6 +3157,7 @@ Creates a number selector with the specified amount of digits and waits until an
 
 Similar to [`wait`](#wait---wait-for-input), but will automatically advance if the user does not press the button within `duration` frames.
 
+***
 ### `wait_movement` - Wait for ActionScript to unlock text parsing
 
 | CCS             | MSG          | Control code |
@@ -2987,6 +3166,7 @@ Similar to [`wait`](#wait---wait-for-input), but will automatically advance if t
 
 Halts parsing until any running ActionScript executes `m_unlock_text`. Used extensively for syncing text parsing with cutscenes.
 
+***
 ### `set_text_mode` - Set text behaviour
 
 | CCS                   | MSG                  | Control code |
@@ -3011,6 +3191,7 @@ Changes the behaviour of various things when printing text. Modes and their effe
 
 When in battle, the text mode is set to 2 any time battle text is printed. Level-up text will set the text mode to 1.
 
+***
 ### `queue_text` - Queue text to run at next possible moment
 
 | CCS                  | MSG       | Control code        |
@@ -3025,6 +3206,7 @@ Queues a script to be ran on the next possible frame of normal overworld behavio
 
 While the command is used in the vanilla game, the MSG dump seems to be missing the file containing door scripts, so the MSG format equivalent is unknown.
 
+***
 ### `backup_party` - Back up and clear money and temporary party members
 
 | CCS            | MSG             | Control code |
@@ -3033,6 +3215,7 @@ While the command is used in the vanilla game, the MSG dump seems to be missing 
 
 Saves a backup of both temporary party members and their HP, as well as the amount of money on hand, and then removes temporary party members and all money on hand. This is used for Jeff and Poo's solo sequences. This does not change the main characters in the party. The backup can later be restored with [`restore_party`](#restore_party---restore-temporary-party-members-and-money-backup)
 
+***
 ### `restore_party` - Restore temporary party members and money backup
 
 | CCS             | MSG             | Control code |
@@ -3041,6 +3224,7 @@ Saves a backup of both temporary party members and their HP, as well as the amou
 
 Restores the backup made by [`backup_party`](#backup_party---back-up-and-clear-money-and-temporary-party-members). Also does not change the main characters in the party.
 
+***
 ### `hotspot_on` - Set up a hotspot slot
 
 | CCS                                     | MSG                                    | Control code              |
@@ -3057,6 +3241,7 @@ Prepares a hotspot. The dimensions of the hotspot are given by the hotspot of ID
 
 Then, `script` will be executed at the next possible moment when the player moves within its boundaries. However, if the player is within the boundaries when this command is run, `script` will instead be executed when the player steps *outside* the boundaries.
 
+***
 ### `hotspot_off` - Disable a hotspot slot
 
 | CCS                                                                                             | MSG                   | Control code |
@@ -3069,6 +3254,7 @@ Then, `script` will be executed at the next possible moment when the player move
 
 Disables the hotspot slot given by `slot`. CCScript also provides 3 aliases for this command with arguments 1, 2, and 0 respectively: `hotspot_slot1_off`, `hotspot_slot2_off`, and `hotspot_slot_arg_off`.
 
+***
 ### `anchor_set` - Set the anchor position
 
 | CCS          | MSG       | Control code |
@@ -3079,6 +3265,7 @@ Sets the anchor position, which can then be warped to with [`anchor_warp`](#anch
 
 While the command is used, the MSG dump seems to be missing the file containing door scripts, so the MSG format equivalent is unknown.
 
+***
 ### `anchor_warp` - Warp to anchor position
 
 | CCS           | MSG                 | Control code |
@@ -3087,6 +3274,7 @@ While the command is used, the MSG dump seems to be missing the file containing 
 
 Warps the player to the position saved with [`anchor_set`](#anchor_set---set-the-anchor-position). This also plays the "equipped item" sound effect. In the vanilla game, this provides the functionality of the Exit Mouse by running this when the item is used (provided some other conditions are met).
 
+***
 ### `learnpsi` - Learn scripted PSI
 
 | CCS                                                                                                                            | MSG                   | Control code  |
@@ -3109,6 +3297,7 @@ Learns one of the four scripted PSI. The `char` argument goes unused. `psi` is n
 
 Values outside of these four will have no effect. There is no mechanism in the vanilla game to learn any other PSI in this manner; only by level-up. 
 
+***
 ### `usable` - Check if item can be used by a character
 
 | CCS                  | MSG       | Control code  |
@@ -3128,6 +3317,7 @@ Checks if character `char` is able to use the item of ID `item`. This is the "x 
 
 This command is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `equip` - Equip the item in inventory slot
 
 | CCS                 | MSG                               | Control code  |
@@ -3147,6 +3337,7 @@ Has character `char` equip the item at position `slot` in their inventory. The r
 
 The equipment slot (Weapons, Body, Arms, Other) is automatically determined by the item's properties. Note that this command does not check if the item is allowed to be equipped; use [`can_equip_item_at_location`](#can_equip_item_at_location---check-if-item-in-slot-is-able-to-be-equipped) to determine that and act accordingly.
 
+***
 ### `do_phone_menu` - Open phone menu and select phone number
 
 | CCS             | MSG       | Control code |
@@ -3161,6 +3352,7 @@ Opens the phone call menu and gets a selection from the player. The list is corr
 
 This command is unused in the vanilla game, so the MSG format equivalent is unknown.
 
+***
 ### `face_up_and_set_npc_flag` - Make interacted NPC face upwards and set its flag (open present)
 
 | CCS                                          | MSG           | Control code |
@@ -3169,6 +3361,7 @@ This command is unused in the vanilla game, so the MSG format equivalent is unkn
 
 Makes the NPC that is currently being interacted with face upwards and sets its associated flag. This is used to make gift boxes open. Unpredictable results if there is no NPC currently being interacted with. CCScript offers an alias for this command: `open_present`.
 
+***
 ### `face_down_and_clear_npc_flag` - Make interacted NPC face downwards and unset its flag (close present)
 
 | CCS                                               | MSG           | Control code |
@@ -3177,6 +3370,7 @@ Makes the NPC that is currently being interacted with face upwards and sets its 
 
 Makes the NPC that is currently being interacted with face downwards and unsets its associated flag. This is used to make gift boxes close. Unpredictable results if there is no NPC currently being interacted with. CCScript offers an alias for this command: `close_present`.
 
+***
 ### `npc_flag_is_set` - Check status of interact NPC's flag
 
 | CCS                                    | MSG           | Control code |
@@ -3189,6 +3383,7 @@ Makes the NPC that is currently being interacted with face downwards and unsets 
 
 Returns the status of the event flag associated with the NPC that is currently being interacted with. This is used to check if a gift box is open. Unpredictable results if there is no NPC currently being interacted with. CCScript offers an alias for this command: `is_present_open`.
 
+***
 ### `save` - Save the game
 
 | CCS    | MSG            | Control code |
@@ -3199,6 +3394,7 @@ Saves the game. More specifically, copies the game state struct, party stats, an
 
 This does not set the location you respawn at. Use [`set_respawn_point`](#set_respawn_point---set-respawn-point-to-current-location) for that.
 
+***
 ### `switch_call` - Call text subroutine based on result register
 
 | CCS                | MSG             | Control code |
@@ -3212,6 +3408,7 @@ This does not set the location you respawn at. Use [`set_respawn_point`](#set_re
 
 Begin a switch statement. This should be followed by `num` instances of [`switch_entry`](#switch_entry---switch-statement-case). Based on the result register, one of the [`switch_entry`](#switch_entry---switch-statement-case) locations will be called to in the same manner as [`call`](#call---call-text-subroutine) (ie. if the result register is 0, the first entry will be jumped to, if it is 1, the second entry will be jumped to, etc). This is often used in the vanilla game to provide similar functionality to [`goto_if_false`](#goto_if_false---go-to-location-if-result-register-is-0) / [`goto_if_true`](#goto_if_true---go-to-if-result-register-is-not-0), but for subroutine behaviour instead.
 
+***
 ### `try_fixing_an_item` - Perform a random fix of one of Jeff's items
 
 | CCS                          | MSG               | Control code |
@@ -3231,6 +3428,7 @@ Attempts to fix the first applicable item in Jeff's inventory.  The chance of th
 
 If Jeff is not in the party, no fix attempt is made, and both registers are set to 0.
 
+***
 ### `find_direction_to_truffle` - Find direction to nearby Magic Truffle
 
 | CCS                         | MSG                 | Control code |
@@ -3252,6 +3450,7 @@ Here is a graphic picturing the above (excluding the first case). Where Ness is 
 
 <img width="200" height="200" alt="truffledir" src="https://github.com/user-attachments/assets/90f5c340-f383-4a46-9253-0125e926332f" />
 
+***
 ### `photo_time` - Summon travelling photographer and take a picture
 
 | CCS              | MSG               | Control code |
@@ -3264,6 +3463,7 @@ Here is a graphic picturing the above (excluding the first case). Where Ness is 
 
 Summons the travelling photographer and asks the player to say "Fuzzy Pickles". `id` is the ID of the photo to be taken (see `photgrapher_cfg_table.yml`... whenever it's fixed). This handles the entire event *except* for setting/unsetting flags associated with the photograph - this must be done manually.
 
+***
 ### `pathfinding_npc_time` - Prepare delivery event
 
 | CCS                        | MSG             | Control code |
@@ -3276,6 +3476,7 @@ Summons the travelling photographer and asks the player to say "Fuzzy Pickles". 
 
 Prepares a delivery event. The delivery's configuration, including sprite to use, attempts, timer length, and success / failure scripts are in `timed_delivery_table.yml`, which `id` is an index into.
 
+***
 ### `fade_map_palette` - Fade map from one palette to another
 
 | CCS                                           | MSG                                         | Control code     |
@@ -3290,6 +3491,7 @@ Prepares a delivery event. The delivery's configuration, including sprite to use
 
 Transitions the map palette to another with a fading animation lasting `duration` frames. The destination palette has palette group `pgroup` and palette `palette`, which can be found in the map editor. This command allows any map to use any palette, even if it is not associated with the current tileset.
 
+***
 ### `sprite2_direction` - Change direction of sprite
 
 | CCS                           | MSG                           | Control code     |
@@ -3305,6 +3507,7 @@ Changes the direction of an entity with sprite ID `spr` to `dir`.
 
 If no entity with the specified sprite ID is found, nothing happens.
 
+***
 ### `char_freeze` - Freeze entity by party member ID
 
 | CCS                                                            | MSG                  | Control code |
@@ -3317,6 +3520,7 @@ If no entity with the specified sprite ID is found, nothing happens.
 
 Disables tick and movement callbacks for the entity of party member `char`. If `char` is -1, all party members' entities are frozen. CCScript provides two aliases for this command: `lock_movement(char)`, which still requires an argument, and `party_freeze`, which passes -1.
 
+***
 ### `npc_freeze` - Freeze entity by NPC ID
 
 | CCS               | MSG               | Control code  |
@@ -3329,6 +3533,7 @@ Disables tick and movement callbacks for the entity of party member `char`. If `
 
 Disables tick and movement callbacks for the entity with NPC ID `npc`. If no matching entites are found, nothing will happen.
 
+***
 ### `sprite2_freeze` - Freeze entity by sprite ID
 
 | CCS                   | MSG                   | Control code  |
@@ -3341,6 +3546,7 @@ Disables tick and movement callbacks for the entity with NPC ID `npc`. If no mat
 
 Disables the tick and movement callbacks for the entity with sprite ID `spr`. If no matching entities are found, nothing will happen.
 
+***
 ### `char_unfreeze` - Unfreeze entity by party member ID
 
 | CCS                                       | MSG                   | Control code |
@@ -3353,6 +3559,7 @@ Disables the tick and movement callbacks for the entity with sprite ID `spr`. If
 
 Enables tick and movement callbacks for the entity of party member `char`. If `char` is -1, all party members' entities are unfrozen. CCScript provides an alias for this command: `party_unfreeze`, which passes -1.
 
+***
 ### `npc_unfreeze` - Unfreeze entity by NPC ID
 
 | CCS                 | MSG                | Control code  |
@@ -3365,6 +3572,7 @@ Enables tick and movement callbacks for the entity of party member `char`. If `c
 
 Enables tick and movement callbacks for the entity with NPC ID `npc`. If no matching entities are found, nothing will happen.
 
+***
 ### `sprite2_unfreeze` - Unfreeze entity by sprite ID
 
 | CCS                     | MSG                    | Control code  |
@@ -3377,6 +3585,7 @@ Enables tick and movement callbacks for the entity with NPC ID `npc`. If no matc
 
 Enables tick and movement callbacks for the entity with sprite ID `spr`. If no matching entities are found, nothing will happen.
 
+***
 ### `hide_char_with_style` - Hide entity by party member ID
 
 | CCS                                                                      | MSG                         | Control code  |
@@ -3392,6 +3601,7 @@ Disables sprite drawing for the entity of character ID `char`, or the entire par
 
 CCScript offers two aliases for this command: `hide_char(char)`, and `hide_party`. `hide_char(char)` sets `style` to 6 for instant vanishing, and `hide_party` does the same but additionally sets `char` to -1 to instantly hide the entire party.
 
+***
 ### `show_char` - Show entity by party member ID
 
 | CCS                                             | MSG                         | Control code  |
@@ -3407,6 +3617,7 @@ Enables sprite drawing for the entity of character ID `char`, or the entire part
 
 CCScript offers an alias for this command: `show_party`. This sets `char` to -1, but `style` must still be specified.
 
+***
 ### `restore_camera` - Reset camera focus to party
 
 | CCS              | MSG                   | Control code |
@@ -3415,6 +3626,7 @@ CCScript offers an alias for this command: `show_party`. This sets `char` to -1,
 
 Restores the camera to its default mode of following the party leader.
 
+***
 ### `focus_camera_on_npc` - Set camera focus by NPC ID
 
 | CCS                        | MSG                     | Control code  |
@@ -3429,6 +3641,7 @@ Sets the camera to follow-entity mode and has it focus on the entity with NPC ID
 
 The effect of this is to move the player position to the entity. The party must be unfrozen for this to take effect.
 
+***
 ### `focus_camera_on_sprite2` - Set camera focus by sprite ID
 
 | CCS                            | MSG                         | Control code  |
@@ -3443,6 +3656,7 @@ Sets the camera to follow-entity mode and has it focus on the entity with sprite
 
 The effect of this is to move the player position to the entity. The party must be unfrozen for this to take effect.
 
+***
 ### `bicycle` - Attempt to get on bicycle
 
 | CCS       | MSG             | Control code |
@@ -3460,6 +3674,7 @@ Attempts to put Ness on the bicycle. If the party has more than one member, or t
 
 So, all checks besides the two associated with this command should be replicated where possible.
 
+***
 ### `npc_do_mc` - Change entity Actionscript by NPC ID
 
 | CCS                      | MSG                         | Control code        |
@@ -3473,6 +3688,7 @@ So, all checks besides the two associated with this command should be replicated
 
 Changes the Actionscript of an entity with NPC ID `npc` to `script`. If no matching entities are found, nothing will happen.
 
+***
 ### `sprite2_do_mc` - Change entity Actionscript by sprite ID
 
 | CCS                          | MSG                             | Control code        |
@@ -3486,6 +3702,7 @@ Changes the Actionscript of an entity with NPC ID `npc` to `script`. If no match
 
 Changes the Actionscript of an entity with sprite ID `spr` to `script`. If no matching entities are found, nothing will happen.
 
+***
 ### `show_sprite2_float` - Generate floating emote near sprite
 
 | CCS                                 | MSG                                   | Control code     |
@@ -3499,6 +3716,7 @@ Changes the Actionscript of an entity with sprite ID `spr` to `script`. If no ma
 
 Generates a floating emote near an entity with NPC ID `npc`. Has no effect if the NPC is not present. The emote can be removed with [`hide_sprite2_float`](#hide_sprite2_float---remove-floating-emotes-by-sprite-id).
 
+***
 ### `hide_sprite2_float` - Remove floating emotes by sprite ID
 
 | CCS                          | MSG                            | Control code  |
@@ -3516,6 +3734,7 @@ Deletes all emotes associated with an entity with NPC ID `npc`. Has no effect if
 ## Command macro list
 Macros that expand to several commands.
 
+***
 ### `next` - Prompt and linebreak
 
 | Usage  | Expansion           |
@@ -3524,6 +3743,7 @@ Macros that expand to several commands.
 
 Waits for user input while displaying a blinking triangle, followed by a linebreak. Very common across the entire game.
 
+***
 ### `end` - Wait and end
 
 | Usage | Expansion  |
@@ -3532,6 +3752,7 @@ Waits for user input while displaying a blinking triangle, followed by a linebre
 
 Waits for user input without displaying a blinking triangle, followed by ending the script. Very common at the end of basic scripts such as NPC dialogue.
 
+***
 ### `toggle` - Toggle flag state
 
 | Usage          | Expansion                                   |
@@ -3540,6 +3761,7 @@ Waits for user input without displaying a blinking triangle, followed by ending 
 
 Toggles the state of a flag by branching based on if it is currently set or not. Will clobber the result register when used.
 
+***
 ### `longpause` - Pause five times the length
 
 | Usage            | Expansion                                                |
@@ -3548,6 +3770,7 @@ Toggles the state of a flag by branching based on if it is currently set or not.
 
 Pauses for five times the length of a single [`pause`](#pause---pause-text-parsing-temporarily).
 
+***
 ### `window_close` - Switch to window and close it
 
 | Usage              | Expansion                           |
@@ -3556,6 +3779,7 @@ Pauses for five times the length of a single [`pause`](#pause---pause-text-parsi
 
 Switches to the specified window and then closes it. Focus is then returned to the window that was open previously.
 
+***
 ### `input` - Get number input and transfer to argument register
 
 | Usage           | Expansion                     |
@@ -3564,6 +3788,7 @@ Switches to the specified window and then closes it. Focus is then returned to t
 
 Gets a numerical input of up to `digits` digits from the player and then copies the inputted value to the argument register. The value will also remain in the result register.
 
+***
 ### `arg` - Set argument register
 
 | Usage    | Expansion           |
@@ -3572,6 +3797,7 @@ Gets a numerical input of up to `digits` digits from the player and then copies 
 
 Initialises a constant value into the argument register. The counter register is also clobbered. Although the argument register is 32 bits wide, this is limited to 16-bit integers due to passing through the counter register. Attempting to set a value of 0 will simply cut off the top 16 bits of the argument register; use [`arg_zero`](#arg_zero---set-argument-register-to-zero) to initialise that value.
 
+***
 ### `arg_zero` - Set argument register to zero
 
 | Usage      | Expansion                   |
@@ -3580,6 +3806,7 @@ Initialises a constant value into the argument register. The counter register is
 
 Initialises a value of o into the argument register, which cannot be done through use of [`arg`](#arg---set-argument-register). This works by evaluating a condition that is guaranteed to be false (maximum money is far lower) and then moving the value to the argument register. As a side effect, the value of the argument register before using this command will end up in the result register.
 
+***
 ### `counter_zero` - Set counter register to zero
 
 | Usage          | Expansion             |
@@ -3588,6 +3815,7 @@ Initialises a value of o into the argument register, which cannot be done throug
 
 Like [`arg_zero`](#arg_zero---set-argument-register-to-zero), but then copies the value to the counter register too. Therefore, the argument and counter registers will be set to 0, and the result register will be set to the prior value of the argument register.
 
+***
 ### `counter_is` - Counter register equal to 
 
 | Usage           | Expansion                  |
@@ -3596,6 +3824,7 @@ Like [`arg_zero`](#arg_zero---set-argument-register-to-zero), but then copies th
 
 Compares the equality of the counter register to value `n`. The resulting value will be in the result register. The counter register will be unchanged, and the argument register will become the value of the result register before using this command.
 
+***
 ### `healall` - Restore HP and PP for the whole party
 
 | Usage     | Expansion                                          |
@@ -3604,6 +3833,7 @@ Compares the equality of the counter register to value `n`. The resulting value 
 
 Recovers all HP and PP for the entire party. However, this does not recover status effects, and even dead characters will have their HP and PP restored, which does not allow them to battle but will show these values on the UI.
 
+***
 ### `battle` - Close windows and handle scripted battle
 
 | Usage           | Expansion                                    |
@@ -3617,6 +3847,7 @@ Like [`start_battle`](#start_battle---begin-scripted-battle), but includes safeg
 ## ROM access macro list
 Macros that use `ROM[]` and `ROMTBL[]` statements to modify mostly hardcoded game data. May or may not be safe to use with CoilSnake projects.
 
+***
 ### `_asmptr` - Repoint data
 
 | Usage                  | Expansion                                                                        |
@@ -3632,6 +3863,7 @@ STA $dp+2
 ```
 is found, `_asmptr` can be used with `loc` as the starting address of the snippet and `target` with the label or address to replace the pointer with. Largely unused these days due to `ASMLoadAddress` macros provided by asm65816.ccs.
 
+***
 ### `sprite_link` - Set an NPC's dialogue pointer
 
 >[!CAUTION]
@@ -3643,6 +3875,7 @@ is found, `_asmptr` can be used with `loc` as the starting address of the snippe
 
 Sets an NPC's dialogue pointer to the label or address `target`. Used before CoilSnake was a thing.
 
+***
 ### `newgame_location` - Set starting coordinates
 
 | Usage                    | Expansion                                              |
@@ -3651,6 +3884,7 @@ Sets an NPC's dialogue pointer to the label or address `target`. Used before Coi
 
 Changes the location where a new game will begin. If the vanilla new-game script is kept, this actually only sets the starting location of the first flyover shot. To change where Ness wakes up, different modifications are needed.
 
+***
 ### `newgame_startup` - Set script to run on new game
 
 | Usage                     | Expansion                   |
@@ -3659,6 +3893,7 @@ Changes the location where a new game will begin. If the vanilla new-game script
 
 Changes the script that is ran at the beginning of a new game. The vanilla script handles the flyover cutscene and the meteor landing.
 
+***
 ### `on_refresh` - Set script to run on warp
 
 | Usage                | Expansion                   |
@@ -3667,6 +3902,7 @@ Changes the script that is ran at the beginning of a new game. The vanilla scrip
 
 Changes the script that is ran for every map warp, including doors and the like. The vanilla script spawns a sprite for Buzz Buzz when needed.
 
+***
 ### `on_check` - Mostly set the "No problem here" text
 
 | Usage              | Expansion                   |
@@ -3675,6 +3911,7 @@ Changes the script that is ran for every map warp, including doors and the like.
 
 Changes the script that is ran when the player selects "Check" from the command window and nothing to check is found. Does not change the script that is ran when pressing L on the overworld to quickly check something. The vanilla script is the famous "No problem here." text.
 
+***
 ### `setup_music` - Mostly set the file select music
 
 | Usage                | Expansion                    |
@@ -3683,6 +3920,7 @@ Changes the script that is ran when the player selects "Check" from the command 
 
 Changes the music played when entering the file select screen. Does not change the music that is played when backing out to this screen after going to the naming screen.
 
+***
 ### `setup_music2` - Set the rest of the file select music
 
 | Usage                 | Expansion                    |
@@ -3691,6 +3929,7 @@ Changes the music played when entering the file select screen. Does not change t
 
 Changes the music played when backing out to the file select screen after having advanced to the naming screen.
 
+***
 ### `setup_background` - Change file select and naming background
 
 | Usage                  | Expansion                  |
