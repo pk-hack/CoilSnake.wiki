@@ -2,6 +2,8 @@ Control Code Script, or CCScript, is an amazing programming language made specif
 
 You can find a list of all of its commands here: [CCScript Command Reference,](https://starmen.net/pkhack/ccscript/Reference.html) and documentation on the language itself (and some additional handy tidbits) here: [CCscript Language Reference.](https://starmen.net/pkhack/ccscript/CCScript.html)
 
+These days, however, it's recommended to also use PhoenixBound's [stdext.ccs](https://gist.github.com/PhoenixBound/1cbd84af035c7395911559e349a729a3#file-stdext_only_new_commands-ccs), as it provides a lot of commands that the standard library does not. Get the "only new commands" version, and write `import stdext_only_new_commands` at the top of your CCS files gain access to it. You can find comprehensive documentation on both of them together here: [[CCScript Command Documentation]].
+
 Various helpful `.ccs` files have been curated on this wiki via Gist - the [[CCScript Library]]! To add these to your project, simply navigate to the `ccscript` folder, create a blank text file, and rename it to \<name\>.ccs and paste the stuff right in. (You may need to enable file extensions first. On Windows, it's under the View tab of File Explorer.)
 
 ## Adding new text to the game
