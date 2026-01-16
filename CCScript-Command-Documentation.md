@@ -126,7 +126,7 @@ Temporary entities that are created and automatically positioned near another sp
 | 10    | `FLOAT_BUSGUY1`  | Bus driver                   | <img width="32" height="24" alt="emote_10" src="https://github.com/user-attachments/assets/3a6f3977-fadc-44ef-b7bb-472945178150" /> |
 | 11    | `FLOAT_BUSGUY2`  | Ditto, other direction       | <img width="32" height="24" alt="emote_11" src="https://github.com/user-attachments/assets/c1033f8f-2705-4b95-bbc7-8b82ea39cece" /> |
 #### "To object" types
-Special integers for identifying entity types for use with [`get_dir_from_char`](#get_dir_from_char---get-direction-from-character-to-entity), [`get_dir_from_npc`](#get_dir_from_npc---get-direction-from-NPC-to-entity), and [`get_dir_from_sprite`](#get_dir_from_sprite---get-direction-from-sprite-to-entity). Values are:
+Special integers for identifying entity types for use with [`get_dir_from_char`](#get_dir_from_char---get-direction-from-character-to-object), [`get_dir_from_npc`](#get_dir_from_npc---get-direction-from-NPC-to-object), and [`get_dir_from_sprite`](#get_dir_from_sprite---get-direction-from-sprite-to-object). Values are:
 
 | Value | Definition   | Description                 |
 | ----- | ------------ | --------------------------- |
