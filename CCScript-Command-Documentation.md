@@ -528,6 +528,7 @@ Backs up the script context. Backed up information includes:
 - Number padding
 - Font
 - Colour
+
 This information is automatically restored after reaching an [`eob`](#eob---end-of-block) in any circumstances, most usefully when returning from a [`call`](#call---call-text-subroutine)ed subroutine, executed menu item, or menu hover callback. If there is no currently-focused window, the data will not be backed up.
 
 Upon restoring, if the backed-up focused window has since been closed, the data will not be restored.
