@@ -29,6 +29,7 @@
 ### Characters and Dialogue
 * [[NPCs]]
 * [[CCScript]]
+* [[CCScript Command Documentation]]
 * [[Event Flags]]
 * [[Playable Characters | Tutorial: Playable Characters]]
 * [[Temporary Party Members]]
