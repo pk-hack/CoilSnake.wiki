@@ -967,9 +967,9 @@ Gets the category of food-type item `item`. The result may not be useful if the 
 | `to_type` | `byte`      | ["To object" type](#to-object-types) for target object  |                   |
 | `obj`     | `byte`      | ID of object to find direction to                       | Argument register |
 
-| Return location | Description                                               |
-| --------------- | --------------------------------------------------------- |
-| Result register | [Direction](#directions) from the character to the object |
+| Return location   | Description                                               |
+| ----------------- | --------------------------------------------------------- |
+| Argument register | [Direction](#directions) from the character to the object |
 
 Find the direction from player character `char` to an object. The `to_type` determines what kind of object will be searched for. The `obj` is the ID of the object, with respect to what type it is. Undefined behaviour if either the source or target cannot be found.
 
@@ -986,9 +986,9 @@ Find the direction from player character `char` to an object. The `to_type` dete
 | `to_type` | `byte`      | ["To object" type](#to-object-types) for target object |                   |
 | `obj`     | `byte`      | ID of object to find direction to                      | Argument register |
 
-| Return location | Description                                         |
-| --------------- | --------------------------------------------------- |
-| Result register | [Direction](#directions) from the NPC to the object |
+| Return location   | Description                                         |
+| ----------------- | --------------------------------------------------- |
+| Argument register | [Direction](#directions) from the NPC to the object |
 
 Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-character-to-object), but searches from an NPC of ID `npc` instead. Undefined behaviour if either the source or target cannot be found.
 
@@ -1005,9 +1005,9 @@ Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-charact
 | `to_type` | `byte`      | ["To object" type](#to-object-types) for target object |                   |
 | `obj`     | `byte`      | ID of object to find direction to                      | Argument register |
 
-| Return location | Description                                            |
-| --------------- | ------------------------------------------------------ |
-| Result register | [Direction](#directions) from the sprite to the object |
+| Return location   | Description                                            |
+| ----------------- | ------------------------------------------------------ |
+| Argument register | [Direction](#directions) from the sprite to the object |
 
 Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-character-to-object), but searches from a sprite of ID `sprite` instead. Undefined behaviour if either the source or target cannot be found.
 
