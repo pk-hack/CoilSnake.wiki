@@ -32,7 +32,7 @@ Since CoilSnake doesn't know what kind of letters or symbols you're going to be 
 For example, let's say you want your new game's main character to be composed of the first five of the 32 extra letters. In `dont_care_names.yml`, you would specify his default name like this:
 ```yml
 0:
-  Name 1: [B0][B1][B2][B3][B4]
+  Name 1: "[B0][B1][B2][B3][B4]"
   Name 2: Alec
   Name 3: Roger
   Name 4: Will
@@ -40,6 +40,8 @@ For example, let's say you want your new game's main character to be composed of
   Name 6: Tyler
   Name 7: Lane
 ```
+
+Thus, keep in mind that whenever you want to use one or more of these extra characters in a `.yml` file, you will have to surround them by quotes for them to be interpreted correctly (check the example above).
 
 In CCScript, you could write his name out like this:
 
