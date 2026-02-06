@@ -41,7 +41,7 @@ For example, let's say you want your new game's main character to be composed of
   Name 7: Lane
 ```
 
-Thus, keep in mind that whenever you want to use one or more of these extra characters in a `.yml` file, you will have to surround them by quotes for them to be interpreted correctly (check the example above).
+Thus, keep in mind that whenever you want to use one or more of these extra characters in a `.yml` file, you will have to surround them in quotes for them to be interpreted correctly (check the example above).
 
 In CCScript, you could write his name out like this:
 
@@ -52,6 +52,8 @@ test_npc:
 
 ## Getting the Widths Right
 When printing text, EarthBound does not naturally put a space between letters, instead this space is part of each letter itself. So if you want a custom character to display right when printed out without getting smushed against other letters, make the width 1 pixel more than the character is actually wide. So if your new character is 6 pixels wide, you would put `7` into widths.yml.
+
+The first character in each font corresponds to an hex value of `0x50`, which means that every other character is offset by that same amount. This means that, if you wanted to edit one of the extra character's width (for example, `0xB0`), you would subtract `0x50` from it (resulting in `0x60 = decimal 96`, for the given example), and this is the key you'd search for in `x_widths.yml` to edit its value.
 
 ## Adding these new characters to the naming keyboard
 By default, the only way for custom characters to be used is in the Don't Care names and in ccscript. If you want players to be able to choose these characters themselves when naming the party or the player, you can use the [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) created by PhoenixBound & ShadowOne333 to modify the naming keyboard.
