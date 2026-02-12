@@ -2607,7 +2607,7 @@ Plays the sound effect of ID `sfx`. Coilsnake has Definitions defined for many o
 | 12    | `SND_KACHING`       | Cash register sound. Requires the secondary instrument pack to be loaded with the sample at $1B. ALSO used for the Moonside warp sound, requires the secondary instrument pack to be loaded with the Moonside sample at $1B |
 | 13    | `SND_FOOTSTEP`      | Camera shutter. Requires the secondary instrument pack to be loaded with the camera sample at $1A |
 | 14    | `SND_BEEOOP`        | Bubble Monkey floating                                                                |
-| 15    | `SND_BUZZ`          | Robotic footsteps in the Cave of the Past                                             |
+| 15    | `SND_BUZZ`          | Robotic footsteps in the Cave of the Past. Requires the secondary instrument pack to be loaded with the robot step sample at $1A |
 | 16    | `SND_GIFTOPEN`      | Sound of opening a present                                                            |
 | 17    | `SND_LANDING`       | Falling down                                                                          |
 | 18    | `SND_STAIRS`        | Requires the secondary instrument pack to be loaded with the stair sample at $1D      |
