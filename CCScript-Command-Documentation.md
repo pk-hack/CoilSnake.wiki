@@ -2619,7 +2619,7 @@ Plays the sound effect of ID `sfx`. Coilsnake has Definitions defined for many o
 | 24    | `SND_HEROATTACK`    | Plays when a party member attacks                                                     |
 | 25    | `SND_MONSTERATTACK` | Plays when an enemy attacks                                                           |
 | 26    | `SND_BASH`          |                                                                                       |
-| 27    | `SND_SHOOT`         | Has nothing to do with shooting, it's used for the menu opening & closing             |
+| 27    | `SND_SHOOT`         | Used when attacking with a "shoot" weapon, it's also used for the menu opening & closing |
 | 28    | `SND_PRAYING`       |                                                                                       |
 | 29    | `SND_PSI1`          | Plays when a party member tries PSI                                                   |
 | 30    | `SND_NORMALBASH`    | Enemy damage                                                                          |
