@@ -2589,47 +2589,47 @@ CCScript offers `music_stop` as an alias for this command. It was created earlie
 | -------- | ----------- | -------------------- | ----------------- |
 | `sfx`    | `byte`      | Sound effect to play | Argument register |
 
-Plays the sound effect of ID `sfx`. Constants are provided, though many names are inaccurate:
+Plays the sound effect of ID `sfx`. Coilsnake has Definitions defined for many of them, though a lot of them are very inaccurate:
 
 | Value | Definition          | Description                                                                           |
 | ----- | ------------------- | ------------------------------------------------------------------------------------- |
-| 1     | `SND_CURSORBLIP`    | Low "bip" cursor noise                                                                |
-| 2     | `SND_CURSORCONFIRM` | High "bip" cursor noise                                                               |
-| 3     | `SND_CURSORBEEP`    | "Click" cursor noise                                                                  |
-| 4     | `SND_CURSORNAME`    | Purpose unknown. Doesn't have to do with the naming screen despite definition         |
-| 5     | `SND_ERRORBEEP`     | Unused "incorrect" sound                                                              |
-| 6     | (No definition)     | Silent. Contains muted data for a low door knock if the right instruments are loaded. |
+| 1     | `SND_CURSORBLIP`    | Low "bip", horizontal cursor movement                                                 |
+| 2     | `SND_CURSORCONFIRM` | High "bip", cursor confirm/select                                                     |
+| 3     | `SND_CURSORBEEP`    | "Click", vertical cursor movement                                                     |
+| 4     | `SND_CURSORNAME`    | Sanchez brothers slot machine sound                                                   |
+| 5     | `SND_ERRORBEEP`     | Error sound, used in several situations where you can't receive an item because your inventory is full. Never actually heard because it's immediately silenced by the text blip |
+| 6     | (No definition)     | Unused, and silent. Contains muted data for a low door knock if the right instruments are loaded. |
 | 7     | `SND_TEXTBLIP`      |                                                                                       |
-| 8     | `SND_DOOROPEN`      | Requires special instrument                                                           |
-| 9     | `SND_DOORCLOSE`     | Requires special instrument                                                           |
+| 8     | `SND_DOOROPEN`      | Requires the secondary instrument pack to be loaded with the door sample at $1C       |
+| 9     | `SND_DOORCLOSE`     | Requires the secondary instrument pack to be loaded with the door sample at $1C       |
 | 10    | `SND_PHONERING`     |                                                                                       |
-| 11    | `SND_PHONEPICKUP`   | Using or hanging up the phone                                                         |
-| 12    | `SND_KACHING`       | Cash register transaction. Requires special instrument                                |
-| 13    | `SND_FOOTSTEP`      | Camera shutter. Requires special instrument                                           |
+| 11    | `SND_PHONEPICKUP`   | Using whe picking or hanging up the phone                                             |
+| 12    | `SND_KACHING`       | Cash register sound. Requires the secondary instrument pack to be loaded with the sample at $1B. ALSO used for the Moonside warp sound, requires the secondary instrument pack to be loaded with the Moonside sample at $1B |
+| 13    | `SND_FOOTSTEP`      | Camera shutter. Requires the secondary instrument pack to be loaded with the camera sample at $1A |
 | 14    | `SND_BEEOOP`        | Bubble Monkey floating                                                                |
 | 15    | `SND_BUZZ`          | Robotic footsteps in the Cave of the Past                                             |
-| 16    | `SND_GIFTOPEN`      | Identical to 117                                                                      |
+| 16    | `SND_GIFTOPEN`      | Sound of opening a present                                                            |
 | 17    | `SND_LANDING`       | Falling down                                                                          |
-| 18    | `SND_STAIRS`        | Requires special instrument                                                           |
-| 19    | `SND_HIGHBUZZ`      | Shallow water movement. Requires special instrument                                   |
-| 20    | `SND_LOWBUZZ`       | Deep water movement. Requires special instrument                                      |
-| 21    | `SND_SQUEAKYBUZZ`   | Magicant step. Requires special instrument                                            |
+| 18    | `SND_STAIRS`        | Requires the secondary instrument pack to be loaded with the stair sample at $1D      |
+| 19    | `SND_HIGHBUZZ`      | Shallow water movement. Requires the secondary instrument pack to be loaded with the water sample at $1A |
+| 20    | `SND_LOWBUZZ`       | Deep water movement. Requires the secondary instrument pack to be loaded with the water sample at $1A |
+| 21    | `SND_SQUEAKYBUZZ`   | Magicant step. Requires the secondary instrument pack to be loaded with the step sample at $1A |
 | 22    | `SND_TRUMPET`       | Onett's trumpet player                                                                |
-| 23    | `SND_MUFFLEDBUZZ`   | Bicycle bell. Requires special instrument                                             |
-| 24    | `SND_HEROATTACK`    |                                                                                       |
-| 25    | `SND_MONSTERATTACK` |                                                                                       |
+| 23    | `SND_MUFFLEDBUZZ`   | Bicycle bell. Requires the secondary instrument pack to be loaded with the bell sample at $1A |
+| 24    | `SND_HEROATTACK`    | Plays when a party member attacks                                                     |
+| 25    | `SND_MONSTERATTACK` | Plays when an enemy attacks                                                           |
 | 26    | `SND_BASH`          |                                                                                       |
-| 27    | `SND_SHOOT`         |                                                                                       |
+| 27    | `SND_SHOOT`         | Has nothing to do with shooting, it's used for the menu opening & closing             |
 | 28    | `SND_PRAYING`       |                                                                                       |
-| 29    | `SND_PSI1`          |                                                                                       |
-| 30    | `SND_NORMALBASH`    |                                                                                       |
+| 29    | `SND_PSI1`          | Plays when a party member tries PSI                                                   |
+| 30    | `SND_NORMALBASH`    | Enemy damage                                                                          |
 | 31    | `SND_SMASH`         |                                                                                       |
 | 32    | `SND_HERODEATH`     |                                                                                       |
 | 33    | `SND_ENEMYDEATH`    |                                                                                       |
-| 34    | `SND_GIFTOPEN2`     | Attack misses                                                                         |
+| 34    | `SND_GIFTOPEN2`     | Attack misses/"Fell over!"                                                            |
 | 35    | `SND_DODGE`         |                                                                                       |
 | 36    | `SND_RECOVER`       | HP recovery                                                                           |
-| 37    | `SND_STATUSRECOVER` | Status effect curing                                                                  |
+| 37    | `SND_STATUSRECOVER` | Status effect heal                                                                    |
 | 38    | `SND_SHIELD1`       | Physical shield                                                                       |
 | 39    | `SND_SHIELD2`       | Psychic shield                                                                        |
 | 40    | `SND_STATSUP`       |                                                                                       |
@@ -2646,8 +2646,8 @@ Plays the sound effect of ID `sfx`. Constants are provided, though many names ar
 | 51    | `SND_FIRE1`         |                                                                                       |
 | 52    | `SND_FIRE2`         |                                                                                       |
 | 53    | `SND_FIRE3`         |                                                                                       |
-| 54    | `SND_BRAINSHOCK2`   |                                                                                       |
-| 55    | `SND_PSI2`          |                                                                                       |
+| 54    | `SND_BRAINSHOCK2`   | Counter PSI                                                                           |
+| 55    | `SND_PSI2`          | Plays when an enemy tries PSI                                                         |
 | 56    | `SND_FREEZE1`       |                                                                                       |
 | 57    | `SND_FREEZE2`       |                                                                                       |
 | 58    | `SND_DEFENSEDOWN1`  | Actually the third sound for PSI Freeze                                               |
@@ -2661,39 +2661,39 @@ Plays the sound effect of ID `sfx`. Constants are provided, though many names ar
 | 66    | `SND_FLASH2`        |                                                                                       |
 | 67    | `SND_FLASH3`        |                                                                                       |
 | 68    | `SND_EAT`           |                                                                                       |
-| 69    | `SND_QUIETBEEP`     |                                                                                       |
-| 70    | `SND_MISSILE`       | Throwing a bomb                                                                       |
+| 69    | `SND_QUIETBEEP`     | Unused sound, a quick low sine                                                        |
+| 70    | `SND_MISSILE`       | Throwing a bomb/Bottle rocket                                                         |
 | 71    | `SND_HISS`          | Spray cans                                                                            |
 | 72    | `SND_STATUSCHANGE`  | Actually calling for help                                                             |
-| 73    | `SND_PING`          |                                                                                       |
-| 74    | `SND_THUMP2`        | Lever sound                                                                           |
-| 75    | `SND_MBR`           | Low rumble. Not the Multi Bottle Rocket as this apparently implies                    |
-| 76    | `SND_MAGNET2`       |                                                                                       |
+| 73    | `SND_PING`          | Used by the Sky Runner and Devil's Machine                                            |
+| 74    | `SND_THUMP2`        | Plays with the "Small blast" attack and also when the Devil's Machine is turned off   |
+| 75    | `SND_MBR`           | "Burst into flames"/"Breathed fire" attacks. Not the Multi Bottle Rocket as this apparently implies |
+| 76    | `SND_MAGNET2`       | PSI defense down                                                                      |
 | 77    | `SND_MAGNET3`       | Beam attacks                                                                          |
-| 78    | `SND_WHIRR`         | Burp sound. Requires special instrument                                               |
+| 78    | `SND_WHIRR`         | Deep burp sound, used by Belch. Requires the secondary instrument pack to be loaded with the burp sample at $1A |
 | 79    | `SND_PARALYSIS2`    |                                                                                       |
 | 80    | `SND_BRAINSHOCK3`   |                                                                                       |
-| 81    | `SND_DRILL`         | Wave attacks                                                                          |
+| 81    | `SND_DRILL`         | Giygas' attack/sptting attacks                                                        |
 | 82    | `SND_SPORES`        |                                                                                       |
 | 83    | `SND_AFFLICTED`     |                                                                                       |
-| 84    | `SND_KERPOW`        | Shouting sound                                                                        |
-| 85    | `SND_MYSTERIOUS`    | Zombies that do something mysterious                                                  |
-| 86    | `SND_WARBLING`      | A rumble with a warble behind it                                                      |
-| 87    | (No definition)     | Unused, silent sound effect                                                           |
-| 88    | `SND_SPROING`       | Not really a sproing. Rising high-ish noise                                           |
+| 84    | `SND_KERPOW`        | Shouting sound (Aloysius yelling/"Grumbled about today's youth"                       |
+| 85    | `SND_MYSTERIOUS`    | "Did something mysterious" attack sound                                               |
+| 86    | `SND_WARBLING`      | "Summonsed a storm" attack sound                                                      |
+| 87    | (No definition)     | Inaudible low thump. Plays in a couple of scripts as well as every time you walk through a door. Theorized to act as a "sound stopper" to cancel currently playing sounds |
+| 88    | `SND_SPROING`       | "extinguishing blast" attack sound                                                    |
 | 89    | `SND_REFUEL`        |                                                                                       |
-| 90    | `SND_GIYGASWEAK`    |                                                                                       |
+| 90    | `SND_GIYGASWEAK`    | Giygas breaking down                                                                  |
 | 91    | `SND_FIRE4`         |                                                                                       |
-| 92    | `SND_MUFFLEDBUZZ2`  | Little burp. Requires special instrument                                              |
+| 92    | `SND_MUFFLEDBUZZ2`  | High burp, used by Mini Barf and Slimy Little Pile. Requires the secondary instrument pack to be loaded with the burp sample at $1A |
 | 93    | `SND_SHIELDREFLECT` |                                                                                       |
-| 94    | `SND_CHIRP`         | ＯＫですか？ Requires special instrument                                                    |
+| 94    | `SND_CHIRP`         | ＯＫですか？ Requires an instrument pack to be loaded with the voice sample at $10     |
 | 95    | `SND_BUTTERFLY`     |                                                                                       |
-| 96    | `SND_POSSESSED`     |                                                                                       |
-| 97    | `SND_STAIRS2`       | Faster stairs. Requires special instrument                                            |
-| 98    | `SND_DRUMS`         | Sound that was replaced with shouting in the localisation. This is the original sound |
-| 99    | `SND_STARMASTER`    | Also shield killer                                                                    |
+| 96    | `SND_POSSESSED`     | Possesed/spooky ghost sound. Also the infamous Game Crash sound for some reason       |
+| 97    | `SND_STAIRS2`       | Faster stairs, used in cutscenes. Requires the secondary instrument pack to be loaded with the stair sample at $1D |
+| 98    | `SND_DRUMS`         | Unused. The original sound of Aloysius yelling/spanking his kids in the Japanese game, English game uses sound 84 instead. Sound like rapid drum breaking with most instrument packs |
+| 99    | `SND_STARMASTER`    | Star Master and also shield killer                                                    |
 | 100   | `SND_EDENWARP`      |                                                                                       |
-| 101   | `SND_BIRDS`         | Requires special instrument                                                           |
+| 101   | `SND_BIRDS`         | Two bird chirps                                                                       |
 | 102   | `SND_SPECIALITEM`   |                                                                                       |
 | 103   | `SND_LEARNPSI`      |                                                                                       |
 | 104   | `SND_CHICKEN`       |                                                                                       |
@@ -2703,25 +2703,25 @@ Plays the sound effect of ID `sfx`. Constants are provided, though many names ar
 | 108   | `SND_SPHINX4`       |                                                                                       |
 | 109   | `SND_SPHINX5`       |                                                                                       |
 | 110   | `SND_PYRAMIDOPEN`   |                                                                                       |
-| 111   | `SND_RAPIDKNOCK`    | Requires special instrument                                                           |
-| 112   | (No definition)     | Very quiet drum noise. I believe it is attached to some doors?                        |
+| 111   | `SND_RAPIDKNOCK`    | Quick knock used on locked doors. Requires the secondary instrument pack to be loaded with the kick drum sample at $15 and a snare sample at $16 |
+| 112   | (No definition)     | Unused. Very quiet drum noise, practically silent                                     |
 | 113   | `SND_MANIMANI`      |                                                                                       |
-| 114   | `SND_CREEPY`        |                                                                                       |
-| 115   | `SND_BOXOPEN1`      | Equip item                                                                            |
-| 116   | `SND_BOXTAKE`       | Get item                                                                              |
-| 117   | (No definition)     | Present boxes opening. Identical to `SND_GIFTOPEN` (16)                               |
-| 118   | `SND_CHICKEN2`      | Giving item to NPC                                                                    |
-| 119   | `SND_PSI3`          | Key used                                                                              |
-| 120   | `SND_GUITAR`        | Secret transaction                                                                    |
-| 121   | `SND_BEEP2`         | Pathway opened                                                                        |
-| 122   | `SND_TRUMPETBLAST`  | Naming screen "pow". Requires special instrument                                      |
-| 123   | (No definition)     | Naming screen "blip". Requires special instrument                                     |
-| 124   | `SND_FUNKY`         | Naming screen "clonk". Requires special instrument                                    |
-| 125   | (No definition)     | Naming screen "click". Requires special instrument                                    |
-| 126   | (No definition)     | Naming screen "start". Requires special instrument                                    |
-| 127   | (No definition)     | Unused "correct" sound                                                                |
-| 128   | (No definition)     | Very short "blip"                                                                     |
-| 129   | (No definition)     | Like above but higher                                                                 |
+| 114   | `SND_CREEPY`        | Spooky "plot point" fanfare                                                           |
+| 115   | `SND_BOXOPEN1`      | Equip item. Not used with presents                                                    |
+| 116   | `SND_BOXTAKE`       | Get item from present                                                                 |
+| 117   | (No definition)     | Plays when you step on the pyramid pressure plate. Sounds identical to the Present Open sound (16), but this is slightly quieter) |
+| 118   | `SND_CHICKEN2`      | Purchase item (also giving item to NPC? need to confirm)                              |
+| 119   | `SND_PSI3`          | Bad key machine                                                                       |
+| 120   | `SND_GUITAR`        | Purchase sound used at stands and other shops that don't have cash registers          |
+| 121   | `SND_BEEP2`         | Pathway opened (used 3 times in the game: When the Tenda Chief reads the book, when the strong Tenda lifts the rock, and when the pyramid opens) |
+| 122   | `SND_TRUMPETBLAST`  | Naming screen "slam" when typing a letter. Requires an instrument pack to be loaded with the snare sample at $07 |
+| 123   | (No definition)     | Naming screen "blip" when moving cursor horizontal. Requires an instrument pack to be loaded with the sine wave sample at $08 |
+| 124   | `SND_FUNKY`         | Naming screen "clonk" when moving cursor horizontal. Requires an instrument pack to be loaded with the bongo sample at $05 |
+| 125   | (No definition)     | Naming screen "click" when using backspace. Requires an instrument pack to be loaded with the bongo sample at $05 |
+| 126   | (No definition)     | Naming screen alternate "ok" sound used when start is pressed. Requires an instrument pack to be loaded with a bunch of samples (it uses the bongo, monty python crowd, and "infinity" samples) |
+| 127   | (No definition)     | Unused, unplayable sound, as the game only allows up to 126 before looping back to 1. Unused "correct" sound |
+| 128   | (No definition)     | Unused, unplayable sound, as the game only allows up to 126 before looping back to 1. Very short "blip" |
+| 129   | (No definition)     | Unused, unplayable sound, as the game only allows up to 126 before looping back to 1. Like above but higher |
 
 ***
 ### `music_resume` - Play current sector's music
