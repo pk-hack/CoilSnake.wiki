@@ -2589,7 +2589,7 @@ CCScript offers `music_stop` as an alias for this command. It was created earlie
 | -------- | ----------- | -------------------- | ----------------- |
 | `sfx`    | `byte`      | Sound effect to play | Argument register |
 
-Plays the sound effect of ID `sfx`. Coilsnake has Definitions defined for many of them, though a lot of them are very inaccurate:
+Plays the sound effect of ID `sfx`. There are definitions for many but not all of them. These definitions are also frequently misleading or incorrect. The following table documents values, definitions where applicable, and descriptions where it's not obvious.
 
 | Value | Definition          | Description                                                                           |
 | ----- | ------------------- | ------------------------------------------------------------------------------------- |
