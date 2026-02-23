@@ -3407,7 +3407,7 @@ This does not set the location you respawn at. Use [`set_respawn_point`](#set_re
 | `num`             | `byte`      | Maximum expected value of result register |                   |
 | (Result register) | N/A         | Switch statement jump index               |                   |
 
-Begin a switch statement. This should be followed by `num` instances of [`switch_entry`](#switch_entry---switch-statement-case). Based on the result register, one of the [`switch_entry`](#switch_entry---switch-statement-case) locations will be called to in the same manner as [`call`](#call---call-text-subroutine) (ie. if the result register is 0, the first entry will be jumped to, if it is 1, the second entry will be jumped to, etc). This is often used in the vanilla game to provide similar functionality to [`goto_if_false`](#goto_if_false---go-to-location-if-result-register-is-0) / [`goto_if_true`](#goto_if_true---go-to-if-result-register-is-not-0), but for subroutine behaviour instead.
+Begin a switch statement. This should be followed by `num` instances of [`switch_entry`](#switch_entry---switch-statement-case). Based on the result register, one of the [`switch_entry`](#switch_entry---switch-statement-case) locations will be called to in the same manner as [`call`](#call---call-text-subroutine) (ie. if the result register is 1, the first entry will be jumped to, if it is 2, the second entry will be jumped to, etc). This is often used in the vanilla game to provide similar functionality to [`goto_if_false`](#goto_if_false---go-to-location-if-result-register-is-0) / [`goto_if_true`](#goto_if_true---go-to-if-result-register-is-not-0), but for calling behaviour instead of a go-to.
 
 ***
 ### `try_fixing_an_item` - Perform a random fix of one of Jeff's items
