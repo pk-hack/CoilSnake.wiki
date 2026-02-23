@@ -2603,7 +2603,7 @@ Plays the sound effect of ID `sfx`. There are definitions for many but not all o
 | 8     | `SND_DOOROPEN`      | Requires the secondary instrument pack to be loaded with the door sample at $1C       |
 | 9     | `SND_DOORCLOSE`     | Requires the secondary instrument pack to be loaded with the door sample at $1C       |
 | 10    | `SND_PHONERING`     |                                                                                       |
-| 11    | `SND_PHONEPICKUP`   | Using whe picking or hanging up the phone                                             |
+| 11    | `SND_PHONEPICKUP`   | Using when picking or hanging up the phone                                             |
 | 12    | `SND_KACHING`       | Cash register sound. Requires the secondary instrument pack to be loaded with the sample at $1B. ALSO used for the Moonside warp sound, requires the secondary instrument pack to be loaded with the Moonside sample at $1B |
 | 13    | `SND_FOOTSTEP`      | Camera shutter. Requires the secondary instrument pack to be loaded with the camera sample at $1A |
 | 14    | `SND_BEEOOP`        | Bubble Monkey floating                                                                |
