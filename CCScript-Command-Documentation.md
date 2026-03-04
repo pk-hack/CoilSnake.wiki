@@ -78,17 +78,17 @@ A destination for PSI Teleport. These are defined in `psi_teleport_destination_t
 #### Inventory slots
 A position of an item in a character's inventory. 1 is the top-left-most slot, 2 is the top-right-most slot, 3 and 4 are the same but the next row down, etc. Party members can carry 14 items each. Escargo Express also has its own inventory of 36 items.
 #### Status groups and effects
-Statuses effects are sorted into groups, of which only one status effect can be active at a time. When inflicting another status within a group, the lower ID takes priority. They are as follows:
+Statuses effects are sorted into groups, of which only one status effect can be active at a time. When inflicting another status within a group, the lower ID takes priority. For all groups, status #1 means "no status". Others are as follows:
 
 | Group ID | Group Description         | Statuses in the group                                                                                     | Notes                                                   |
 | -------- | ------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| 1        | Persistent (Easy to heal) | 1. Unconscious<br>2. Diamondised<br>3. Paralysed<br>4. Nauseous<br>5. Poisoned<br>6. Sunstroke<br>7. Cold | Can be healed by different tiers of PSI healing         |
-| 2        | Persistent (Hard to heal) | 1. Mushroomised<br>2. Possessed                                                                           | Cannot be healed by PSI healing                         |
-| 3        | Temporary                 | 1. Asleep<br>2. Crying<br>3. Immobilised<br>4. Solidified                                                 | Cures automatically in some way. Goes away after battle |
-| 4        | Strangeness               | 1. Feeling strange                                                                                        | Goes away after battle                                  |
-| 5        | Concentration             | 1. Can't concentrate<br>2. Can't concentrate (for 4 turns)                                                | Goes away after battle                                  |
-| 6        | Homesick                  | 1. Homesick                                                                                               | Can affect anyone even though usually only Ness gets it |
-| 7        | Shields                   | 1. PSI power shield<br>2. PSI shield<br>3. Power shield<br>4. Shield                                      | Goes away after battle                                  |
+| 1        | Persistent (Easy to heal) | 2. Unconscious<br>3. Diamondised<br>4. Paralysed<br>5. Nauseous<br>6. Poisoned<br>7. Sunstroke<br>8. Cold | Can be healed by different tiers of PSI healing         |
+| 2        | Persistent (Hard to heal) | 2. Mushroomised<br>3. Possessed                                                                           | Cannot be healed by PSI healing                         |
+| 3        | Temporary                 | 2. Asleep<br>3. Crying<br>4. Immobilised<br>5. Solidified                                                 | Cures automatically in some way. Goes away after battle |
+| 4        | Strangeness               | 2. Feeling strange                                                                                        | Goes away after battle                                  |
+| 5        | Concentration             | 2. Can't concentrate<br>3. Can't concentrate (for 4 turns)                                                | Goes away after battle                                  |
+| 6        | Homesick                  | 2. Homesick                                                                                               | Can affect anyone even though usually only Ness gets it |
+| 7        | Shields                   | 2. PSI power shield<br>3. PSI shield<br>4. Power shield<br>5. Shield                                      | Goes away after battle                                  |
 #### Letters
 The encoded form of a letter. This is the same as ASCII encoding, but raised by `0x30` (ie. "a" is ASCII `0x61` and EB encoding `0x91`). Another easy way to look at this is the font graphics: the row is the first hex digit (starting at 5) and the column is the second digit. 
 #### Appearance styles
