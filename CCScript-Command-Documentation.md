@@ -815,9 +815,10 @@ Gets the amount of experience needed to reach the next level for player characte
 | `char`   | `byte`      | [Party member](#party-member-ids) whose inventory to use | Result register   |
 | `slot`   | `byte`      | [Inventory slot](#inventory-slots)                       | Argument register |
 
-| Return location | Description                    |
-| --------------- | ------------------------------ |
-| Result register | [Item](#item-ids) in that slot |
+| Return location   | Description                                          |
+| ----------------- | ---------------------------------------------------- |
+| Result register   | [Party member](#party-member-ids) who holds the item |
+| Argument register | [Item](#item-ids) in that slot                       |
 
 Gets the ID of an item in index `slot` of player character `char`'s inventory. If there is no item in that slot, 0 will be returned.
 
