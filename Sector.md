@@ -33,7 +33,7 @@ The location of the Ness or arrow icon on the map. I \*think\* it's pixel coordi
 ***
 
 > [!TIP]
-> * Unlike tile mode, you use *left* click to select a sector. All the usual shortcuts - Ctrl and double click - still apply the same, just with this mouse button instead.
+> * Unlike tile mode, you use *left* click to select a sector. All the usual shortcuts - Ctrl and double click - still apply the same, just with this mouse button instead. This behaviour can be changed in the settings.
 > * When you right click, it opens a context menu. This lets you copy various attributes of the sector:
 >   * Copy entirety - Copies tileset/palette data, tiles, and properties
 >   * Copy data - Copies tileset/palette data and properties
