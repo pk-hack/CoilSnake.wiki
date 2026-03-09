@@ -89,6 +89,7 @@ Statuses effects are sorted into groups, of which only one status effect can be 
 | 5        | Concentration             | 2. Can't concentrate<br>3. Can't concentrate (for 4 turns)                                                | Goes away after battle                                  |
 | 6        | Homesick                  | 2. Homesick                                                                                               | Can affect anyone even though usually only Ness gets it |
 | 7        | Shields                   | 2. PSI power shield<br>3. PSI shield<br>4. Power shield<br>5. Shield                                      | Goes away after battle                                  |
+| 8        | Party status              | 2. Burned (Teleport crash)<br>3. Unknown<br>4. Speed boost (Skip sandwich)| Applies to the party, not an individual character
 #### Letters
 The encoded form of a letter. This is the same as ASCII encoding, but raised by `0x30` (ie. "a" is ASCII `0x61` and EB encoding `0x91`). Another easy way to look at this is the font graphics: the row is the first hex digit (starting at 5) and the column is the second digit. 
 #### Appearance styles
