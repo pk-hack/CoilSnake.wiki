@@ -30,6 +30,9 @@ If anything other than None, it displays an arrow instead of the usual Ness head
 #### Icon position
 The location of the Ness or arrow icon on the map. I \*think\* it's pixel coordinates.
 
+### Sector User Data
+See [[Sector User Data]]
+
 ***
 
 > [!TIP]
