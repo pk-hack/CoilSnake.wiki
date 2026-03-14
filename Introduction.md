@@ -32,7 +32,7 @@ To begin, you’ll need two essential items:
 1. **Image Editor**:  
    Recommended options include:  
    - [GraphicsGale](https://graphicsgale.com/us/) (Free)
-   - [Aseprite](https://www.aseprite.org/) (Paid)
+   - [Aseprite](https://www.aseprite.org/) (Paid but open source; can build it yourself)
    - [Photoshop](https://www.adobe.com/products/photoshop.html) (Paid, requires subscription)
    - [Libresprite](https://libresprite.github.io/#!/) (a free but slightly older version of Aseprite)
 
