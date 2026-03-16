@@ -13,7 +13,7 @@ This isn't a song ID, it's an ID of the map music configuration entry to use. Yo
 
 ### Properties
 Defines some other behavior of the sector. Each entry is pretty self-explanatory. Some aren't:
-* "Indoors" dictates if you can use the bike and if Magic Butterflies spawn (I think...)
+* "Indoors" dictates if Magic Butterflies randomly spawn (I think...)
 * "Indoors and butterflies" is not functional in-game.
 
 ### PSI Teleport
