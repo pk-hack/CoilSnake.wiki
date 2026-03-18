@@ -73,6 +73,8 @@ These scripts make it so you can add new entries to several tables! Please note 
 * One of the most sought after modifications since the PK Hack community started. This script lets you have 6 letter names without any cheating or faking.
 * It works by sticking the characters in the HP/PP boxes closer, which may not look the best for certain names or combinations of symbols.
 * Since this script shares a portion in RAM with the `expand_flags` script, make sure to set up the right block inside this file, depending on whether you're also using `expand_flags` or not (thanks, cooprocks123e!).
+* Get a naming skip patch compatible with six letter names [here](https://gist.github.com/Vittorioux/6465c51c8d59b99ff95fe4cf4909dd6d)!
+
 ### [CCExpand](https://github.com/charasyn/CCExpand/) by cooprocks123e
 * Use this to write your own control codes in ASM
 * To use, write an ASM function and then add it as a new control code in the `CodeTable` section in the `ccexpand.ccs` file
