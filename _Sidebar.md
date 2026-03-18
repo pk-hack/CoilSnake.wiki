@@ -91,7 +91,7 @@
 * [[Trying Out Your Translation | Tutorial: Trying Your Translation]]
 * [[Translating Enemies and Items | Tutorial: Translating Items and Enemies]]
 * [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
-* [[Translating Misc Text | Tutorial: Translatihttps://github.com/pk-hack/CoilSnake/wiki/Sector-User-Datang Misc Text]]
+* [[Translating Misc Text | Tutorial: Translating Misc Text]]
 * [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
 * [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
 * [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
