@@ -138,4 +138,4 @@ Finding a specific line of dialogue can be tricky, but [AstroGrep](http://astrog
 * **`@`**: The `@` character simply represents the little circle dot that starts at the beginning of most sentences in EarthBound.
 * **`|` and `/`**: `|` and `/` are shortcuts of the `pause()` command. A slash pauses for five frames (`pause(5)`) and a pipe pauses for fifteen.
 * **`<` and `>`**: Since double-quotation marks (") are used in the syntax of CCScript, these act as aliases to print them in-game. For instance, \<Cracked Bat\> will print "Cracked Bat"
-* **Keywords**: Anything that doesn't fall into these categories is a keyword. This can include command definitions (`command`), constant definitions (`define`), imports (`import`), binary files (`incbin`), and more. See the language reference linked above for more on these. 
+* **Keywords**: Anything that doesn't fall into these categories is a keyword. This can include command definitions (`command`), constant definitions (`define`), imports (`import`), binary files (`insertbin`), and more. See the language reference linked above for more on these. 
