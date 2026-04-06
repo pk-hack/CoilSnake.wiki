@@ -3049,7 +3049,7 @@ Performs a warp. The location and transition style is defined by the entry of ID
 | --------------- | ------------------------------ |
 | Result register | Outcome of the battle (0 or 1) |
 
-Begins a battle against the enemy group `group` (an index in `enemy_groups.yml`). As a scripted battle, neither side will start with an advantage, and other enemies on the overworld cannot join in. The return value will be 1 for player victory, and 0 for all other cases (game over, or the unused Clumsy Robot death and Teleport Box item)
+Begins a battle against the enemy group `group` (an index in `enemy_groups.yml`). As a scripted battle, neither side will start with an advantage, and other enemies on the overworld cannot join in. The return value will be 0 for player victory, and 1 for all other cases (game over, or the unused Clumsy Robot death and Teleport Box item)
 
 ***
 ### `font_normal` - Set the font to the regular font
