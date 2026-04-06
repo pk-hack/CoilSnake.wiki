@@ -23,6 +23,7 @@ Will set a flag when walked on and can also trigger a script.
 > * Some trigger types require certain collision flags, or they won't work. EBME will notify you if they aren't placed on the correct collision and provide a button to quickly fix the problem.
 > * You can set a door's destination by clicking on the map when you use the "Set destination" button. You can also jump to it.
 > * When you right-click, you can quickly add a generic trigger, rope, or ladder by pressing T, L, and R respectively.
+> * The vanilla game gives doors inverted flag 340 when they should always be locked. Attached dialogue will still run.
 
 ***
 ![image](https://github.com/user-attachments/assets/00bd1fc7-c0ba-4c2f-8d7f-3b83bf49dd94)
