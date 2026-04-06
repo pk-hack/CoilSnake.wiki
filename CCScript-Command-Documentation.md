@@ -321,7 +321,7 @@ Moves text parsing to the location of `target`.
 
 | Argument | Data length | Description      | Behaviour if zero |
 | -------- | ----------- | ---------------- | ----------------- |
-| `num`    | `byte`      | Value to compare | Argument register |
+| `num`    | `byte`      | Value to compare |                   |
 
 | Return location | Description                       |
 | --------------- | --------------------------------- |
