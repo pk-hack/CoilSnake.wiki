@@ -2,7 +2,7 @@ Triggers, formerly known as doors, are objects that exist on an 8x8px grid and a
 
 ## Trigger types
 ### ![triggerDoor](https://github.com/user-attachments/assets/f3c96296-f347-41fc-b053-7e5ee2cc4832) Door
-Optionally executes a script and then warps the player sogmewhere else. Can be "locked" with a flag, preventing the warp but not the script. For information on warp styles, see [[Warp & TP]].
+Optionally executes a script and then warps the player somewhere else. Can be "locked" with a flag, preventing the warp but not the script. For information on warp styles, see [[Warp & TP]].
 ### ![triggerEscalator](https://github.com/user-attachments/assets/3708733c-f1a0-4f0b-93b8-e13f6654c269) Escalator
 When the player steps on these, they'll begin moving in the specified direction until they hit another escalator trigger. The terminus should have its direction set to "Nowhere".
 ### ![triggerLadder](https://github.com/user-attachments/assets/084c8dcf-5170-44f7-ac03-0d85a9bfca36) Ladder
