@@ -2,7 +2,7 @@ Triggers, formerly known as doors, are objects that exist on an 8x8px grid and a
 
 ## Trigger types
 ### ![triggerDoor](https://github.com/user-attachments/assets/f3c96296-f347-41fc-b053-7e5ee2cc4832) Door
-Optionally executes a script and then warps the player sogmewhere else. Can be "locked" with a flag. For information on warp styles, see [[Warp & TP]].
+Optionally executes a script and then warps the player sogmewhere else. Can be "locked" with a flag, preventing the warp but not the script. For information on warp styles, see [[Warp & TP]].
 ### ![triggerEscalator](https://github.com/user-attachments/assets/3708733c-f1a0-4f0b-93b8-e13f6654c269) Escalator
 When the player steps on these, they'll begin moving in the specified direction until they hit another escalator trigger. The terminus should have its direction set to "Nowhere".
 ### ![triggerLadder](https://github.com/user-attachments/assets/084c8dcf-5170-44f7-ac03-0d85a9bfca36) Ladder
@@ -23,7 +23,7 @@ Will set a flag when walked on and can also trigger a script.
 > * Some trigger types require certain collision flags, or they won't work. EBME will notify you if they aren't placed on the correct collision and provide a button to quickly fix the problem.
 > * You can set a door's destination by clicking on the map when you use the "Set destination" button. You can also jump to it.
 > * When you right-click, you can quickly add a generic trigger, rope, or ladder by pressing T, L, and R respectively.
-> * The vanilla game gives doors inverted flag 340 when they should always be locked. Attached dialogue will still run.
+> * The vanilla game gives doors inverted flag 340 when they should always be locked. The attached script will still run.
 
 ***
 ![image](https://github.com/user-attachments/assets/00bd1fc7-c0ba-4c2f-8d7f-3b83bf49dd94)
