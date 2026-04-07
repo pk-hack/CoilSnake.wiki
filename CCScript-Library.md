@@ -248,6 +248,14 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * This script frees up 5 items slots that were formerly taken up by Lucky Sandwiches.
 * When buying a Lucky Sandwich in shop, the game would randomly give you one of 6 identically named Lucky Sandwiches, each one having a different effect! This script allows you to have ONE Lucky Sandwich item with the same 6 effects randomly chosen AFTER you use it!
 
+### [Expanded Shops](https://gist.github.com/ShadowOne333/a99bc53cc5e035933831a5f4ef7d1a28) by ShadowOne333
+* Normally, there are 65 different shops entries in the game, each with 7 different items.
+* This expands it so that there can now be 255 different shop entries.
+* No longer will you have to overwrite a pre-existing shop entry, like Shop 49.
+(Shops 64 and 65 might be unused too, but with this hack we don't need to worry about those two).
+* Requires the [item_definitions.ccs](https://gist.github.com/ShadowOne333/33609e621e82fa7896b740bf6f9e7c73) file as well as the [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) file in order to compile correctly
+* Could probably work alongside the New Shops+Bulk buying script below.
+
 ### [New Shops + Bulk-buying (V2)](https://gist.github.com/Supremekirb/2cc0fb5aee338a7c4c3ccc11b5d99025) by Supremekirb (w/ cooprocks, based off old scripts from the forums)
 * Makes adding custom shops to the game very easy.
 * Now has full feature & code parity with vanilla shops.
