@@ -29,6 +29,7 @@ TODO: Screenshots and blurbs?
 - [Brazillian Portugese](https://forum.starmen.net/forum/Community/PKHack/EarthBound-in-Brazilian-Portuguese/first)
 - [Italian](https://forum.starmen.net/forum/Games/Mother3FanTranslation/EarthBound-Italian-Translation-COMPLETED/first)
 - [Japanese](https://forum.starmen.net/forum/Community/PKHack/EarthBound-finally-translated-into-Japanese/page/1#post2252125)
+- [Arabic] ( Coming soon... not promised )
 
 ## Relocalizations & Quality of Life 
 - [MaternalBound Redux](https://github.com/ShadowOne333/MaternalBound-Redux), an advanced fork of [MaternalBound](https://github.com/ShadowOne333/MaternalBound)
