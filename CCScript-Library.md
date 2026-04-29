@@ -212,11 +212,6 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * Modifies the CC_1F control code tree
 * This will add [1F 32], [1F 33], and [1F 34] so that you can switch fonts. This will mirror what you will see in the Font folder.
 
-###[Easy Boss/Battle Phases](https://gist.github.com/danisbravely/74d39b16e80484563e2512cc61499510) by DanSora
-* Adds a new command for transitioning and switching enemies at the end of battle
-* This makes it possible to create "Phases" for boss fights or other battles, similar to the Carbon/Diamond Dog or Giygas.
-* Requires asm65816, asmref, and JSL_RTS
-
 - Usage:
   - `[1F 30] = Normal Font`
   - `[1F 31] = Saturn Font`
@@ -224,6 +219,10 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
   - `[1F 33] = Battle Font`
   - `[1F 34] = Small Font`
 
+### [Easy Boss/Battle Phases](https://gist.github.com/danisbravely/74d39b16e80484563e2512cc61499510) by DanSora
+* Adds a new command for transitioning and switching enemies at the end of battle
+* This makes it possible to create "Phases" for boss fights or other battles, similar to the Carbon/Diamond Dog or Giygas.
+* Requires asm65816, asmref, and JSL_RTS
 
 ### [Branching Dialogue System](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984)
 * An implementation of branching dialogue via EB++
