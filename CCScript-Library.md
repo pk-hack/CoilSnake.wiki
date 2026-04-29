@@ -220,8 +220,9 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
   - `[1F 34] = Small Font`
 
 ### [Easy Boss/Battle Phases](https://gist.github.com/danisbravely/74d39b16e80484563e2512cc61499510) by DanSora
-* Adds a new command for transitioning and switching enemies at the end of battle
+* Adds a new command for transitioning and switching enemies, music, and backgrounds at the end of battle
 * This makes it possible to create "Phases" for boss fights or other battles, similar to the Carbon/Diamond Dog or Giygas.
+* Might be a bit buggy or weird (usually depending on what BGs you use.)
 * Requires asm65816, asmref, and JSL_RTS
 
 ### [Branching Dialogue System](https://gist.github.com/ShadowOne333/159191bececdae6ef6ab331aaf355984)
