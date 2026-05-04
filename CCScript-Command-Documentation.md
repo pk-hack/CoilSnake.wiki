@@ -1574,7 +1574,7 @@ CCScript also offers two self-explanatory aliases for this command: `smash` and 
 | -------- | ----------- | ------------ | ----------------- |
 | `size`   | `byte`      | Padding size |                   |
 
-Configures number padding for the current window. If the most significant bit of `size` is set, then numbers printed via [`number`](#number---print-number) will become right-aligned. The lower nybble dictates how many digits the printed numbers will be padded to (eg. if the intention is to print a right-aligned four-digit value, then `set_num_padding(0x74)` should be used to create the correct padding). If the most significant bit of `size` is not set, then numbers will be printed as usual.
+Configures number padding for the current window. If the most significant bit of `size` is set, then numbers printed via [`number`](#number---print-number) will become right-aligned. The lower nybble dictates how many digits the printed numbers will be padded to (eg. if the intention is to print a right-aligned four-digit value, then `set_num_padding(0x84)` should be used to create the correct padding). If the most significant bit of `size` is not set, then numbers will be printed as usual.
 
 This command goes unused in the vanilla game, so the MSG format equivalent is unknown.
 
