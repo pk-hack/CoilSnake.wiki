@@ -122,7 +122,8 @@ There are a total of 1024 event flags that you can use, with the flags numbered 
 ### Flags that are referenced in unusual places
 
 * flag 18 (0x12) is "Buzz Buzz in party" is referenced in the global "door refresh" script. (You can change this with the [on_refresh](https://starmen.net/pkhack/ccscript/Reference.html#c_on_refresh) command in ccscript.)
-* Many movement scripts check and set flags, which can be surprising since movement scripts are rather opaque. For example, Lier X. Aggerate in his basement has a bunch of movement scripts that set flags 0x20, 0x21, 0x132, and 0x133 as he runs around.
+* Many movement scripts check and set flags, which can be surprising since movement scripts are rather opaque. For example, Lier X. Agerate in his basement has a bunch of movement scripts that set flags 0x20, 0x21, 0x132, and 0x133 as he runs around.
+* flags 522 through 528 are used by various vanilla scripts to relay information between movement scripts and normal message scripts -- the Slot Machine brothers' results, whether to grow or shrink the oval vignette window in the final battle prayers, and even which way Apple Kid's mouse should move out of the way of the door, to name a few examples.
 * flag 146, "Runaway Five free from Topolla" is also referenced in the Clumsy Robot's death action
 
 ### Flags needed to get out of the game's intro
