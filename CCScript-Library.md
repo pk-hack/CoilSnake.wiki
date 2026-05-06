@@ -250,9 +250,11 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * Requires the [extended window table](https://github.com/pk-hack/CoilSnake/wiki/CCScript-Library#extended-window-table-by-cooprocks123e) from above.
 * If you don't want to expand the text window table, you can use [this version](https://gist.github.com/charasyn/64cecb2634c6420d14eabca4a7da6b09).
 
-### [Lucky Sandwich Revamp](https://gist.github.com/Messianic/6be11a574e30989874b0fcd24d935674)
-* This script frees up 5 items slots that were formerly taken up by Lucky Sandwiches.
-* When buying a Lucky Sandwich in shop, the game would randomly give you one of 6 identically named Lucky Sandwiches, each one having a different effect! This script allows you to have ONE Lucky Sandwich item with the same 6 effects randomly chosen AFTER you use it!
+### [Lucky Sandwich Revamp](https://gist.github.com/ShadowOne333/255b96f2e50df610495ee46639cbe948)
+* The original game randomizes which one out of 6 Lucky Sandwich items you get when purchasing it from a shop. This script modifies the default Battle Action for the Lucky Sandwich (item ID 226) to use a custom battle action which randomizes its effect on use, randomizing between 1 out of the 6 possible effects from all the Lucky Sandwiches.
+* Frees up 5 items slots that were originally used by the other 5 Lucky Sandwich item entries (227-231) in item_config_table.yml
+* Requires [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281) file as well as the [ASMRef.ccs](https://gist.github.com/HS39/32436ae8b27aac7fb956bc03cf4c8244) file in order to compile correctly, as well as the [Extended Battle Action Table by D-man](https://gist.github.com/D-Programming-Man/57f4ba1d3f8a8ff84d2bd19871afe869) in order to add the new battle action for the Lucky Sandwich.
+* Make sure to read the two additional modifications listed at the beginning of the file for proper implementation of this code.
 
 ### [Expanded Shops](https://gist.github.com/ShadowOne333/a99bc53cc5e035933831a5f4ef7d1a28) by ShadowOne333
 * Normally, there are 65 different shops entries in the game, each with 7 different items.
