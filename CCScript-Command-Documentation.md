@@ -2706,7 +2706,7 @@ Plays the sound effect of ID `sfx`. There are definitions for many but not all o
 | 109   | `SND_SPHINX5`       |                                                                                       |
 | 110   | `SND_PYRAMIDOPEN`   |                                                                                       |
 | 111   | `SND_RAPIDKNOCK`    | Quick knock used on locked doors. Requires the secondary instrument pack to be loaded with the kick drum sample at $15 and a snare sample at $16 |
-| 112   | (No definition)     | Unused. Very quiet drum noise, practically silent                                     |
+| 112   | (No definition)     | Very quiet low pitched drum noise, practically silent. Warp styles 6 and 12 play this sound, which are used for entering and leaving areas that play the shop theme. It's theorized that shops were intended to have a special door sound before they decided to dummy it out. |
 | 113   | `SND_MANIMANI`      |                                                                                       |
 | 114   | `SND_CREEPY`        | Spooky "plot point" fanfare                                                           |
 | 115   | `SND_BOXOPEN1`      | Equip item. Not used with presents                                                    |
