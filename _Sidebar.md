@@ -24,6 +24,7 @@
 * [[Fonts]]
    * [[6 Letter Names]]
 * [[Layer 3 Animations]]
+* [[Expand PSI Animations]]
 * [[Swirls]]
 
 ### Characters and Dialogue
