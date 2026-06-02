@@ -26,20 +26,20 @@ In the case of animations that use vanilla tilesets, simply specifying which til
 
 * Lifeup animation based on Mother 3:
     * [Anim file](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/Lifeup.anim)
-    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/LifeupHealingTileset.anim)
+    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/LifeupHealingTileset.smc)
 
 * Healing animation based on Mother 3:
     * [Anim file](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/Healing.anim)
-    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/LifeupHealingTileset.anim)
+    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/LifeupHealingTileset.smc)
 
 * Offense Up animation based on Mother 3:
     * [Anim file](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/Offense.anim)
-    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/OffenseDefenseTileset.anim)
+    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/OffenseDefenseTileset.smc)
 
 * Defense Up / Defense Shower animation based on Mother 3:
     * [Anim file](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/Defense.anim)
-    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/OffenseDefenseTileset.anim)
+    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/OffenseDefenseTileset.smc)
 
 * Quick Up animation based on Mother 3:
     * [Anim file](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/Quick.anim)
-    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/OffenseDefenseTileset.anim)
+    * [Tileset](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/M3Anims/OffenseDefenseTileset.smc)
