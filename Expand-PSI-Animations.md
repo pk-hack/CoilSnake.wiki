@@ -6,7 +6,7 @@ In order to be able to expand the maximum number of PSI animations that you can 
 
 Additionally, there's a more in depth modification of the [Expanded PSI Animations hack by ShadowOne333](https://github.com/ShadowOne333/MaternalBound-Redux/blob/main/Project/ccscript/expansion/Extended_PSI_Animations.ccs), but that one requires the user to update the pointers and data manually based on Hex data, so it is not recommended for use, only for analysis and a plausible CCS-only implementation down the road.
 
-It is possible to update or change the addresses mentioned in Jeffman's tutorial, but bare in mind that doing so would also mean changing those addresses within the PSI Animation Editor as well.
+It is possible to update or change the addresses mentioned in Jeffman's tutorial, but bare in mind that doing so would also mean changing those addresses within the PSI Animation Editor and the CCS file as well.
 
 Finally, when you are about to compile the project with the modifications explained in Jeffman's tutorial, remember to change the CCScript address by going into Settings -> Configure CCScript -> Input CCScript Offset and changing it from F10000 to F31000. Otherwise, Coilsnake will complain about that specific range already being used for compilation in some cases. If you change the addresses for the PSI Animations from Jeffman's tutorial, make sure to also update this CCScript address setting accordingly.
 
