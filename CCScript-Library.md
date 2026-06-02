@@ -330,10 +330,7 @@ The coolest section. Possibly.
 * Make sure to read the start of the file for further information and changes needed to be made in the CCScript dump for it work properly.
 * The following sprites are needed in your Project inside SpriteGroups. They're numbered 477-480, but they can be renamed/replace any existing Sprite inside SpriteGroups. They use the same dimensions as sprite 7 inside sprite_groups.yml. (If you want to use them as-is, you need a specific version of Coilsnake that allows for expanded sprite groups to be used past sprite 463, you can get it here [Coilsnake-Next](https://github.com/ShadowOne333/MaternalBound-Redux/raw/refs/heads/main/CoilSnake%20(Py3.8-win32).zip) )
 
-    <img width="128" height="192" alt="477" src="https://github.com/user-attachments/assets/4f3054bc-bea8-4816-baed-70b177e937a3" />  
-<img width="128" height="192" alt="478" src="https://github.com/user-attachments/assets/8f1e8e0a-8c5a-4dd8-be19-6415b62a15f9" />  
-<img width="128" height="192" alt="479" src="https://github.com/user-attachments/assets/4b9096ba-9d86-479f-81a3-c71613d79c41" />  
-<img width="128" height="192" alt="480" src="https://github.com/user-attachments/assets/55177a1e-4434-42ad-bdc1-7404779b584e" />
+    <img width="128" height="192" alt="477" src="https://github.com/user-attachments/assets/4f3054bc-bea8-4816-baed-70b177e937a3" />   <img width="128" height="192" alt="478" src="https://github.com/user-attachments/assets/8f1e8e0a-8c5a-4dd8-be19-6415b62a15f9" />   <img width="128" height="192" alt="479" src="https://github.com/user-attachments/assets/4b9096ba-9d86-479f-81a3-c71613d79c41" />   <img width="128" height="192" alt="480" src="https://github.com/user-attachments/assets/55177a1e-4434-42ad-bdc1-7404779b584e" />
 
 ### [Multiple Bosses in a Single Battle](https://github.com/Messianic/Schtuffz/blob/main/Boss_Check.ccs) by Messianic & vittorio
 * Now you can have more than one boss enemy in battle and killing one will not destroy the other!
