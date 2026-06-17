@@ -47,6 +47,8 @@ This tutorial draws heavily from [Lyrositor](https://github.com/lyrositor)'s **[
 
 While the original guide is outdated, it served as a valuable foundation for this resource.
 
+Hang on... This is editable by anyone. Is this intentional or was it meant to be only editable by members of the team?
+
 ## Additional Resources  
 
 - [Custom Overworld Sprite Palettes](https://www.compnode.net/coilsnake/spritegroup-palettes.html)  
