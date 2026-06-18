@@ -19,3 +19,9 @@ This example will make it so Twoson will have an animated palette that makes its
 9. Add the [animated_palette_configuration_table.ccs](https://gist.github.com/gabblstack/9e19d0ce584de16fe6aaa954317dc0e9) to your project's ccscript folder and configure it to how you'd like.
 10. Edit the map this new palette animation is meant for to use palette animation 9. 
 
+
+## This info was on the Tile Animations page and I haven't read through to see if there's anything here that's not already on this page so I'm pasting it here real quick to save it cause I'm deleting it from the animated tile page ok thanks bye
+
+Each event palette has the option of choosing one of 32 different palette animations to display after the map has faded in, numbered 1 to 32. (Only 8 of these contain anything interesting.) A table of 32-bit pointers to every palette animation can be found at `$DFE4E1` in the ROM.
+A palette animation consists of a 32-bit pointer to compressed palette data, made of (96 * number of animation frames) colors, followed by a byte specifying the number of animation frames, followed by one byte for each animation frame, used as a duration. A palette animation may contain up to 10 animation frames using the RAM layout of the vanilla game.
+CoilSnake and EB Project Editor currently do not have any built-in support for editing palette animations, but as mentioned before, it is easy to choose which animation a given event palette uses in `map_palette_settings.yml`.
