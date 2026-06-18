@@ -270,6 +270,11 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * Adds the feature of bulk-buying items! Can also be disabled if you don't like it.
 * Requires asm65816 and CCExpand. Follow the instructions in the file for installation.
 
+### [Integrated Bulk-buying](https://gist.github.com/EpicSignal/81cc232ad7133119ed69502d05dd2b35) by Atlantixa and EpicSignal
+* Adds the option to bulk purchase items into EarthBound's default shops.
+* Built off of SupremeKirb's original New Shops + Bulk-buying [script](https://gist.github.com/Supremekirb/2cc0fb5aee338a7c4c3ccc11b5d99025) and modifications done by Atlantixa.
+* Requires asm65816 and CCExpand. Check out the setup instructions in the file.
+
 ### [Easy deaths](https://gist.github.com/tolmar/3edffb0cff9f842acb3f23fc2dc177f4) by JTolmar ###
 * Makes it so dying doesn't halve your money.
 * Makes it so all the kids revive with full HP/PP on death. (There's a comment near the bottom of the file that says how to disable this.)
