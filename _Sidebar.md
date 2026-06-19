@@ -51,7 +51,7 @@
 ### Map Editing
 * [[Tile Data]]
   * [[Palette Animations]]
-  * [[Graphical Animations]]
+  * [[Map Tile Animations]]
   * [[Collision Data]]
 * [[EBME]]
    * [[Project]]
