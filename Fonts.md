@@ -51,7 +51,12 @@ test_npc:
 ```
 
 ## Getting the Widths Right
-When printing text, EarthBound does not naturally put a space between letters, instead this space is part of each letter itself. So if you want a custom character to display right when printed out without getting smushed against other letters, make the width 1 pixel more than the character is actually wide. So if your new character is 6 pixels wide, you would put `7` into widths.yml.
+
+The width of a font character is how wide that character is, in pixels. That measurement starts from the left edge of the character's graphics in the font PNG, and ends where the "right edge" of that character would logically be. For example, in font 0 for the vanilla game, the capital `G` character (entry `39` in 0_widths.yml) has a width value of `5`, and the lowercase `o` character (entry `78` in 0_widths.yml) has a width of `4`.
+
+When printing text, EarthBound automatically puts one pixel of spacing between letters. That means that if you're used to thinking of character widths as spanning from the left edge of one character to the left edge of the next character, make the width 1 pixel less than that measurement. Using the example of `G` and `o` again, `o`'s width in the YML file really is 4, not 5, in order to look like it does in the vanilla game:
+
+<img width="387" height="355" alt="A screenshot of 'Goods' in the pause menu from vanilla EarthBound. The G is measured to be 5 pixels wide, and the first O is measured to be 4 pixels wide. The distance from the right edge of the G to the right edge of the O is 5 pixels, 1 more than the 4-pixel width." src="https://github.com/user-attachments/assets/86d49643-4dca-4263-bda6-b941b5a3ecc8" />
 
 The first character in each font corresponds to an hex value of `0x50`, which means that every other character is offset by that same amount. This means that, if you wanted to edit one of the extra character's width (for example, `0xB0`), you would subtract `0x50` from it (resulting in `0x60 = decimal 96`, for the given example), and this is the key you'd search for in `x_widths.yml` to edit its value.
 
