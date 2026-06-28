@@ -3332,9 +3332,9 @@ This command is unused in the vanilla game, so the MSG format equivalent is unkn
 | `char`   | `byte`      | [Party member](#party-member-ids) to equip the item | Result register   |
 | `slot`   | `byte`      | [Inventory slot](#inventory-slots) of item to equip | Argument register |
 
-| Return location | Description                                                                                  |
-| --------------- | -------------------------------------------------------------------------------------------- |
-| Result register | [Inventory slot](#inventory-slots) of the item that was unequipped to make way, or 0 if none |
+| Return location   | Description                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------- |
+| Argument register | [Inventory slot](#inventory-slots) of the item that was unequipped to make way, or 0 if none |
 
 Has character `char` equip the item at position `slot` in their inventory. The result register will be set to the slot of the item that was unequipped to make way for the new item, or 0 if no item was previously equipped. 
 
