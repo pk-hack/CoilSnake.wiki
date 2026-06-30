@@ -12,9 +12,15 @@ If an item's type is 58, then it can only be used in sectors where this field ma
 This isn't a song ID, it's an ID of the map music configuration entry to use. You can hit "Edit" next to this field to see what it's all about. Read more about it on the [[Map Music]] page.
 
 ### Properties
-Defines some other behavior of the sector. Each entry is pretty self-explanatory. Some aren't:
-* "Indoors" dictates if Magic Butterflies randomly spawn (I think...)
-* "Indoors and butterflies" is not functional in-game.
+Defines some other behaviours of the sector.
+* None: Used for outdoor areas. Bicycle can be ridden when Giygas is defeated (flag 73 set), even if the sector item config doesn't say so. Magic butterfly spawn attempts have a 2% chance
+* Indoors: Used for indoor areas. Magic butterfly spawn attempts have a 0% chance
+* Exit mouse usable: Used for dungeons. Exit mice can be used, obviously. Magic butterfly spawn attempts have a 1% chance
+* Lost underworld sprites: Used for the Lost Underworld. Party uses tiny sprites and you walk slower. All deliveries (Escargo Express, Mach Pizza, etc.) will be cancelled. Magic butterfly spawn attempts have a 0% chance
+* Magicant sprites: Used for Magicant. Ness uses his Magicant sprite, and sound effect 21 plays as you walk around. Magic butterfly spawn attempts have a 5% chance
+* Robot sprites: Used for the Cave of the Past. Party uses robot sprites, and sound effect 15 plays as you walk around. Magic butterfly spawn attempts have a 1% chance
+* Butterflies: Shouldn't use. Internally used when the player is on the bicycle. Might be deprecated eventually
+* Indoors and butterflies: Shouldn't use. Bad value. Might be deprecated eventually
 
 ### PSI Teleport
 Pretty simple - just if you can or can't use PSI teleport in this sector. Usually disabled in caves and buildings.
