@@ -86,7 +86,7 @@ Statuses effects are sorted into groups, of which only one status effect can be 
 | 2        | Persistent (Hard to heal) | 2. Mushroomised<br>3. Possessed                                                                           | Cannot be healed by PSI healing                         |
 | 3        | Temporary                 | 2. Asleep<br>3. Crying<br>4. Immobilised<br>5. Solidified                                                 | Cures automatically in some way. Goes away after battle |
 | 4        | Strangeness               | 2. Feeling strange                                                                                        | Goes away after battle                                  |
-| 5        | Concentration             | 2. Can't concentrate for 1 turn<br>Greater values correspond to more turns with the effect.                                              | Goes away after battle                                  |
+| 5        | Concentration             | 2. Can't concentrate                                              | Goes away after battle                                  |
 | 6        | Homesick                  | 2. Homesick                                                                                               | Can affect anyone even though usually only Ness gets it |
 | 7        | Shields                   | 2. PSI power shield<br>3. PSI shield<br>4. Power shield<br>5. Shield                                      | Goes away after battle                                  |
 | 8        | Party status              | 2. Burned (Teleport crash)<br>3. Unknown<br>4. Speed boost (Skip sandwich)| Applies to the party, not an individual character
