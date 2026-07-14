@@ -50,7 +50,7 @@ Number | Description
 192 | Black Zzz emote
 193 | Smoke/Thought bubbles emote
 196 | Question mark emote
-247 | Cracked tile
+247 | Cracked tile (this is actually the corner of what was originally a crate, before the crate was made into map tiles and this small piece wound up as a leftover
 250 | Steam
 251 | Whirlpool
 275 | Mother 1 Starman capsule
