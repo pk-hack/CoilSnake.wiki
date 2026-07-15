@@ -591,6 +591,9 @@ Debug your own issues and debug vanilla bugs too!
 * When you play as Jeff in Winters, sneaking up on enemies and getting a green or red swirl (representing player and enemy advantage at the beginning of the battle, respectively) is broken when you're the one to walk into the enemy, rather than the enemy walking into you.
 * This script fixes it to use the position of someone in the party every time, instead of always using Ness's position.
 
+### [Enemy crying check](https://gist.github.com/DMXrated01/aa6d7295bcfe9f531913cf9ee9720ec6) by The Kirby (hosted here by Economy)
+* Makes sure to actually reduce a crying enemy's accuracy whenever it attacks.
+
 ---
 
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
