@@ -504,6 +504,11 @@ _Note - The following changes are required in order for this script to work prop
 * Adds the feature of making it illegal to input certain names for player characters.
 * A customisable message will be displayed when an illegal name is chosen.
 
+### [Battle Scripts](https://gist.github.com/PhoenixBound/8eb6236df4612d9245a55a9f62b81c88) by The_Kirby (reupload)
+* Adds programmable battle action selection logic to the game, which can be customized as granularly as per-enemy.
+* Give enemies smarter AI and more than 4 actions, based not only on RNG, but also on the enemy's current HP, status effects it has, and even event flags.
+* Of course, the old way of doing action turn order using the "enemy extender" action is still available, if you don't want to write an AI for every single enemy in your hack right away.
+
 ## Experimental
 Scripts that might even function properly.
 ### [MSU-1 patch script](https://gist.github.com/ShadowOne333/3010dd7433332f2d1cbda673bfcc20d9) by ShadowOne333
