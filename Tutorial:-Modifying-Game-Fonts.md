@@ -80,3 +80,137 @@ C0 C1 C2 C3 C4 C5 C6 C7 C8 C9 CA CB CC CD CE CF
 ```
 
 The easiest way to do this, or at least the way I did, was to write all the translation normally, and then do a search and replace for each of the special characters in my expanded font. So, in my original ccs files I would have written "Olá!", but then I would have done a find and replace and replaced all occurrences of á with [c0] when I was done.
+
+If you are having troubles with figuring out what letter correspond with to which ID here is this thing that tells you the widths of letters AND tells you what letter it's for, if you did not change your font in anyway you could just replace 0_widths.yml with it
+TODO: make one for other fonts (Font 1 and 2)
+
+```
+0: 2 # the space
+1: 2 # the !
+2: 3 # the "
+3: 2 # the upper dot? prbly a mother 2 thing
+4: 5 # the $
+5: 9 # the %
+6: 7 # the cent icon looks like an emoji :| 
+7: 2 # the '
+8: 3 # the (
+9: 3 # the )
+10: 3 # most likely the * but as an x
+11: 5 # the +
+12: 2 # the ,
+13: 2 # the small minus - or a dash
+14: 2 # the .
+15: 4 # the /
+16: 5 # the 0
+17: 5 # the 1
+18: 5 # the 2
+19: 5 # the 3
+20: 5 # the 4
+21: 5 # the 5
+22: 5 # the 6
+23: 5 # the 7 lol
+24: 5 # the 8
+25: 5 # the 9
+26: 2 # the :
+27: 3 # the ;
+28: 3 # the " but has a pixel to the right
+29: 5 # the =
+30: 3 # the " but has a pixel going to the left
+31: 4 # the ?
+32: 5 # the new line dot or @
+33: 6 # the A
+34: 5 # the B
+35: 5 # the C
+36: 5 # the D
+37: 4 # the E
+38: 4 # the F
+39: 5 # the G
+40: 5 # the H 
+41: 1 # the I 
+42: 4 # the J
+43: 5 # the K
+44: 4 # the L
+45: 7 # the M
+46: 5 # the N
+47: 5 # the O
+48: 5 # the P
+49: 5 # the Q
+50: 5 # the R
+51: 5 # the S
+52: 5 # the T
+53: 5 # the U
+54: 6 # the V
+55: 7 # the W
+56: 5 # the Y
+57: 5 # the X
+58: 4 # the Z
+59: 5 # the ALPHA
+60: 4 # the BETA
+61: 6 # the sigma?
+62: 4 # the backward 3 or more like ع 
+63: 5 # the OMEGA
+64: 1 # another space? i think?
+65: 4 # the a
+66: 4 # the b
+67: 4 # the c
+68: 4 # the d
+69: 4 # the e
+70: 3 # the f
+71: 4 # the g
+72: 4 # the h
+73: 1 # the i
+74: 2 # the j
+75: 4 # the k
+76: 1 # the l
+77: 7 # the m
+78: 4 # the n
+79: 4 # hot dame this is still going the o
+80: 4 # the p
+81: 4 # the q
+82: 3 # the r
+83: 4 # the s
+84: 3 # the t
+85: 4 # the u
+86: 5 # the v
+87: 7 # the w
+88: 4 # the y
+89: 4 # the x
+90: 4 # the z
+91: 2 # the [
+92: 5 # the musical note
+93: 2 # the ]
+94: 6 # the ~
+95: 7 # the big O thingy
+96: 255 # custom letter with no gfx
+97: 255 # custom letter ...
+98: 255 # custom letter ...
+99: 255 # custom letter all the way to letter ID number 127
+100: 255
+101: 255
+102: 255
+103: 255
+104: 255
+105: 255
+106: 255
+107: 255
+108: 255
+109: 255
+110: 255
+111: 255
+112: 255
+113: 255
+114: 255
+115: 255
+116: 255
+117: 255
+118: 255
+119: 255
+120: 255
+121: 255
+122: 255
+123: 255
+124: 255
+125: 255
+126: 255
+127: 255
+```
