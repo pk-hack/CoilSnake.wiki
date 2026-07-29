@@ -2,6 +2,14 @@
 
 Coilsnake does not currently decompile animated tiles or their configuration, and so they cannot be edited in the map editor. In order to edit tile animations, you'll need to manually extract the data from the rom yourself, and insert it back with coilsnake by sticking it in ccscript. It's a rather involved process but if you're ready then read on!
 
+## I don't care about animated tiles, I want to get rid of them entirely because they're ruining the cool map I made!
+
+If you just want to disable all the animated tiles in a tileset, all you have to do is download the [Animated Tile Config Table](https://gist.github.com/doublepluscrafty/ab9aa147ea4f9b5b2121c0269ccf0301), add it to your ccscript folder, open it and find the tileset you want to remove animations from, and set its groups to zero. For example, Onett is tileset_1 and it says `groups(2)` under that, if you change it to `groups(0)` then it will stop all animations in Onett.
+
+
+
+## How Animated Tiles Work
+
 **Note: All addresses used here are for an unheadered ROM.**
 
 Each map tileset has a list of up to 8 sets of tile animations. These animations involve "DMAing" strings of 8x8 tiles into the SNES's VRAM where the map minitiles are located, overwriting them and thus animating every metatile they're used in. All the tiles used for graphical animations in a single map tileset are all stored together in one blob of 4bpp graphical data, which I have dubbed a Tile Cluster. Each map tileset has its own cluster, and the cluster can contain multiple animation groups. The clusters can contain up to 256 tiles total. 
@@ -11,7 +19,7 @@ Besides the actual graphics, there exists a table for configuring the animations
 * **Delay (or speed) (1 byte):** Number of game frames that each animation frame will last. The game runs at 60 fps so, for example, a delay of 20 will animate at 3 fps.
 * **Group Length (2 bytes):** How many minitiles this animation replaces, or in other words, how long this animation group is. This is measured in bytes, and one tile is 32 bytes (0x20), so if for example a group is 10 tiles long, then the group length would be 320, or 0x140. This basically allows a single animation to apply to multiple minitiles in a row.
 * **Cluster Offset (2 bytes):** The offset for where in the tile cluster this animation group starts. This is also measured in bytes, so multiply the tile number by 32 (or 0x20).
-* **Minitile Destination (2 bytes):** Which minitile in the map tileset to start overwriting with this animation group. For some reason this is multiplied by 16 (0x10) instead of 32. So for example, to start overwriting minitile 11, then this destination parameter would be 176 (or 0xB0). If you want animated tiles to use the foreground layer, add 512 to the tile number, or 8192 to the minitile destination value.
+* **Minitile Destination (2 bytes):** Which minitile in the map tileset to start overwriting with this animation group. This is multiplied by **16 (0x10) instead of 32**, this is because VRAM on the SNES is addressed in multiples of two bytes instead of one. So for example, to start overwriting minitile 11, then this destination parameter would be 176 (or 0xB0). If you want animated tiles to use the foreground layer, add 512 to the tile number, or 8192 to the minitile destination value.
 
 This is all rather hard to explain with words, so if you're really confused, don't worry, I've got a lot of pictures in the following example to help.
 
@@ -19,7 +27,7 @@ This is all rather hard to explain with words, so if you're really confused, don
 Again, Coilsnake currently does not decompile anything related to animated tiles, and the map editor is not capable of editing or viewing any of it. Here is what you will need in order to work with animated tiles:
 
 * These two CCS files: the [Animated Tile Graphic Table](https://gist.github.com/doublepluscrafty/6d241253a0ac4e0acf5647778d55dfd9) and the [Animated Tile Config Table](https://gist.github.com/doublepluscrafty/ab9aa147ea4f9b5b2121c0269ccf0301). The Graphic Table will be used to insert the actual binary blobs of tile graphics into the rom, while the Config Table is used for, of course, configuring the animation properties.
-* If you don't have it already, you'll need the ubiquitous [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281).
+* If you don't have it already, you'll need the quintessential [asm65816.ccs](https://gist.github.com/HS39/860d79169459dc256acfbeecdb3e2281).
 * [exhal and inhal](https://github.com/devinacker/exhal/releases), a pair of programs for compressing and decompressing the format that HAL Labs used. You'll need this for extracing the animated tile graphic clusters out of the rom, and to compress them when you're ready to add your own tiles in.
 * A binary graphics editor, I heavily recommend [YY-CHR](https://dl.smwcentral.net/27208/yychr20210606.zip) (I actually don't know of any others).
 
