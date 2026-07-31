@@ -93,6 +93,7 @@ These scripts make it so you can add new entries to several tables! Please note 
 * This script defines commands for creating custom movement scripts from scratch, with a syntax _vaguely_ resembling ASM.
 * This includes a big documentation detailing every "instruction", along with useful concepts like callbacks, tasks, variables and the "result" register. It also includes 3 fairly simple example movement scripts that you can use as a starting point to build more complex, custom ones.
 * Please note: Movement scripts are very different from CCScript and ASM (even though their syntax is _vaguely_ similar to ASM). For this reason, it might take time until you get used to writing custom scripts without causing a catastrophe (i.e., a crash).
+* This link has the files `movement_reloc`, `movscr_codes`, and `movscr_examples`
 * It may be useful to refer to the game's original scripts in this format: [link](https://gist.github.com/Vittorioux/9d7ff0e33f16e78f70432d084e95364d)
 
 ### [Extended Naming Screen Character Table](https://gist.github.com/PhoenixBound/3ea18b40de28a6fde6768b22e7d1563b) by PhoenixBound & ShadowOne333
