@@ -171,9 +171,6 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * Changes the screen that appears immediately after resetting
 * This can be used to automatically skip the 3 logos (Nintendo, Ape, Hal), start directly at the title screen, and more
 
-### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
-* This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
-
 ### [Naming Screen Character Animation Changer](https://gist.github.com/PhoenixBound/7ec3362ac8e6465b35330d59f885243d) by PhoenixBound and Tzepish
 * Changes the sprites that show up on the naming screen, the sprites on the summary for the naming screen, and the movements the sprites all execute.
 
@@ -243,8 +240,9 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 ### [Fast Overworld Movement](https://gist.github.com/tolmar/e4dddab489033215a134695103f53311) by jtolmar
 * Allows normal movement speed in swamps and the Lost Underworld, and makes skip sandwiches work on stairs and ladders.
 
-### [Switch Text Windows](https://ssl-forum-files.fobby.net/forum_attachments/0039/6156/TextWindows.ccs) by H.S
+### [Switch Text Windows](https://gist.github.com/HS39/b9d0477b9dff45bf3961c620fa6aecc5) by H.S
 * This script gives you the ability to change what a text window does whether it be for dialogue or showing stats.
+* If you want a version that uses the same text window for the PSI menu and the PSI use text you can use [this version](https://gist.github.com/HS39/0604acc1b901a7c5e89b80443d2be11f).
 
 ### [Custom Text Windows](https://gist.github.com/charasyn/994cd5a5ea4f0f90c7880288514027fe) by cooprocks123e
 * This script allows you to set the window size and position from CCScript when creating a window.
