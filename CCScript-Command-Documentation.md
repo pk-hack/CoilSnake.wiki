@@ -3602,6 +3602,8 @@ Enables tick and movement callbacks for the entity with sprite ID `spr`. If no m
 
 Disables sprite drawing for the entity of character ID `char`, or the entire party, with an appearance style. If `char` is -1, the entire party will be hidden. Unlike [`npc_delete`](#npc_delete---delete-entity-by-npc-id) and [`sprite2_delete`](#sprite2_delete---delete-entity-by-sprite-id), the entity is not destroyed, and can later be shown with [`show_char`](#show_char---show-entity-by-party-member-id). If a given party member is not present, nothing will occur.
 
+It is not recommended to use any appearance style besides the instantaneous ones. It will cause the party member's Actionscript to be reassigned, which will prevent them from working correctly afterwards.
+
 CCScript offers two aliases for this command: `hide_char(char)`, and `hide_party`. `hide_char(char)` sets `style` to 6 for instant vanishing, and `hide_party` does the same but additionally sets `char` to -1 to instantly hide the entire party.
 
 ***
@@ -3617,6 +3619,8 @@ CCScript offers two aliases for this command: `hide_char(char)`, and `hide_party
 | `style`  | `byte`      | [Appearance style](#appearance-styles)                       |                   |
 
 Enables sprite drawing for the entity of character ID `char`, or the entire party, with an appearance style. If `char` is -1, the entire party will be shown. If a given party member is not present, nothing will occur.
+
+It is not recommended to use any appearance style besides the instantaneous ones. It will cause the party member's Actionscript to be reassigned, which will prevent them from working correctly afterwards.
 
 CCScript offers an alias for this command: `show_party`. This sets `char` to -1, but `style` must still be specified.
 
