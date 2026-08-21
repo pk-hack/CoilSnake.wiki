@@ -1028,7 +1028,7 @@ Similar to [`get_dir_from_char`](#get_dir_from_char---get-direction-from-charact
 | --------------- | --------------------------------------- |
 | Result register | [Item](#item-ids) of the condiment or 0 |
 
-This command is intended to be used during a player's battle action. Given an item of ID `item`, searches that player's inventory for the first condiment. If the item is not a food item or there are no condiments in the player's inventory, 0 will be returned. This is used to print the name of the condiment to be used, not to apply its effect. If this is used outside of battle, the resuly may not be useful.
+This command is intended to be used during a player's battle action. Given an item of ID `item`, searches that player's inventory for the first condiment. If the item is not a food item or there are no condiments in the player's inventory, 0 will be returned. This is used to print the name of the condiment to be used, not to apply its effect. If this is used outside of battle, the result may not be useful.
 
 ***
 ### `set_respawn_point` - Set respawn point to current location
