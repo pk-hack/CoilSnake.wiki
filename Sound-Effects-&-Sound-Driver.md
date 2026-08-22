@@ -50,7 +50,7 @@ This table documents header bytes and their following formats:
 | `$02` | Single note, single channel | `$02` AA BB CC DD EE FF GG | (Header byte), note length, hold length, instrument, volume, pan, note, detune |
 | `$04` | Sequenced, single channel | `$04` AA BB CC DD \[sequence\] | (Header byte), instrument, volume, pan, detune, (sequence) |
 | `$06` | Sequenced no staccato, single channel | `$06` AA BB CC DD \[sequence\] | (Header byte), instrument, volume, pan, detune, (sequence) |
-| `$08` | Execute assembly code | `$08` \[assembly\] | \[Ends when it hits a `ret`\] |
+| `$08` | Execute assembly code | AA AA `$08` \[assembly\] | Pointer to code to execute every SFX tempo tick, (Header byte), \[Ends when it hits a `ret`\] |
 | `$0A` | Sequenced, two channels | AA AA `$0A` BB CC DD EE \[sequence\] `$04` FF GG HH II \[sequence\] | Pointer to where FF is, (header byte), instrument, volume, pan, detune, (sequence), `$04`, instrument, volume, pan, detune, (sequence) |
 | `$0C` | Sequenced, no staccato, two channels | AA AA `$0C` BB CC DD EE \[sequence\] `$06` FF GG HH II \[sequence\] | Pointer to where FF is, (header byte), instrument, volume, pan, detune, (sequence), `$06`, instrument, volume, pan, detune, (sequence) |
 | `$0E` | Unused, same as `$10` | AA AA BB BB `$0E` CC DD EE FF GG HH II | \[Same as `$10`\] |
