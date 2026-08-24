@@ -598,6 +598,9 @@ Debug your own issues and debug vanilla bugs too!
 ### [Enemy crying check](https://gist.github.com/DMXrated01/aa6d7295bcfe9f531913cf9ee9720ec6) by The Kirby (hosted here by Economy)
 * Makes sure to actually reduce a crying enemy's accuracy whenever it attacks.
 
+### [Decompression speed improvement](https://github.com/d0sboots/ebsrc/blob/decomp_speed/decomp_speed.ccs) by D0SBoots
+* Speeds up the decompression routine (used in lots of places, noticeable in battle animations) by 2-3x
+
 ---
 
 Before the CCScript library, there was [this thread](https://forum.starmen.net/forum/Community/PKHack/CCScript-Commands-and-Techniques/first) on the forums! You can find some useful stuff here as well.
