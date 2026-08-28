@@ -80,6 +80,7 @@
 * [[Hexadecimal basics]]
 * [[Action Script]]
 * [[Assembly hacking]]
+* [[Assembly ‐ saving numbers to flags]]
 * [[Used RAM]]
 * [[Sound Effects & Sound Driver]]
 
