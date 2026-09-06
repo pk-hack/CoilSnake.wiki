@@ -79,6 +79,7 @@ If you want to change how/where all of these sprites appear in the actual render
 
 ## Patches
 Add these to a .ccs file in your ccscript folder, with an `import asm65816` at the top of the file. They'll be applied automatically when compiling your ROM. (You can download asm65816.ccs on the CCScript Library.)
-* Gas Station Skip (Disables Letter Slide Animation) - `ROM[0xC4DB33] = JMP (0xDBF9)`
-* To keep the Letter Slide Animation, add this - `ROM[0xc3f3d0] = STZ_a (0x9F75)`
-* Attract Mode Skip - `ROM[0xC422E4] = "[09]"`
+* To skip the Gas Station screen:  - `ROM[0xC4DB33] = JMP (0xDBF9)` - However, this will disable the animation on the title screen and it will instantly appear all at once.
+* To keep the letter slide and fade animation on the title screen, add this - `ROM[0xc3f3d0] = STZ_a (0x9F75)`
+* On the other hand, if you want to keep the Gas Station screen but you still want the title screen to appear all at once without the animation, use this - `ROM[0xC4DC34] = "[A9 01 00]"`
+* To stop the Attract Mode from playing so that the game stays on the title screen, use - `ROM[0xC422E4] = "[09]"`
