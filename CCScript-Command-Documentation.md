@@ -3074,7 +3074,7 @@ Changes the font to the Mr. Saturn font (ie. font 1)
 
 | CCS         | MSG         | Control code |
 | ----------- | ----------- | ------------ |
-| `event(id)` | `@FUNC(id)` | `1F 40 XX`   |
+| `event(id)` | `@FUNC(id)` | `1F 41 XX`   |
 
 | Argument | Data length | Description          | Behaviour if zero |
 | -------- | ----------- | -------------------- | ----------------- |
