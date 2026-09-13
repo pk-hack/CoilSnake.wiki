@@ -3037,13 +3037,13 @@ Performs a warp. The location and transition style is defined by the entry of ID
 ***
 ### `start_battle` - Begin scripted battle
 
-| CCS                   | MSG              | Control code |
-| --------------------- | ---------------- | ------------ |
-| `start_battle(group)` | `@BATTLE(group)` | `1F 23 XX`   |
+| CCS                   | MSG              | Control code    |
+| --------------------- | ---------------- | --------------- |
+| `start_battle(group)` | `@BATTLE(group)` | `1F 23 XX XX`   |
 
-| Argument | Data length | Description          | Behaviour if zero |
-| -------- | ----------- | -------------------- | ----------------- |
-| `group`  | `byte`      | Enemy group to fight | Argument register |
+| Argument | Data length  | Description          | Behaviour if zero |
+| -------- | ------------ | -------------------- | ----------------- |
+| `group`  | `short`      | Enemy group to fight | Argument register |
 
 | Return location | Description                    |
 | --------------- | ------------------------------ |
