@@ -2267,13 +2267,13 @@ Returns true if the current action's user and target are the same. This is usefu
 
 | Argument | Data length | Description       | Behaviour if zero |
 | -------- | ----------- | ----------------- | ----------------- |
-| `max`    | `byte`      | Exclusive maximum | Argument register |
+| `max`    | `byte`      | Inclusive maximum | Argument register |
 
 | Return location | Description  |
 | --------------- | ------------ |
 | Result register | Random value |
 
-Returns a random value modulated by `max`. In other words, `max` is the exclusive maximum of the range.
+Returns a random value modulated by `max + 1`. In other words, `max` is the inclusive maximum of the range.
 
 ***
 ### `can_use_exit_mouse` - Check if the Exit Mouse can be used
