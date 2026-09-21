@@ -49,6 +49,8 @@ While the original guide is outdated, it served as a valuable foundation for thi
 
 Hang on... This is editable by anyone. Is this intentional or was it meant to be only editable by members of the team?
 
+guess what bro, by making that edit... you ARE the team. Welcome B)
+
 ## Additional Resources  
 
 - [Custom Overworld Sprite Palettes](https://www.compnode.net/coilsnake/spritegroup-palettes.html)  
