@@ -164,3 +164,33 @@ This syntax should look pretty familiar to you by now.
 - `Sub-Group 1` and `Sub-Group 2` - List the enemy groups which could be selected randomly (using its `Probability`), specified by their ID from `enemy_groups.yml`. The probabilities in each sub-group must add up to 8.
 - `Sub-Group 1`/`2 Rate` - Specifies the chance, expressed as a percentage without the percentage
 sign, that a group will spawn.
+
+## Unused Enemies
+If you want to add or replace existing enemies without deleting already existing/used ones, you can rework enemy entries that are unused in the vanilla game. The following enemy entries inside `enemy_config_table.yml` are unused:
+- 141, 204, 217, // Unused Heavily armed pokeys
+- 198, // Unused Squatter demon
+- 189, // Unused Urban zombie
+- 207, // Unused Foppy
+- 170, // Unused Insane cultist
+- 183, // Unused Bionic kraken
+- 193, // Unused Pile of puke
+- 196, // Unused Tangoo
+
+NPC IDs (only the teddy bears and flying man are used in PK Scramble):
+- 161, // Pokey
+- 162, // Picky
+- 163, // Tony
+- 164, // Bubble monkey
+- 165, // Dungeon man
+
+The following entries are used as AI extenders (recoverable if you can remove those):
+- 199, 172, 201, 178, 169, 192, 179,
+- 208, 176, 200, 174, 190, 177, 203,
+- 206, 182, 180, 194, 187, 184, 185, 192, 191,
+- 202, 175, 197, 204, 141, 186, 173, 188
+
+Entry 219 is one form of Giygas which is used for the "terrified" scene (infinite HP + green damage flash).
+In order to reuse this entry, two things are needed:
+- + need something else in that slot of the battle
+- + pokey speech 1 is hard-coded to use this ID)
+Entry 160 is the pet entry, but it can be reused for a new enemy, the name is overridden when damaged.
