@@ -12,7 +12,7 @@ So what we'll do is apply the patch to the ROM, and then you can play it in the 
 
 Patches rely on the base ROM to be exactly as expected. On occasion, it's possible that a ROM you've found might be slightly different in its formatting. So I made a quick tool that is able to fix up those small discrepancies:
 
-https://supremekirb.neocities.org/tools/rom_inspector
+https://bitdragon.dev/tools/rom_inspector
 
 Open your ROM here. Based on the message it gives you, here is what to do:
 
