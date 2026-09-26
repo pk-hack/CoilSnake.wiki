@@ -15,7 +15,7 @@ Since patches are lists of what changed, we need two things: the unchanged ROM, 
 
 That's why I threw together this little tool which will take a ROM and make sure it's of the correct format:
 
-https://supremekirb.neocities.org/tools/rom_inspector
+https://bitdragon.dev/tools/rom_inspector
 
 Please open your **base ROM** here. Based on what it tells you, here is what you need to do:
 
