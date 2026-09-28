@@ -193,4 +193,22 @@ Entry 219 is one form of Giygas which is used for the "terrified" scene (infinit
 In order to reuse this entry, two things are needed:
 - + need something else in that slot of the battle
 - + pokey speech 1 is hard-coded to use this ID)
-Entry 160 is the pet entry, but it can be reused for a new enemy, the name is overridden when damaged.
+Entry 160 is the pet entry, but it can't be reused for a new enemy, as the name is overridden when damaged.
+
+# Unused Enemy Groups
+The following enemy groups (found within the `enemy_groups.yml` file) don't seem to appear anywhere in the game.
+These don't appear in any map enemy groups (meaning they're not placed anywhere in the map), no `start_battle` command initiates them, and there's no indication of these being called from any ASM code in the game.
+Be mindful though, that these have still yet to be confirmed as 100% unused.
+- 21 (Runaway Dog)
+- 22 (Lesser Mook+Whirling Robo)
+- 24 (Wooly Shambler+Whirling Robo)
+- 301 (Arachnid!!!)
+- 302 (Arachnid!!!)
+- 305 (Arachnid!!!)
+- 308 (Arachnid!!!)
+- 311 (Fierce Shattered Man)
+- 314-321 (Hieroglyph, Arachnid x4, Fierce Shattered man, Fierce Shattered Man+Petrified Royal Guard)
+- 416 (Insane Cultist)
+- 418-420 (Zombie possessor, Mr. Batty,  Zombie possessor+Mr. Batty)
+- 422 (Mad taxi)
+- 473 (Squatter demon)
