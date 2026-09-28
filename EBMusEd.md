@@ -135,9 +135,13 @@ Once you have your BRR files, you'll need to make a config file. This is a simpl
 
 Once you have your samples and your config.txt, put your samples and config inside of the music folder in your CoilSnake project, as described in the [Music Directory](https://github.com/pk-hack/CoilSnake/wiki/Music-Directory) page!
 
-**Some things to note:**
+**Some things to note: ARAM and sample size**
 
-There's a limit to how much can be loaded into the SPC700 at one time. (TODO: what is it exactly?). Obviously, this means you can't use super huge, realistic instrument samples, but it also means that there's a limit to how much you can have before you run out of room for echo. The instrument packer will tell you how much room is left over for echo when it's done.
+There's a limit to how much can be loaded into the SPC700 at one time. The designated area for instrument samples in ARAM starts at $7000, and usually ends at $E700 (this can vary depending on how much echo is being used, see the paragraph about echo below). $7000 to $E700 gives you a space of 0x7700 bytes for samples, that's about 29.7 kilobytes (KiB). The common primary pack, 05, is 0x25B0 bytes (9.42 KiB), which leaves 0x5150 bytes, or just about 20.25 KiB, left for the secondary pack. So when making a custom instrument pack, make sure all your BRR files combined are smaller than 20.25 KiB for a secondary pack, or smaller than 29.7 KiB if you're overwriting the primary pack as well.
+
+What's that about echo? Ok so when songs use echo, the space in ARAM designated for echo ends at just about the end of ARAM, but the start of it grows up depending on the level of echo being used. Most vanilla EB songs use a level of echo that begins at $E700, but if a song uses less echo (or no echo), then the echo space starts later, leaving more space for instrument samples. Conversely a higher echo level makes the echo space grow further, eating into the instrument sample space. TODO how much space exactly does each level of echo use???? It's a best practice to keep instrument packs ending at $E700, because there may be corruption or glitchy sounds if a song switches to one that has a different echo level, though with careful planning and testing you could use only songs that have no echo and thus give yourself more space for samples.
+
+ Obviously, this means you can't use super huge, realistic instrument samples, but it also means that there's a limit to how much you can have before you run out of room for echo. The instrument packer will tell you how much room is left over for echo when it's done.
 
 Common sound effects, like door and telephone sounds, are also instruments in the packs, meaning if you want door, phone, bird chirp, or other such sounds in the same area as your song plays, you'll need to include those sounds in your pack, and they need to be the right numbers (usually starting at 1A, the start of the secondary pack).
 
