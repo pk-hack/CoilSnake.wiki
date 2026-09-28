@@ -167,27 +167,53 @@ sign, that a group will spawn.
 
 ## Unused Enemies
 If you want to add or replace existing enemies without deleting already existing/used ones, you can rework enemy entries that are unused in the vanilla game. The following enemy entries inside `enemy_config_table.yml` are unused:
-- 141, 204, 217, // Unused Heavily armed pokeys
-- 198, // Unused Squatter demon
-- 189, // Unused Urban zombie
-- 207, // Unused Foppy
-- 170, // Unused Insane cultist
-- 183, // Unused Bionic kraken
-- 193, // Unused Pile of puke
-- 196, // Unused Tangoo
+- 141, 204, 217 (Unused Heavily armed pokeys)
+- 198 (Unused Squatter demon)
+- 189 (Unused Urban zombie)
+- 207 (Unused Foppy)
+- 170 (Unused Insane cultist)
+- 183 (Unused Bionic kraken)
+- 193 (Unused Pile of puke)
+- 196 (Unused Tangoo)
 
-NPC IDs (only the teddy bears and flying man are used in PK Scramble):
+The following are all NPC IDs (only the Teddy bears and Flying man are used in PK Scramble). If your hack is not using party NPC, you can repurpose these for enemy entries, if you are using party NPCs then these should be kept:
 - 161, // Pokey
 - 162, // Picky
 - 163, // Tony
 - 164, // Bubble monkey
 - 165, // Dungeon man
 
-The following entries are used as AI extenders (recoverable if you can remove those):
-- 199, 172, 201, 178, 169, 192, 179,
-- 208, 176, 200, 174, 190, 177, 203,
-- 206, 182, 180, 194, 187, 184, 185, 192, 191,
-- 202, 175, 197, 204, 141, 186, 173, 188
+The following entries are used as AI extenders, which can be recoverable as unused enemy entries if using JTolmar's Enemy AI script:
+- 199 (Everdred)
+- 172 (Ness' Nightmare)
+- 201 (Thunder & Storm)
+- 178 (Shroom!)
+- 169 (Master Belch)
+- 192 (Master Belch)
+- 179 (Plague Rat of Doom)
+- 208 (Guardian General)
+- 176 (Titanic Ant)
+- 200 (Electro Specter)
+- 174 (Carbon Dog)
+- 190 (Diamond Dog)
+- 177 (Gigantic Ant)
+- 203 (Evil Mani Mani)
+- 206 (Robo-pump)
+- 182 (Kraken)
+- 180 (Mondo Mole)
+- 194 (Master Barf)
+- 187 (Starman Deluxe)
+- 184 (Starman)
+- 185 (Super Starman)
+- 191 (Trillion Year Sprout)
+- 202 (Frankystein Mark II)
+- 175 (Chomposaur)
+- 197 (Boogey Tent)
+- 204 (Heavily Armed Pokey)
+- 141 (Heavily Armed Pokey)
+- 186 (Ghost of Starman)
+- 173 (Mr. Carpainter)
+- 188 (Final Starman)
 
 Entry 219 is one form of Giygas which is used for the "terrified" scene (infinite HP + green damage flash).
 In order to reuse this entry, two things are needed:
