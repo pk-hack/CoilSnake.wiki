@@ -167,7 +167,8 @@ sign, that a group will spawn.
 
 ## Unused Enemies
 If you want to add or replace existing enemies without deleting already existing/used ones, you can rework enemy entries that are unused in the vanilla game. The following enemy entries inside `enemy_config_table.yml` are unused:
-- 141, 204, 217 (Unused Heavily armed pokeys)
+- 34 (Giygas)
+- 141, 204, 217 (Unused Heavily Armed Pokeys)
 - 170 (Unused Insane cultist)
 - 183 (Unused Bionic kraken)
 - 189 (Unused Urban zombie)
