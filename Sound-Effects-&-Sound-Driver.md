@@ -79,6 +79,9 @@ This table helps you convert from music note lengths to SFX note lengths (indexe
 > [!TIP]
 > It should be possible to customise these or even add new entries up to index `$FF`.
 
+> [!NOTE]
+> You'll notice that some of these have key lengths greater than the note length. If you play two notes in a row, these might sound weird. You can use the command `$7F` to manually key-off.
+
 | Note length | Hold length | SFX note length byte |
 | --- | --- | --- |
 | `01` | `02` | `25` |
