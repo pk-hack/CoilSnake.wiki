@@ -324,6 +324,11 @@ Scripts that make it easier to edit things and replicate vanilla behaviours in y
 * Adds a control code that gets the total amount of a particular item that all current party members are carrying.
 * Requires CCExpand. See file for setup instructions.
 
+### [Variable Commands](https://gist.github.com/LocalcallStudio/014f2a638f2ac3d52a324a7c70828342) by Local call Studio
+* Adds a LOT of control codes (and macros) that allow you to control variables without any assembly knowledge
+* Requires CCExpand and expand_flag (it's not really needed but recommended)
+* For more info look into the file
+
 ## New gameplay features
 The coolest section. Possibly.
 
