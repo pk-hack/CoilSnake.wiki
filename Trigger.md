@@ -3,7 +3,7 @@ Triggers, formerly known as doors, are objects that exist on an 8x8px grid and a
 ## Trigger types
 ### ![triggerDoor](https://github.com/user-attachments/assets/f3c96296-f347-41fc-b053-7e5ee2cc4832) Door
 Optionally executes a script and then warps the player somewhere else. Can be "locked" with a flag, preventing the warp but not the script. For information on warp styles, see [[Warp & TP]].
-If you need to execute a script *after* warping the player, use the [[queue_text CCScript Command Documentation#queue_text---queue-text-to-run-at-next-possible-moment]] command in the script attached to this door. For example:
+If you need to execute a script *after* warping the player, use the [[queue_text|CCScript Command Documentation#queue_text---queue-text-to-run-at-next-possible-moment]] command in the script attached to this door. For example:
 ```
 PutThisScriptOnTheDoor:
     // (any checks to see whether or not we'll run the cutscene should go here)
