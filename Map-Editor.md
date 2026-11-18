@@ -25,7 +25,7 @@ There are some things that you can do regardless of the mode:
 ***
 
 ## Tools
-There are five tools in the Map Editor. You can access them under the Tools item in the menu bar up top.
+There are some special tools in the Map Editor. You can access them under the Tools item in the menu bar up top.
 
 ### Render image of map
 This tool can be used to take perfect-quality screenshots of regions of the map. Input coordinates and then hit "Render". If you're happy with how it turned out, you can save it as an image file by hitting "Save".
