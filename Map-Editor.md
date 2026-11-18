@@ -42,6 +42,9 @@ You can use this tool to get rid of things on the map and create a clean slate t
 ### Map music editor
 This lets you edit the map music table. This isn't a music editor, but an editor for the rules that determine what songs play when. When you give a sector an entry ID, the game will run down the list of music in that entry, and as soon as one of the flag conditions are met, it will play that song. You can import an EBMusEd metadata file to give the songs different names if you have renamed them in that program.
 
+### Advanced palette preview
+With this tool you can select a palette group and palette for the entire map to render as, regardless of sector settings. By using the [[fade_map_palette|CCScript Command Documentation#fade_map_palette---fade-map-from-one-palette-to-another]] command, this can be done in-game, so this tool is useful for previewing that effect. You can leave the tool's window open while you continue to use the map editor and things will go back to normal when you close it.
+
 ### Tile scratch space
 This tool is available in both the Map Editor and the Tile Editor. You can place tiles here without having to worry about sectors and stuff. Then you can pick your placed tiles by Ctrl+clicking on them, and use them in the Map Editor or edit them in the Tile Editor. It's useful when there are common patterns of tiles that you want to reuse over and over, like trees and buildings. It persists even after you close the program, so don't be afraid to stock it up with all kinds of handy snippets. Also, you can leave its window open while you do other things in the editor.
 
