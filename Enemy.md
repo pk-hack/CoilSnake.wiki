@@ -1,77 +1,69 @@
-# Enemy Placement Overview  
+Enemies are spawned via enemy tiles that, when they come on-screen, the game has a chance to spawn an [[enemy group | Tutorial: Enemies#enemy-groups]] on. In this mode you can both place enemy tiles on the map and edit what groups can spawn on that tile and under what conditions. The basic controls are similar to [[Tile]] mode: select the enemy tile you want to place from the sidebar, then left click on the map to paint it. You can also Ctrl+click to pick an enemy tile. To clear a tile, scroll back up to the top, select the eraser icon, and then paint with that.
 
-![](https://media.discordapp.net/attachments/1124548029974839368/1323620629638811668/image.png?ex=67752d45&is=6773dbc5&hm=badf42d5e4add4db7c31cfea6017b0e9fc5495e071f265c4a987b8f7100079b2&=&format=webp&quality=lossless&width=683&height=676)  
+EBME only lets you edit the enemy tile data, not the enemy groups or enemies themselves, so please make sure this is configured before using Enemy mode. If you edit this data while EBME is open, you will need to save and reload in EBME to see it update.
 
-When working in *Enemy Mode* within the map editor, you'll notice large, numbered squares scattered across the map grid. These represent **Map Enemy Groups**, which dictate where specific groups of enemies will spawn in the game. It is important to distinguish **Map Enemy Groups** from **Enemy Groups**, as they serve different purposes:  
-- **Map Enemy Groups** specify where enemy groups appear on the map.  
-- **Enemy Groups** define the composition of enemies encountered during battles.  
+## Properties of enemy tiles (aka map enemy groups)
 
-Below is a detailed breakdown of these two elements.  
+### Flag
 
-## Map Enemy Groups  
+When the flag is set, enemy groups to spawn will pick from Subgroup 2. Otherwise, Subgroup 1 is used. This can be used to disable enemy spawns after a specific event (eg. the Sharks) or to toggle between two sets of enemies that can spawn in the same area (eg. Onett being invaded). The flag logic can be inverted too.
 
-Map Enemy Groups determine enemy spawns and are defined in the `map_enemy_groups.yml` file. Here’s an example layout for Group 167:  
-```yaml
-167:
-  Event Flag: 0x7e
-  Sub-Group 1:
-    0: {Enemy Group: 360, Probability: 3}
-    1: {Enemy Group: 361, Probability: 5}
-  Sub-Group 1 Rate: 64
-  Sub-Group 2: {}
-  Sub-Group 2 Rate: 0
-```  
-### Key Fields:  
-- **`Event Flag:`** Indicates the condition under which a sub-group will spawn. Commonly used to disable spawns or modify them based on story progression.  
-- **`Sub-Group 1:`** Defines the default group of enemies spawned when the event flag is not set.  
-  - **`0:`** and **`1:`** List enemy groups included in the spawn.  
-  - **`Probability:`** Specifies the likelihood of a given group spawning.  
-- **`Sub-Group 2:`** Activated when the event flag is set, functioning similarly to Sub-Group 1.  
-- **Sub-Group Rates:** Adjust the likelihood of enemies from a specific sub-group appearing.  
+### Colour
 
-> **Note:** Some elements in the file remain undocumented and should be left untouched until more information becomes available.  
+This is just for use within the map editor and it determines what the background colour of the tile is. EBME will pick default colours from a healthy variety of shades, but you can set your own here.
 
-## Enemy Groups  
+### Subgroup data
 
-Enemy Groups contain the actual enemy configurations used during battles. These are defined in the `enemy_groups.yml` file. Example:  
-```yaml
-360:
-  Background 1: 286
-  Background 2: 0
-  Enemies:
-  - {Amount: 1, Enemy: 67}
-  - {Amount: 1, Enemy: 68}
-  Fear event flag: 0
-  Fear mode: run away if flag is unset
-  Letterbox Size: 1
-```  
-### Key Fields:  
-- **`Background 1:`** and **`Background 2:`** Define the battle backgrounds.  
-- **`Amount:`** Specifies how many of each enemy will appear in the battle.  
-- **`Enemy:`** Identifies the enemy type in the group.  
-- **`Fear event flag:`** Determines when enemies flee from the party.  
-- **`Fear mode:`** Configures additional conditions for enemy retreat.  
-- **`Letterbox Size:`** Controls the size of the letterbox overlay during battle.  
+As mentioned above, enemy tiles can toggle between two sets of spawn data, known as subgroups.
 
-## Unused Entries in `map_enemy_groups.yml`  
+#### Spawn rate
 
-Some entries are defined in the file but are either unused or inactive.  
+The chance that a spawn attempt will succeed. Note that due to a bug, even a 100% spawn rate will not actually guarantee enemy spawns, as if players approach from specific directions the spawn attempt may be skipped. More on that later.
 
-### Completely Unused:  
-- **9:** Unused Winters invasion plate  
-- **31:** Unused Insane Cultist plate  
-- **38:** Unused New Age Retro Hippie plate  
-- **52, 149, 195, 196:** Empty and unused  
+#### Group and weight table
 
-### Present on the Map but Inactive:  
-> Remove the original plates before reusing these.  
-- **131:** Two plates under Dept. Store Spook  
-- **151:** Multiple plates near the bathroom on the first floor of Dungeon Man  
-- **158:** Several plates on the third floor of Dungeon Man  
-- **159:** Plates on the top floor of Dungeon Man near exit holes  
-- **194:** Two plates in a Fourside tunnel  
+After a successful spawn attempt, the game will choose one of up to seven enemy groups to spawn, specified in this table. The weight is how likely each enemy group is to be chosen. The total weight of every row in this table must be 8, and EBME will warn you if it isn't. You don't need to use all 7 rows; just leave unused ones zeroed.
 
-### Other:  
-- **97:** A Giant Step plate in an invalid location off Titanic Ant’s room  
+## Reading enemy tiles on the map
 
-By managing these elements effectively, you can fine-tune enemy placement and behavior, creating a more engaging gameplay experience.
+![Enemy tile screenshot](https://github.com/user-attachments/assets/c8ad667a-cd74-4353-9465-35dd4225e527)
+
+- Top left: Tile ID
+- Top right: Flag
+- Bottom left: Subgroup 1 spawn rate
+- Bottom right: Subgroup 2 spawn rate
+
+Enemies on the left side are from Subgroup 1 and enemies on the right are Subgroup 2. If the enemy's overworld sprite doesn't really show what it is (like those octahedron enemy sprites), then you can switch to battle sprites in the View menu or by pressing <kbd>Ctrl+E</kbd>.
+
+## Spawn lines
+
+![Spawn lines screenshot](https://github.com/user-attachments/assets/987667ea-3a1b-4869-a245-5c3ed3a9124c)
+
+In the View menu you can enable "Show enemy spawn lines in Enemy mode", which will reveal the lines that, when the player crosses them heading towards the enemy tile, the game will attempt to spawn that tile. Ideally this would form a square, but a number of bugs causes it not to be! This is useful for checking if players may accidentally avoid your enemies. You can right-click to set a preview down (coloured blue) and remove it with the same. You can also change which of the four lines are shown in the View menu.
+
+Note that this is just an approximation based on our best understanding of this issue. It might not be totally accurate.
+
+## Unused enemy tiles
+
+Some entries are defined but are either unused or permanently inactive.  
+
+### Completely unused
+- **9:** Unused Winters invasion plate
+- **31:** Unused Insane Cultist plate
+- **38:** Unused New Age Retro Hippie plate
+- **52, 149, 195, 196:** Empty and unused
+
+### Present but inactive
+> [!WARNING]
+> Remove the original plates before reusing these. The Find tool (<kbd>Ctrl+F</kbd>) will help.
+- **131:** Two plates under Dept. Store Spook
+- **151:** Multiple plates near the bathroom on the first floor of Dungeon Man
+- **158:** Several plates on the third floor of Dungeon Man
+- **159:** Plates on the top floor of Dungeon Man near exit holes
+- **194:** Two plates in a Fourside tunnel
+
+### Other:
+- **97:** A Giant Step plate in an invalid location off Titanic Ant’s room
+
+![Enemy mode](https://github.com/user-attachments/assets/d0b9131e-707f-4df5-a321-c767eb309551)
+
