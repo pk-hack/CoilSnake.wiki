@@ -559,6 +559,11 @@ Debug your own issues and debug vanilla bugs too!
 ### [Lumine Hall simplifier](https://gist.github.com/tolmar/a7cc4cf5a6d48e67516266a5e5238c2b) by jtolmar
 * Removes the hard-coded length and Ness's name from the Lumine Hall text scroll. With this patch, you can use text_misc.yml to edit the text normally (but it doesn't support ccscript)
 
+### [Condiment use during battle bugfix](https://gist.github.com/ichee/65e7ac735143887c0b159e360aa9476e) by ichee
+* Fixes the condiment glitch (aka the rock candy glitch) when food is used during battle, but only the condiment is used instead of both when a condiment is located above the food item in the inventory sorting order.
+* Requires asm65816.ccs
+* AI assisted in the creation of this patch. I tested every unique use case I could think of. 
+
 ### [Stunlock nerf](https://gist.github.com/tolmar/a96f14a0419af9825a9e738fccc35d34) by jtolmar
 * Makes it so bosses have a 50% chance of escaping the "solidified" status and still acting on their turn.
 
