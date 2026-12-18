@@ -708,11 +708,15 @@ Clears all loaded menu strings. This happens automatically upon executing a menu
 | ------------------------------------------------------------------------ | ----------------------------------- | ---------------- |
 | `inflict_status(char, group, status)`<br>`inflict(char, groupandstatus)` | `@SET_SPECIAL(char, group, status)` | `19 05 XX YY ZZ` |
 
-| Argument | Data length | Description                                              | Behaviour if zero        |
-| -------- | ----------- | -------------------------------------------------------- | ------------------------ |
-| `char`   | `byte`      | [Party member](#party-member-ids) to inflict             | Result register register |
-| `group`  | `byte`      | [Status group](#status-groups-and-effects)               | Argument register        |
-| `status` | `byte`      | [Status effect](#status-groups-and-effects) in the group |                          |
+| Argument | Data length | Description                                              | Behaviour if zero |
+| -------- | ----------- | -------------------------------------------------------- | ------------------|
+| `char`   | `byte`      | [Party member](#party-member-ids) to inflict             | Result register   |
+| `group`  | `byte`      | [Status group](#status-groups-and-effects)               | Argument register |
+| `status` | `byte`      | [Status effect](#status-groups-and-effects) in the group |                   |
+
+| Return location | Description                                                                                            |
+| --------------- | ------------------------------------------------------------------------------------------------------ |
+| Result register | [Party member ID](#party-member-ids) of the character that was inflicted or 0 if they were not present |
 
 Inflicts a player character with a status effect. CCScript offers an alias for this command which combines the `group` and `status` into a single `short`.
 
